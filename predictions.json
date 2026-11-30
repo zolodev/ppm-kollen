@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-26",
+  "generated": "2026-11-30",
   "target_mode": "quantile",
   "scaler_mode": "robust",
   "active_models": [
@@ -16,83 +16,75 @@
     "strongest": [
       {
         "category": "USA",
-        "avg_return": 0.3342,
-        "win_rate": 59.5,
-        "n_weeks": 1221
+        "avg_return": 0.3197,
+        "win_rate": 59.2,
+        "n_weeks": 1224
       },
       {
         "category": "Värdebolag",
-        "avg_return": 0.3073,
-        "win_rate": 59.0,
-        "n_weeks": 234
+        "avg_return": 0.3078,
+        "win_rate": 58.3,
+        "n_weeks": 235
       },
       {
-        "category": "Global & Sverige",
-        "avg_return": 0.2669,
-        "win_rate": 58.6,
-        "n_weeks": 256
+        "category": "Indien",
+        "avg_return": 0.2557,
+        "win_rate": 57.7,
+        "n_weeks": 447
       }
     ],
     "weakest": [
       {
+        "category": "Råvaror",
+        "avg_return": 0.001,
+        "win_rate": 50.8,
+        "n_weeks": 317
+      },
+      {
         "category": "Norge",
-        "avg_return": 0.023,
-        "win_rate": 48.9,
-        "n_weeks": 374
+        "avg_return": 0.0123,
+        "win_rate": 48.5,
+        "n_weeks": 377
       },
       {
         "category": "Korta",
         "avg_return": 0.0245,
-        "win_rate": 74.1,
-        "n_weeks": 834
-      },
-      {
-        "category": "Euro",
-        "avg_return": 0.0351,
-        "win_rate": 51.9,
-        "n_weeks": 395
+        "win_rate": 74.3,
+        "n_weeks": 839
       }
     ],
     "n_categories": 36,
     "n_negative": 0,
-    "median_return": 0.1694,
+    "median_return": 0.1527,
     "breadth": "strong",
     "remaining": {
       "favours": [
         {
           "category": "Indien",
-          "avg_return": 0.2749,
-          "win_rate": 60.5,
-          "n_weeks": 238
+          "avg_return": 0.3142,
+          "win_rate": 61.9,
+          "n_weeks": 239
         },
         {
           "category": "USA",
-          "avg_return": 0.1772,
-          "win_rate": 54.1,
-          "n_weeks": 649
+          "avg_return": 0.1507,
+          "win_rate": 53.5,
+          "n_weeks": 652
         },
         {
-          "category": "Global & Sverige",
-          "avg_return": 0.15,
-          "win_rate": 55.1,
-          "n_weeks": 136
+          "category": "Värdebolag",
+          "avg_return": 0.1492,
+          "win_rate": 56.0,
+          "n_weeks": 125
         }
       ],
       "n_categories": 36
     },
     "top_funds": [
       {
-        "fund_id": "137448",
-        "name": "ISIN FI0008813142",
-        "avg_return": 0.6954,
-        "win_rate": 66.2,
-        "n_weeks": 77,
-        "n_years": 19
-      },
-      {
         "fund_id": "909774",
         "name": "Allianz Global Water AT EUR",
-        "avg_return": 0.5806,
+        "avg_return": 0.5868,
         "win_rate": 64.7,
         "n_weeks": 34,
         "n_years": 8
@@ -100,10 +92,18 @@
       {
         "fund_id": "600075",
         "name": "Swedbank Robur Access Global A",
-        "avg_return": 0.5537,
-        "win_rate": 77.8,
-        "n_weeks": 45,
+        "avg_return": 0.524,
+        "win_rate": 76.1,
+        "n_weeks": 46,
         "n_years": 11
+      },
+      {
+        "fund_id": "693994",
+        "name": "Spiltan Globalfond Investmentbolag",
+        "avg_return": 0.5232,
+        "win_rate": 61.9,
+        "n_weeks": 42,
+        "n_years": 10
       }
     ],
     "n_excluded": 4
@@ -111,50 +111,50 @@
   "horizons": {
     "1w": [
       {
-        "fund_id": "1506920",
-        "ppm_code": "255001",
-        "name": "DNB Health Care S",
-        "tags": "Aktiefond, Branschfond, Läkemedel",
-        "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/1506920",
-        "score": 115.836,
-        "hitrate_q50": 80.0,
-        "coverage_pct": 71.67,
-        "mae_q50": 0.446,
-        "signal": "HOLD",
+        "fund_id": "693994",
+        "ppm_code": "465147",
+        "name": "Spiltan Globalfond Investmentbolag",
+        "tags": "Aktiefond, Global, Mix bolag",
+        "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/693994",
+        "score": 108.182,
+        "hitrate_q50": 64.2,
+        "coverage_pct": 59.26,
+        "mae_q50": 0.385,
+        "signal": "BUY",
         "forecast": {
-          "q10": -0.0431,
-          "q50": 0.5982,
-          "q90": 1.7396
+          "q10": 0.074,
+          "q50": 0.6773,
+          "q90": 1.2424
         },
         "seasonal": {
           "month": 11,
           "month_name": "november",
           "verdict": "strong",
-          "lead": "Läkemedel",
+          "lead": "Global",
           "categories": [
             {
-              "category": "Läkemedel",
-              "avg_return": 0.2371,
-              "win_rate": 59.0,
-              "n_weeks": 481,
-              "month_percentile": 87.5
+              "category": "Global",
+              "avg_return": 0.2379,
+              "win_rate": 58.3,
+              "n_weeks": 1582,
+              "month_percentile": 84.7
             },
             {
-              "category": "Branschfond",
-              "avg_return": 0.2021,
-              "win_rate": 56.2,
-              "n_weeks": 2584,
-              "month_percentile": 70.8
+              "category": "Mix bolag",
+              "avg_return": 0.2152,
+              "win_rate": 58.5,
+              "n_weeks": 3044,
+              "month_percentile": 81.9
             },
             {
               "category": "Aktiefond",
-              "avg_return": 0.198,
-              "win_rate": 56.0,
-              "n_weeks": 12154,
-              "month_percentile": 66.7
+              "avg_return": 0.1865,
+              "win_rate": 55.9,
+              "n_weeks": 12128,
+              "month_percentile": 65.3
             }
           ],
-          "summary": "Läkemedel historiskt i november: +0.24%/vecka, 59% positiva veckor, percentil 88 (481 veckor)"
+          "summary": "Global historiskt i november: +0.24%/vecka, 58% positiva veckor, percentil 85 (1582 veckor)"
         },
         "consensus": {
           "n_agree": 3,
@@ -168,126 +168,40 @@
             "xgboost"
           ]
         },
-        "warnings": [
-          {
-            "reason": "overheat_reversal",
-            "detail": "4w return +5.5% is 5.1pp off its +10.7% peak in the last 8 weeks"
-          }
-        ],
+        "warnings": [],
         "backtest": {
           "weeks": 12,
-          "hit_rate_pct": 83.3,
-          "mae": 1.2575,
-          "last_pred_q50": 1.2204,
-          "last_actual": -1.544,
-          "last_error": 2.7643,
-          "last_direction_ok": false,
-          "date_from": "2026-08-24",
-          "date_to": "2026-11-16"
+          "hit_rate_pct": 75.0,
+          "mae": 1.0635,
+          "last_pred_q50": 1.4264,
+          "last_actual": 0.2752,
+          "last_error": 1.1512,
+          "last_direction_ok": true,
+          "date_from": "2026-08-31",
+          "date_to": "2026-11-23"
         },
-        "rationale": "80% hit-rate; 0.446pp MAE; 3/3 models agree (bullish); 83% hit-rate over last 12 weeks; cycle phase PANIC/CRISIS (bias -1.0, favors bonds, money-market, gold).",
+        "rationale": "64% hit-rate; 0.385pp MAE; 3/3 models agree (bullish); 75% hit-rate over last 12 weeks; cycle phase PANIC/CRISIS (bias -1.0, favors bonds, money-market, gold).",
         "charts": {
-          "ensemble": "top-2026-11-26/1506920/h1w_ensemble.png",
-          "individual": "top-2026-11-26/1506920/h1w_individual.png"
+          "ensemble": "top-2026-11-30/693994/h1w_ensemble.png",
+          "individual": "top-2026-11-30/693994/h1w_individual.png"
         },
         "sticky": true
       },
       {
-        "fund_id": "453",
-        "ppm_code": "928341",
-        "name": "Swedbank Robur Healthcare A",
-        "tags": "Aktiefond, Branschfond, Läkemedel",
-        "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/453",
-        "score": 100.22,
-        "hitrate_q50": 54.17,
-        "coverage_pct": 39.58,
-        "mae_q50": 0.5719,
-        "signal": "BUY",
-        "forecast": {
-          "q10": 0.0408,
-          "q50": 0.9298,
-          "q90": 1.5134
-        },
-        "seasonal": {
-          "month": 11,
-          "month_name": "november",
-          "verdict": "strong",
-          "lead": "Läkemedel",
-          "categories": [
-            {
-              "category": "Läkemedel",
-              "avg_return": 0.2371,
-              "win_rate": 59.0,
-              "n_weeks": 481,
-              "month_percentile": 87.5
-            },
-            {
-              "category": "Branschfond",
-              "avg_return": 0.2021,
-              "win_rate": 56.2,
-              "n_weeks": 2584,
-              "month_percentile": 70.8
-            },
-            {
-              "category": "Aktiefond",
-              "avg_return": 0.198,
-              "win_rate": 56.0,
-              "n_weeks": 12154,
-              "month_percentile": 66.7
-            }
-          ],
-          "summary": "Läkemedel historiskt i november: +0.24%/vecka, 59% positiva veckor, percentil 88 (481 veckor)"
-        },
-        "consensus": {
-          "n_agree": 3,
-          "n_models": 3,
-          "n_up": 3,
-          "n_down": 0,
-          "models": [
-            "gru",
-            "lstm",
-            "tcn",
-            "xgboost"
-          ]
-        },
-        "warnings": [
-          {
-            "reason": "overheat_reversal",
-            "detail": "4w return +3.9% is 5.4pp off its +9.3% peak in the last 8 weeks"
-          }
-        ],
-        "backtest": {
-          "weeks": 12,
-          "hit_rate_pct": 75.0,
-          "mae": 1.1985,
-          "last_pred_q50": 1.4861,
-          "last_actual": -2.0824,
-          "last_error": 3.5685,
-          "last_direction_ok": false,
-          "date_from": "2026-08-24",
-          "date_to": "2026-11-16"
-        },
-        "rationale": "54% hit-rate; 0.572pp MAE; 3/3 models agree (bullish); 75% hit-rate over last 12 weeks; cycle phase PANIC/CRISIS (bias -1.0, favors bonds, money-market, gold).",
-        "charts": {
-          "ensemble": "top-2026-11-26/453/h1w_ensemble.png",
-          "individual": "top-2026-11-26/453/h1w_individual.png"
-        }
-      },
-      {
-        "fund_id": "70371",
-        "ppm_code": "170894",
-        "name": "Franklin India A(acc)USD",
+        "fund_id": "43947",
+        "ppm_code": "469692",
+        "name": "Nordea Indienfond",
         "tags": "Aktiefond, Indien",
-        "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/70371",
-        "score": 93.449,
-        "hitrate_q50": 66.67,
-        "coverage_pct": 67.19,
-        "mae_q50": 0.561,
+        "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/43947",
+        "score": 85.422,
+        "hitrate_q50": 70.9,
+        "coverage_pct": 70.9,
+        "mae_q50": 0.5611,
         "signal": "BUY",
         "forecast": {
-          "q10": 0.3877,
-          "q50": 0.8938,
-          "q90": 2.5567
+          "q10": 0.8624,
+          "q50": 0.9862,
+          "q90": 2.9781
         },
         "seasonal": {
           "month": 11,
@@ -297,26 +211,26 @@
           "categories": [
             {
               "category": "Indien",
-              "avg_return": 0.2345,
-              "win_rate": 57.0,
-              "n_weeks": 446,
-              "month_percentile": 84.7
+              "avg_return": 0.2557,
+              "win_rate": 57.7,
+              "n_weeks": 447,
+              "month_percentile": 93.1
             },
             {
               "category": "Aktiefond",
-              "avg_return": 0.198,
-              "win_rate": 56.0,
-              "n_weeks": 12154,
-              "month_percentile": 66.7
+              "avg_return": 0.1865,
+              "win_rate": 55.9,
+              "n_weeks": 12128,
+              "month_percentile": 65.3
             }
           ],
-          "summary": "Indien historiskt i november: +0.23%/vecka, 57% positiva veckor, percentil 85 (446 veckor)"
+          "summary": "Indien historiskt i november: +0.26%/vecka, 58% positiva veckor, percentil 93 (447 veckor)"
         },
         "consensus": {
-          "n_agree": 2,
+          "n_agree": 3,
           "n_models": 3,
-          "n_up": 2,
-          "n_down": 1,
+          "n_up": 3,
+          "n_down": 0,
           "models": [
             "gru",
             "lstm",
@@ -326,66 +240,26 @@
         },
         "warnings": [
           {
-            "reason": "consensus",
-            "detail": "2↑ 1↓ of 3 models"
+            "reason": "backtest",
+            "detail": "backtest 41.7% < 60%"
           }
         ],
         "backtest": {
           "weeks": 12,
-          "hit_rate_pct": 66.7,
-          "mae": 1.8895,
-          "last_pred_q50": 1.0227,
-          "last_actual": 0.3609,
-          "last_error": 0.6617,
+          "hit_rate_pct": 41.7,
+          "mae": 1.7786,
+          "last_pred_q50": 1.286,
+          "last_actual": 1.9463,
+          "last_error": -0.6603,
           "last_direction_ok": true,
           "date_from": "2026-08-31",
           "date_to": "2026-11-23"
         },
-        "rationale": "67% hit-rate; 0.561pp MAE; 2/3 models agree (bullish); 67% hit-rate over last 12 weeks; cycle phase PANIC/CRISIS (bias -1.0, favors bonds, money-market, gold).",
+        "rationale": "71% hit-rate; 0.561pp MAE; 3/3 models agree (bullish); 42% hit-rate over last 12 weeks; cycle phase PANIC/CRISIS (bias -1.0, favors bonds, money-market, gold).",
         "charts": {
-          "ensemble": "top-2026-11-26/70371/h1w_ensemble.png",
-          "individual": "top-2026-11-26/70371/h1w_individual.png"
+          "ensemble": "top-2026-11-30/43947/h1w_ensemble.png",
+          "individual": "top-2026-11-30/43947/h1w_individual.png"
         }
-      }
-    ]
-  },
-  "rankings": {
-    "top_yield": [
-      {
-        "fund_id": "453",
-        "ppm_code": "928341",
-        "name": "Swedbank Robur Healthcare A",
-        "tags": "Aktiefond, Branschfond, Läkemedel",
-        "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/453",
-        "hitrate_q50": 54.17,
-        "coverage_pct": 39.58,
-        "mae_q50": 0.5719,
-        "forecast_q10": 0.6492,
-        "forecast_q50": 1.4738,
-        "forecast_q90": 1.6862,
-        "last_actual": -2.0824,
-        "momentum_4w": 0.9789,
-        "tritch_score": -1.0,
-        "tritch_phase": 0,
-        "signal": "BUY"
-      },
-      {
-        "fund_id": "70371",
-        "ppm_code": "170894",
-        "name": "Franklin India A(acc)USD",
-        "tags": "Aktiefond, Indien",
-        "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/70371",
-        "hitrate_q50": 66.67,
-        "coverage_pct": 67.19,
-        "mae_q50": 0.561,
-        "forecast_q10": 0.6353,
-        "forecast_q50": 1.4638,
-        "forecast_q90": 1.9795,
-        "last_actual": 0.3609,
-        "momentum_4w": 3.752,
-        "tritch_score": -1.0,
-        "tritch_phase": 0,
-        "signal": "BUY"
       },
       {
         "fund_id": "20949",
@@ -393,14 +267,128 @@
         "name": "Pictet-Premium Brands R EUR",
         "tags": "Aktiefond, Branschfond, Konsument",
         "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/20949",
-        "hitrate_q50": 57.81,
-        "coverage_pct": 50.52,
-        "mae_q50": 0.7203,
-        "forecast_q10": 0.2435,
-        "forecast_q50": 1.2725,
-        "forecast_q90": 1.7874,
-        "last_actual": 0.4348,
-        "momentum_4w": 0.2967,
+        "score": 62.78,
+        "hitrate_q50": 57.29,
+        "coverage_pct": 37.5,
+        "mae_q50": 0.7857,
+        "signal": "BUY",
+        "forecast": {
+          "q10": -0.0181,
+          "q50": 0.672,
+          "q90": 1.2364
+        },
+        "seasonal": {
+          "month": 11,
+          "month_name": "november",
+          "verdict": "strong",
+          "lead": "Branschfond",
+          "categories": [
+            {
+              "category": "Branschfond",
+              "avg_return": 0.1893,
+              "win_rate": 56.1,
+              "n_weeks": 2595,
+              "month_percentile": 68.1
+            },
+            {
+              "category": "Aktiefond",
+              "avg_return": 0.1865,
+              "win_rate": 55.9,
+              "n_weeks": 12128,
+              "month_percentile": 65.3
+            }
+          ],
+          "summary": "Branschfond historiskt i november: +0.19%/vecka, 56% positiva veckor, percentil 68 (2595 veckor)"
+        },
+        "consensus": {
+          "n_agree": 3,
+          "n_models": 3,
+          "n_up": 3,
+          "n_down": 0,
+          "models": [
+            "gru",
+            "lstm",
+            "tcn",
+            "xgboost"
+          ]
+        },
+        "warnings": [
+          {
+            "reason": "overheat_reversal",
+            "detail": "4w return +1.8% is 5.9pp off its +7.7% peak in the last 8 weeks"
+          }
+        ],
+        "backtest": {
+          "weeks": 12,
+          "hit_rate_pct": 66.7,
+          "mae": 1.3851,
+          "last_pred_q50": 1.4038,
+          "last_actual": 1.1655,
+          "last_error": 0.2383,
+          "last_direction_ok": true,
+          "date_from": "2026-08-31",
+          "date_to": "2026-11-23"
+        },
+        "rationale": "57% hit-rate; 0.786pp MAE; 3/3 models agree (bullish); 67% hit-rate over last 12 weeks; cycle phase PANIC/CRISIS (bias -1.0, favors bonds, money-market, gold).",
+        "charts": {
+          "ensemble": "top-2026-11-30/20949/h1w_ensemble.png",
+          "individual": "top-2026-11-30/20949/h1w_individual.png"
+        }
+      }
+    ]
+  },
+  "rankings": {
+    "top_yield": [
+      {
+        "fund_id": "20949",
+        "ppm_code": "923383",
+        "name": "Pictet-Premium Brands R EUR",
+        "tags": "Aktiefond, Branschfond, Konsument",
+        "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/20949",
+        "hitrate_q50": 57.29,
+        "coverage_pct": 37.5,
+        "mae_q50": 0.7857,
+        "forecast_q10": 0.4628,
+        "forecast_q50": 1.3951,
+        "forecast_q90": 1.8141,
+        "last_actual": 1.1655,
+        "momentum_4w": 0.4794,
+        "tritch_score": -1.0,
+        "tritch_phase": 0,
+        "signal": "BUY"
+      },
+      {
+        "fund_id": "693994",
+        "ppm_code": "465147",
+        "name": "Spiltan Globalfond Investmentbolag",
+        "tags": "Aktiefond, Global, Mix bolag",
+        "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/693994",
+        "hitrate_q50": 64.2,
+        "coverage_pct": 59.26,
+        "mae_q50": 0.385,
+        "forecast_q10": 0.7213,
+        "forecast_q50": 1.3522,
+        "forecast_q90": 1.7032,
+        "last_actual": 0.2752,
+        "momentum_4w": 1.086,
+        "tritch_score": -1.0,
+        "tritch_phase": 0,
+        "signal": "BUY"
+      },
+      {
+        "fund_id": "43947",
+        "ppm_code": "469692",
+        "name": "Nordea Indienfond",
+        "tags": "Aktiefond, Indien",
+        "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/43947",
+        "hitrate_q50": 70.9,
+        "coverage_pct": 70.9,
+        "mae_q50": 0.5611,
+        "forecast_q10": 0.8482,
+        "forecast_q50": 1.2796,
+        "forecast_q90": 3.1831,
+        "last_actual": 1.9463,
+        "momentum_4w": 3.9896,
         "tritch_score": -1.0,
         "tritch_phase": 0,
         "signal": "BUY"
@@ -413,32 +401,14 @@
         "name": "Ålandsbanken Euro Bond SEK",
         "tags": "Räntefond, Övriga, Obligationer",
         "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/476836",
-        "hitrate_q50": 85.85,
+        "hitrate_q50": 87.74,
         "coverage_pct": 95.28,
-        "mae_q50": 0.0456,
-        "forecast_q10": 0.0293,
-        "forecast_q50": 0.1854,
-        "forecast_q90": 0.3192,
-        "last_actual": 0.1905,
-        "momentum_4w": 0.1308,
-        "tritch_score": -1.0,
-        "tritch_phase": 0,
-        "signal": "HOLD"
-      },
-      {
-        "fund_id": "544596",
-        "ppm_code": "721506",
-        "name": "Storebrand Grön Obligation A SEK H",
-        "tags": "Räntefond, SEK, Obligationer, Mix bolag",
-        "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/544596",
-        "hitrate_q50": 87.63,
-        "coverage_pct": 91.75,
-        "mae_q50": 0.0588,
-        "forecast_q10": 0.03,
-        "forecast_q50": 0.1912,
-        "forecast_q90": 0.2982,
-        "last_actual": 0.0911,
-        "momentum_4w": 0.207,
+        "mae_q50": 0.0432,
+        "forecast_q10": -0.0232,
+        "forecast_q50": 0.1547,
+        "forecast_q90": 0.283,
+        "last_actual": 0.041,
+        "momentum_4w": 0.0616,
         "tritch_score": -1.0,
         "tritch_phase": 0,
         "signal": "HOLD"
@@ -449,14 +419,32 @@
         "name": "SEB Dynamisk Räntefond C SEK - Lux",
         "tags": "Räntefond, Övriga, Obligationer",
         "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/457577",
-        "hitrate_q50": 83.49,
-        "coverage_pct": 95.41,
-        "mae_q50": 0.0524,
-        "forecast_q10": -0.0275,
-        "forecast_q50": 0.1275,
-        "forecast_q90": 0.2169,
-        "last_actual": 0.0938,
-        "momentum_4w": 0.133,
+        "hitrate_q50": 85.32,
+        "coverage_pct": 92.66,
+        "mae_q50": 0.0488,
+        "forecast_q10": -0.0067,
+        "forecast_q50": 0.0686,
+        "forecast_q90": 0.1888,
+        "last_actual": 0.2349,
+        "momentum_4w": 0.1682,
+        "tritch_score": -1.0,
+        "tritch_phase": 0,
+        "signal": "HOLD"
+      },
+      {
+        "fund_id": "544596",
+        "ppm_code": "721506",
+        "name": "Storebrand Grön Obligation A SEK H",
+        "tags": "Räntefond, SEK, Obligationer, Mix bolag",
+        "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/544596",
+        "hitrate_q50": 86.6,
+        "coverage_pct": 88.66,
+        "mae_q50": 0.0593,
+        "forecast_q10": 0.0281,
+        "forecast_q50": 0.1733,
+        "forecast_q90": 0.2913,
+        "last_actual": 0.0911,
+        "momentum_4w": 0.207,
         "tritch_score": -1.0,
         "tritch_phase": 0,
         "signal": "HOLD"
@@ -464,55 +452,55 @@
     ],
     "top_balanced": [
       {
-        "fund_id": "70371",
-        "ppm_code": "170894",
-        "name": "Franklin India A(acc)USD",
+        "fund_id": "43947",
+        "ppm_code": "469692",
+        "name": "Nordea Indienfond",
         "tags": "Aktiefond, Indien",
-        "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/70371",
-        "hitrate_q50": 66.67,
-        "coverage_pct": 67.19,
-        "mae_q50": 0.561,
-        "forecast_q10": 0.6353,
-        "forecast_q50": 1.4638,
-        "forecast_q90": 1.9795,
-        "last_actual": 0.3609,
-        "momentum_4w": 3.752,
+        "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/43947",
+        "hitrate_q50": 70.9,
+        "coverage_pct": 70.9,
+        "mae_q50": 0.5611,
+        "forecast_q10": 0.8482,
+        "forecast_q50": 1.2796,
+        "forecast_q90": 3.1831,
+        "last_actual": 1.9463,
+        "momentum_4w": 3.9896,
         "tritch_score": -1.0,
         "tritch_phase": 0,
         "signal": "BUY"
       },
       {
-        "fund_id": "1506920",
-        "ppm_code": "255001",
-        "name": "DNB Health Care S",
-        "tags": "Aktiefond, Branschfond, Läkemedel",
-        "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/1506920",
-        "hitrate_q50": 80.0,
-        "coverage_pct": 71.67,
-        "mae_q50": 0.446,
-        "forecast_q10": 0.3435,
-        "forecast_q50": 1.1957,
-        "forecast_q90": 1.9216,
-        "last_actual": -1.544,
-        "momentum_4w": 1.366,
+        "fund_id": "693994",
+        "ppm_code": "465147",
+        "name": "Spiltan Globalfond Investmentbolag",
+        "tags": "Aktiefond, Global, Mix bolag",
+        "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/693994",
+        "hitrate_q50": 64.2,
+        "coverage_pct": 59.26,
+        "mae_q50": 0.385,
+        "forecast_q10": 0.7213,
+        "forecast_q50": 1.3522,
+        "forecast_q90": 1.7032,
+        "last_actual": 0.2752,
+        "momentum_4w": 1.086,
         "tritch_score": -1.0,
         "tritch_phase": 0,
         "signal": "BUY"
       },
       {
-        "fund_id": "453",
-        "ppm_code": "928341",
-        "name": "Swedbank Robur Healthcare A",
-        "tags": "Aktiefond, Branschfond, Läkemedel",
-        "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/453",
-        "hitrate_q50": 54.17,
-        "coverage_pct": 39.58,
-        "mae_q50": 0.5719,
-        "forecast_q10": 0.6492,
-        "forecast_q50": 1.4738,
-        "forecast_q90": 1.6862,
-        "last_actual": -2.0824,
-        "momentum_4w": 0.9789,
+        "fund_id": "20949",
+        "ppm_code": "923383",
+        "name": "Pictet-Premium Brands R EUR",
+        "tags": "Aktiefond, Branschfond, Konsument",
+        "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/20949",
+        "hitrate_q50": 57.29,
+        "coverage_pct": 37.5,
+        "mae_q50": 0.7857,
+        "forecast_q10": 0.4628,
+        "forecast_q50": 1.3951,
+        "forecast_q90": 1.8141,
+        "last_actual": 1.1655,
+        "momentum_4w": 0.4794,
         "tritch_score": -1.0,
         "tritch_phase": 0,
         "signal": "BUY"
@@ -520,55 +508,55 @@
     ],
     "top_trending": [
       {
-        "fund_id": "70371",
-        "ppm_code": "170894",
-        "name": "Franklin India A(acc)USD",
+        "fund_id": "43947",
+        "ppm_code": "469692",
+        "name": "Nordea Indienfond",
         "tags": "Aktiefond, Indien",
-        "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/70371",
-        "hitrate_q50": 66.67,
-        "coverage_pct": 67.19,
-        "mae_q50": 0.561,
-        "forecast_q10": 0.6353,
-        "forecast_q50": 1.4638,
-        "forecast_q90": 1.9795,
-        "last_actual": 0.3609,
-        "momentum_4w": 3.752,
+        "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/43947",
+        "hitrate_q50": 70.9,
+        "coverage_pct": 70.9,
+        "mae_q50": 0.5611,
+        "forecast_q10": 0.8482,
+        "forecast_q50": 1.2796,
+        "forecast_q90": 3.1831,
+        "last_actual": 1.9463,
+        "momentum_4w": 3.9896,
         "tritch_score": -1.0,
         "tritch_phase": 0,
         "signal": "BUY"
       },
       {
-        "fund_id": "475",
-        "ppm_code": "374421",
-        "name": "BGF World Healthscience A2",
-        "tags": "Aktiefond, Branschfond, Läkemedel",
-        "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/475",
-        "hitrate_q50": 56.77,
-        "coverage_pct": 41.67,
-        "mae_q50": 0.5813,
-        "forecast_q10": 0.6525,
-        "forecast_q50": 1.2085,
-        "forecast_q90": 1.6581,
-        "last_actual": 1.5746,
-        "momentum_4w": 0.9673,
+        "fund_id": "3101",
+        "ppm_code": "505586",
+        "name": "Carnegie Indienfond A",
+        "tags": "Aktiefond, Indien",
+        "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/3101",
+        "hitrate_q50": 67.19,
+        "coverage_pct": 69.27,
+        "mae_q50": 0.6254,
+        "forecast_q10": 0.8283,
+        "forecast_q50": 1.119,
+        "forecast_q90": 2.7507,
+        "last_actual": 2.0516,
+        "momentum_4w": 3.8621,
         "tritch_score": -1.0,
         "tritch_phase": 0,
         "signal": "BUY"
       },
       {
-        "fund_id": "20949",
-        "ppm_code": "923383",
-        "name": "Pictet-Premium Brands R EUR",
-        "tags": "Aktiefond, Branschfond, Konsument",
-        "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/20949",
-        "hitrate_q50": 57.81,
-        "coverage_pct": 50.52,
-        "mae_q50": 0.7203,
-        "forecast_q10": 0.2435,
-        "forecast_q50": 1.2725,
-        "forecast_q90": 1.7874,
-        "last_actual": 0.4348,
-        "momentum_4w": 0.2967,
+        "fund_id": "693994",
+        "ppm_code": "465147",
+        "name": "Spiltan Globalfond Investmentbolag",
+        "tags": "Aktiefond, Global, Mix bolag",
+        "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/693994",
+        "hitrate_q50": 64.2,
+        "coverage_pct": 59.26,
+        "mae_q50": 0.385,
+        "forecast_q10": 0.7213,
+        "forecast_q50": 1.3522,
+        "forecast_q90": 1.7032,
+        "last_actual": 0.2752,
+        "momentum_4w": 1.086,
         "tritch_score": -1.0,
         "tritch_phase": 0,
         "signal": "BUY"
@@ -576,93 +564,37 @@
     ],
     "top_winners": [
       {
-        "fund_id": "70371",
-        "ppm_code": "170894",
-        "name": "Franklin India A(acc)USD",
+        "fund_id": "43947",
+        "ppm_code": "469692",
+        "name": "Nordea Indienfond",
         "tags": "Aktiefond, Indien",
-        "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/70371",
-        "hitrate_q50": 66.67,
-        "coverage_pct": 67.19,
-        "mae_q50": 0.561,
-        "forecast_q10": 0.6353,
-        "forecast_q50": 1.4638,
-        "forecast_q90": 1.9795,
-        "last_actual": 0.3609,
-        "momentum_4w": 3.752,
+        "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/43947",
+        "hitrate_q50": 70.9,
+        "coverage_pct": 70.9,
+        "mae_q50": 0.5611,
+        "forecast_q10": 0.8482,
+        "forecast_q50": 1.2796,
+        "forecast_q90": 3.1831,
+        "last_actual": 1.9463,
+        "momentum_4w": 3.9896,
         "tritch_score": -1.0,
         "tritch_phase": 0,
         "signal": "BUY"
       },
       {
-        "fund_id": "1506920",
-        "ppm_code": "255001",
-        "name": "DNB Health Care S",
-        "tags": "Aktiefond, Branschfond, Läkemedel",
-        "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/1506920",
-        "hitrate_q50": 80.0,
-        "coverage_pct": 71.67,
-        "mae_q50": 0.446,
-        "forecast_q10": 0.3435,
-        "forecast_q50": 1.1957,
-        "forecast_q90": 1.9216,
-        "last_actual": -1.544,
-        "momentum_4w": 1.366,
-        "tritch_score": -1.0,
-        "tritch_phase": 0,
-        "signal": "BUY"
-      },
-      {
-        "fund_id": "453",
-        "ppm_code": "928341",
-        "name": "Swedbank Robur Healthcare A",
-        "tags": "Aktiefond, Branschfond, Läkemedel",
-        "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/453",
-        "hitrate_q50": 54.17,
-        "coverage_pct": 39.58,
-        "mae_q50": 0.5719,
-        "forecast_q10": 0.6492,
-        "forecast_q50": 1.4738,
-        "forecast_q90": 1.6862,
-        "last_actual": -2.0824,
-        "momentum_4w": 0.9789,
-        "tritch_score": -1.0,
-        "tritch_phase": 0,
-        "signal": "BUY"
-      }
-    ],
-    "top_overall": [
-      {
-        "fund_id": "453",
-        "ppm_code": "928341",
-        "name": "Swedbank Robur Healthcare A",
-        "tags": "Aktiefond, Branschfond, Läkemedel",
-        "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/453",
-        "hitrate_q50": 54.17,
-        "coverage_pct": 39.58,
-        "mae_q50": 0.5719,
-        "forecast_q10": 0.6492,
-        "forecast_q50": 1.4738,
-        "forecast_q90": 1.6862,
-        "last_actual": -2.0824,
-        "momentum_4w": 0.9789,
-        "tritch_score": -1.0,
-        "tritch_phase": 0,
-        "signal": "BUY"
-      },
-      {
-        "fund_id": "70371",
-        "ppm_code": "170894",
-        "name": "Franklin India A(acc)USD",
-        "tags": "Aktiefond, Indien",
-        "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/70371",
-        "hitrate_q50": 66.67,
-        "coverage_pct": 67.19,
-        "mae_q50": 0.561,
-        "forecast_q10": 0.6353,
-        "forecast_q50": 1.4638,
-        "forecast_q90": 1.9795,
-        "last_actual": 0.3609,
-        "momentum_4w": 3.752,
+        "fund_id": "693994",
+        "ppm_code": "465147",
+        "name": "Spiltan Globalfond Investmentbolag",
+        "tags": "Aktiefond, Global, Mix bolag",
+        "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/693994",
+        "hitrate_q50": 64.2,
+        "coverage_pct": 59.26,
+        "mae_q50": 0.385,
+        "forecast_q10": 0.7213,
+        "forecast_q50": 1.3522,
+        "forecast_q90": 1.7032,
+        "last_actual": 0.2752,
+        "momentum_4w": 1.086,
         "tritch_score": -1.0,
         "tritch_phase": 0,
         "signal": "BUY"
@@ -673,14 +605,70 @@
         "name": "Pictet-Premium Brands R EUR",
         "tags": "Aktiefond, Branschfond, Konsument",
         "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/20949",
-        "hitrate_q50": 57.81,
-        "coverage_pct": 50.52,
-        "mae_q50": 0.7203,
-        "forecast_q10": 0.2435,
-        "forecast_q50": 1.2725,
-        "forecast_q90": 1.7874,
-        "last_actual": 0.4348,
-        "momentum_4w": 0.2967,
+        "hitrate_q50": 57.29,
+        "coverage_pct": 37.5,
+        "mae_q50": 0.7857,
+        "forecast_q10": 0.4628,
+        "forecast_q50": 1.3951,
+        "forecast_q90": 1.8141,
+        "last_actual": 1.1655,
+        "momentum_4w": 0.4794,
+        "tritch_score": -1.0,
+        "tritch_phase": 0,
+        "signal": "BUY"
+      }
+    ],
+    "top_overall": [
+      {
+        "fund_id": "20949",
+        "ppm_code": "923383",
+        "name": "Pictet-Premium Brands R EUR",
+        "tags": "Aktiefond, Branschfond, Konsument",
+        "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/20949",
+        "hitrate_q50": 57.29,
+        "coverage_pct": 37.5,
+        "mae_q50": 0.7857,
+        "forecast_q10": 0.4628,
+        "forecast_q50": 1.3951,
+        "forecast_q90": 1.8141,
+        "last_actual": 1.1655,
+        "momentum_4w": 0.4794,
+        "tritch_score": -1.0,
+        "tritch_phase": 0,
+        "signal": "BUY"
+      },
+      {
+        "fund_id": "693994",
+        "ppm_code": "465147",
+        "name": "Spiltan Globalfond Investmentbolag",
+        "tags": "Aktiefond, Global, Mix bolag",
+        "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/693994",
+        "hitrate_q50": 64.2,
+        "coverage_pct": 59.26,
+        "mae_q50": 0.385,
+        "forecast_q10": 0.7213,
+        "forecast_q50": 1.3522,
+        "forecast_q90": 1.7032,
+        "last_actual": 0.2752,
+        "momentum_4w": 1.086,
+        "tritch_score": -1.0,
+        "tritch_phase": 0,
+        "signal": "BUY"
+      },
+      {
+        "fund_id": "43947",
+        "ppm_code": "469692",
+        "name": "Nordea Indienfond",
+        "tags": "Aktiefond, Indien",
+        "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/43947",
+        "hitrate_q50": 70.9,
+        "coverage_pct": 70.9,
+        "mae_q50": 0.5611,
+        "forecast_q10": 0.8482,
+        "forecast_q50": 1.2796,
+        "forecast_q90": 3.1831,
+        "last_actual": 1.9463,
+        "momentum_4w": 3.9896,
         "tritch_score": -1.0,
         "tritch_phase": 0,
         "signal": "BUY"
@@ -688,55 +676,55 @@
     ],
     "top_streak": [
       {
-        "fund_id": "70371",
-        "ppm_code": "170894",
-        "name": "Franklin India A(acc)USD",
+        "fund_id": "43947",
+        "ppm_code": "469692",
+        "name": "Nordea Indienfond",
         "tags": "Aktiefond, Indien",
-        "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/70371",
-        "hitrate_q50": 66.67,
-        "coverage_pct": 67.19,
-        "mae_q50": 0.561,
-        "forecast_q10": 0.6353,
-        "forecast_q50": 1.4638,
-        "forecast_q90": 1.9795,
-        "last_actual": 0.3609,
-        "momentum_4w": 3.752,
+        "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/43947",
+        "hitrate_q50": 70.9,
+        "coverage_pct": 70.9,
+        "mae_q50": 0.5611,
+        "forecast_q10": 0.8482,
+        "forecast_q50": 1.2796,
+        "forecast_q90": 3.1831,
+        "last_actual": 1.9463,
+        "momentum_4w": 3.9896,
         "tritch_score": -1.0,
         "tritch_phase": 0,
         "signal": "BUY"
       },
       {
-        "fund_id": "1506920",
-        "ppm_code": "255001",
-        "name": "DNB Health Care S",
-        "tags": "Aktiefond, Branschfond, Läkemedel",
-        "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/1506920",
-        "hitrate_q50": 80.0,
-        "coverage_pct": 71.67,
-        "mae_q50": 0.446,
-        "forecast_q10": 0.3435,
-        "forecast_q50": 1.1957,
-        "forecast_q90": 1.9216,
-        "last_actual": -1.544,
-        "momentum_4w": 1.366,
+        "fund_id": "693994",
+        "ppm_code": "465147",
+        "name": "Spiltan Globalfond Investmentbolag",
+        "tags": "Aktiefond, Global, Mix bolag",
+        "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/693994",
+        "hitrate_q50": 64.2,
+        "coverage_pct": 59.26,
+        "mae_q50": 0.385,
+        "forecast_q10": 0.7213,
+        "forecast_q50": 1.3522,
+        "forecast_q90": 1.7032,
+        "last_actual": 0.2752,
+        "momentum_4w": 1.086,
         "tritch_score": -1.0,
         "tritch_phase": 0,
         "signal": "BUY"
       },
       {
-        "fund_id": "453",
-        "ppm_code": "928341",
-        "name": "Swedbank Robur Healthcare A",
-        "tags": "Aktiefond, Branschfond, Läkemedel",
-        "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/453",
-        "hitrate_q50": 54.17,
-        "coverage_pct": 39.58,
-        "mae_q50": 0.5719,
-        "forecast_q10": 0.6492,
-        "forecast_q50": 1.4738,
-        "forecast_q90": 1.6862,
-        "last_actual": -2.0824,
-        "momentum_4w": 0.9789,
+        "fund_id": "20949",
+        "ppm_code": "923383",
+        "name": "Pictet-Premium Brands R EUR",
+        "tags": "Aktiefond, Branschfond, Konsument",
+        "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/20949",
+        "hitrate_q50": 57.29,
+        "coverage_pct": 37.5,
+        "mae_q50": 0.7857,
+        "forecast_q10": 0.4628,
+        "forecast_q50": 1.3951,
+        "forecast_q90": 1.8141,
+        "last_actual": 1.1655,
+        "momentum_4w": 0.4794,
         "tritch_score": -1.0,
         "tritch_phase": 0,
         "signal": "BUY"
