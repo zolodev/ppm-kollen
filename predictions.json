@@ -10,7 +10,104 @@
   ],
   "top_n_funds": 3,
   "winner_funds": 3,
-  "seasonal_month": null,
+  "seasonal_month": {
+    "month": 12,
+    "month_name": "december",
+    "strongest": [
+      {
+        "category": "Norge",
+        "avg_return": 0.4409,
+        "win_rate": 64.8,
+        "n_weeks": 389
+      },
+      {
+        "category": "Fastighetsbolag",
+        "avg_return": 0.3771,
+        "win_rate": 62.2,
+        "n_weeks": 249
+      },
+      {
+        "category": "Små-/medelstora bolag",
+        "avg_return": 0.3372,
+        "win_rate": 63.8,
+        "n_weeks": 1114
+      }
+    ],
+    "weakest": [
+      {
+        "category": "Euro",
+        "avg_return": -0.0258,
+        "win_rate": 48.4,
+        "n_weeks": 411
+      },
+      {
+        "category": "USA",
+        "avg_return": -0.0193,
+        "win_rate": 48.8,
+        "n_weeks": 1264
+      },
+      {
+        "category": "Reala",
+        "avg_return": -0.0137,
+        "win_rate": 48.4,
+        "n_weeks": 279
+      }
+    ],
+    "n_categories": 36,
+    "n_negative": 4,
+    "median_return": 0.0864,
+    "breadth": "mixed",
+    "remaining": {
+      "favours": [
+        {
+          "category": "Norge",
+          "avg_return": 0.6986,
+          "win_rate": 69.3,
+          "n_weeks": 218
+        },
+        {
+          "category": "Råvaror",
+          "avg_return": 0.5997,
+          "win_rate": 67.8,
+          "n_weeks": 183
+        },
+        {
+          "category": "Fastighetsbolag",
+          "avg_return": 0.4438,
+          "win_rate": 69.1,
+          "n_weeks": 139
+        }
+      ],
+      "n_categories": 36
+    },
+    "top_funds": [
+      {
+        "fund_id": "2011",
+        "name": "ISIN SE0000837239",
+        "avg_return": 0.9054,
+        "win_rate": 75.3,
+        "n_weeks": 89,
+        "n_years": 20
+      },
+      {
+        "fund_id": "137448",
+        "name": "ISIN FI0008813142",
+        "avg_return": 0.8928,
+        "win_rate": 73.8,
+        "n_weeks": 80,
+        "n_years": 18
+      },
+      {
+        "fund_id": "221608",
+        "name": "ISIN LU0424682077",
+        "avg_return": 0.8756,
+        "win_rate": 71.8,
+        "n_weeks": 71,
+        "n_years": 16
+      }
+    ],
+    "n_excluded": 4
+  },
   "horizons": {
     "1w": [
       {
@@ -19,17 +116,46 @@
         "name": "Spiltan Globalfond Investmentbolag",
         "tags": "Aktiefond, Global, Mix bolag",
         "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/693994",
-        "score": 118.138,
+        "score": 116.84,
         "hitrate_q50": 61.73,
         "coverage_pct": 54.32,
         "mae_q50": 0.4245,
         "signal": "HOLD",
         "forecast": {
-          "q10": 0.3433,
-          "q50": 0.8069,
-          "q90": 1.3544
+          "q10": 0.345,
+          "q50": 0.7993,
+          "q90": 1.3699
         },
-        "seasonal": null,
+        "seasonal": {
+          "month": 12,
+          "month_name": "december",
+          "verdict": "weak",
+          "lead": "Global",
+          "categories": [
+            {
+              "category": "Mix bolag",
+              "avg_return": 0.0429,
+              "win_rate": 51.5,
+              "n_weeks": 3133,
+              "month_percentile": 37.5
+            },
+            {
+              "category": "Global",
+              "avg_return": 0.0367,
+              "win_rate": 52.1,
+              "n_weeks": 1630,
+              "month_percentile": 31.9
+            },
+            {
+              "category": "Aktiefond",
+              "avg_return": 0.14,
+              "win_rate": 54.6,
+              "n_weeks": 12513,
+              "month_percentile": 73.6
+            }
+          ],
+          "summary": "Global hör historiskt till de svagaste i december: +0.04%/vecka, 52% positiva veckor (1630 veckor)"
+        },
         "consensus": {
           "n_agree": 3,
           "n_models": 3,
@@ -42,14 +168,19 @@
             "xgboost"
           ]
         },
-        "warnings": [],
+        "warnings": [
+          {
+            "reason": "seasonal_weak",
+            "detail": "Global hör historiskt till de svagaste i december: +0.04%/vecka, 52% positiva veckor (1630 veckor)"
+          }
+        ],
         "backtest": {
           "weeks": 12,
           "hit_rate_pct": 75.0,
-          "mae": 1.0061,
-          "last_pred_q50": 1.3466,
+          "mae": 1.0147,
+          "last_pred_q50": 1.309,
           "last_actual": 1.5789,
-          "last_error": -0.2323,
+          "last_error": -0.2699,
           "last_direction_ok": true,
           "date_from": "2026-08-31",
           "date_to": "2026-11-23"
@@ -67,17 +198,39 @@
         "name": "UB Infra A",
         "tags": "Aktiefond, Branschfond, Infrastruktur",
         "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/600081",
-        "score": 162.947,
+        "score": 163.661,
         "hitrate_q50": 65.14,
         "coverage_pct": 77.98,
         "mae_q50": 0.3553,
         "signal": "BUY",
         "forecast": {
-          "q10": 0.2307,
-          "q50": 0.9108,
-          "q90": 1.5367
+          "q10": 0.2252,
+          "q50": 0.9126,
+          "q90": 1.5392
         },
-        "seasonal": null,
+        "seasonal": {
+          "month": 12,
+          "month_name": "december",
+          "verdict": "strong",
+          "lead": "Aktiefond",
+          "categories": [
+            {
+              "category": "Aktiefond",
+              "avg_return": 0.14,
+              "win_rate": 54.6,
+              "n_weeks": 12513,
+              "month_percentile": 73.6
+            },
+            {
+              "category": "Branschfond",
+              "avg_return": 0.1069,
+              "win_rate": 54.0,
+              "n_weeks": 2677,
+              "month_percentile": 65.3
+            }
+          ],
+          "summary": "Aktiefond historiskt i december: +0.14%/vecka, 55% positiva veckor, percentil 74 (12513 veckor)"
+        },
         "consensus": {
           "n_agree": 3,
           "n_models": 3,
@@ -99,10 +252,10 @@
         "backtest": {
           "weeks": 12,
           "hit_rate_pct": 83.3,
-          "mae": 0.9977,
-          "last_pred_q50": 1.3697,
+          "mae": 0.9918,
+          "last_pred_q50": 1.3983,
           "last_actual": 1.726,
-          "last_error": -0.3562,
+          "last_error": -0.3277,
           "last_direction_ok": true,
           "date_from": "2026-08-31",
           "date_to": "2026-11-23"
@@ -119,17 +272,39 @@
         "name": "Carnegie Indienfond A",
         "tags": "Aktiefond, Indien",
         "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/3101",
-        "score": 91.516,
+        "score": 95.359,
         "hitrate_q50": 65.62,
         "coverage_pct": 68.23,
         "mae_q50": 0.61,
         "signal": "BUY",
         "forecast": {
-          "q10": 0.5041,
-          "q50": 1.0252,
-          "q90": 2.8438
+          "q10": 0.5007,
+          "q50": 1.1127,
+          "q90": 2.9
         },
-        "seasonal": null,
+        "seasonal": {
+          "month": 12,
+          "month_name": "december",
+          "verdict": "weak",
+          "lead": "Indien",
+          "categories": [
+            {
+              "category": "Indien",
+              "avg_return": 0.0119,
+              "win_rate": 51.1,
+              "n_weeks": 464,
+              "month_percentile": 15.3
+            },
+            {
+              "category": "Aktiefond",
+              "avg_return": 0.14,
+              "win_rate": 54.6,
+              "n_weeks": 12513,
+              "month_percentile": 73.6
+            }
+          ],
+          "summary": "Indien hör historiskt till de svagaste i december: +0.01%/vecka, 51% positiva veckor (464 veckor)"
+        },
         "consensus": {
           "n_agree": 2,
           "n_models": 3,
@@ -148,6 +323,10 @@
             "detail": "2↑ 1↓ of 3 models"
           },
           {
+            "reason": "seasonal_weak",
+            "detail": "Indien hör historiskt till de svagaste i december: +0.01%/vecka, 51% positiva veckor (464 veckor)"
+          },
+          {
             "reason": "backtest",
             "detail": "backtest 58.3% < 60%"
           }
@@ -155,10 +334,10 @@
         "backtest": {
           "weeks": 12,
           "hit_rate_pct": 58.3,
-          "mae": 1.9475,
-          "last_pred_q50": 1.5296,
+          "mae": 1.9549,
+          "last_pred_q50": 1.7055,
           "last_actual": -0.1181,
-          "last_error": 1.6477,
+          "last_error": 1.8236,
           "last_direction_ok": false,
           "date_from": "2026-08-31",
           "date_to": "2026-11-23"
@@ -546,19 +725,19 @@
         "signal": "BUY"
       },
       {
-        "fund_id": "43947",
-        "ppm_code": "469692",
-        "name": "Nordea Indienfond",
-        "tags": "Aktiefond, Indien",
-        "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/43947",
-        "hitrate_q50": 71.96,
-        "coverage_pct": 70.9,
-        "mae_q50": 0.5608,
-        "forecast_q10": 0.8376,
-        "forecast_q50": 1.3025,
-        "forecast_q90": 3.6961,
-        "last_actual": 1.0128,
-        "momentum_4w": 3.7562,
+        "fund_id": "1506920",
+        "ppm_code": "255001",
+        "name": "DNB Health Care S",
+        "tags": "Aktiefond, Branschfond, Läkemedel",
+        "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/1506920",
+        "hitrate_q50": 70.49,
+        "coverage_pct": 77.05,
+        "mae_q50": 0.496,
+        "forecast_q10": 0.6518,
+        "forecast_q50": 1.3224,
+        "forecast_q90": 2.2241,
+        "last_actual": 3.0685,
+        "momentum_4w": 1.7286,
         "tritch_score": -1.0,
         "tritch_phase": 0,
         "signal": "BUY"
