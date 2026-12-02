@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-01",
+  "generated": "2026-12-02",
   "week_from": "2026-11-23",
   "min_coverage_pct": 60.0,
   "seasonal_month": 12,
@@ -7,7 +7,7 @@
   "counts": {
     "total": 237,
     "recommended": 3,
-    "low_coverage": 79
+    "low_coverage": 83
   },
   "funds": [
     {
@@ -22,15 +22,11 @@
       "streak_dir": "up",
       "momentum_4w": 1.029,
       "trend": "up",
-      "hitrate_q50": 66.06,
+      "hitrate_q50": 65.14,
       "coverage_pct": 77.98,
       "recommended": true,
       "low_coverage": false,
-      "seasonal": {
-        "verdict": "strong",
-        "lead": "Aktiefond",
-        "pct": 73.6
-      }
+      "seasonal": null
     },
     {
       "fund_id": "693994",
@@ -48,33 +44,25 @@
       "coverage_pct": 54.32,
       "recommended": true,
       "low_coverage": true,
-      "seasonal": {
-        "verdict": "weak",
-        "lead": "Global",
-        "pct": 31.9
-      }
+      "seasonal": null
     },
     {
-      "fund_id": "43947",
-      "ppm_code": "469692",
-      "name": "Nordea Indienfond",
+      "fund_id": "3101",
+      "ppm_code": "505586",
+      "name": "Carnegie Indienfond A",
       "tags": "Aktiefond, Indien",
-      "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/43947",
-      "change_pct": 1.013,
-      "direction": "up",
-      "streak": 5,
-      "streak_dir": "up",
-      "momentum_4w": 3.756,
+      "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/3101",
+      "change_pct": -0.118,
+      "direction": "down",
+      "streak": 1,
+      "streak_dir": "down",
+      "momentum_4w": 3.32,
       "trend": "up",
-      "hitrate_q50": 72.49,
-      "coverage_pct": 70.9,
+      "hitrate_q50": 65.62,
+      "coverage_pct": 68.23,
       "recommended": true,
       "low_coverage": false,
-      "seasonal": {
-        "verdict": "weak",
-        "lead": "Indien",
-        "pct": 15.3
-      }
+      "seasonal": null
     },
     {
       "fund_id": "1376",
@@ -88,15 +76,11 @@
       "streak_dir": "up",
       "momentum_4w": 1.92,
       "trend": "up",
-      "hitrate_q50": 56.25,
-      "coverage_pct": 79.69,
+      "hitrate_q50": 50.0,
+      "coverage_pct": 80.73,
       "recommended": false,
       "low_coverage": false,
-      "seasonal": {
-        "verdict": "strong",
-        "lead": "Aktiefond",
-        "pct": 73.6
-      }
+      "seasonal": null
     },
     {
       "fund_id": "459",
@@ -110,15 +94,11 @@
       "streak_dir": "up",
       "momentum_4w": 2.661,
       "trend": "up",
-      "hitrate_q50": 58.85,
-      "coverage_pct": 55.21,
+      "hitrate_q50": 57.81,
+      "coverage_pct": 54.69,
       "recommended": false,
       "low_coverage": true,
-      "seasonal": {
-        "verdict": "strong",
-        "lead": "Aktiefond",
-        "pct": 73.6
-      }
+      "seasonal": null
     },
     {
       "fund_id": "455",
@@ -132,8 +112,8 @@
       "streak_dir": "up",
       "momentum_4w": 3.062,
       "trend": "up",
-      "hitrate_q50": 77.46,
-      "coverage_pct": 32.37,
+      "hitrate_q50": 73.99,
+      "coverage_pct": 30.06,
       "recommended": false,
       "low_coverage": true,
       "seasonal": null
@@ -150,15 +130,11 @@
       "streak_dir": "up",
       "momentum_4w": 2.398,
       "trend": "up",
-      "hitrate_q50": 72.52,
-      "coverage_pct": 81.68,
+      "hitrate_q50": 75.57,
+      "coverage_pct": 80.15,
       "recommended": false,
       "low_coverage": false,
-      "seasonal": {
-        "verdict": "strong",
-        "lead": "Fastighetsbolag",
-        "pct": 95.8
-      }
+      "seasonal": null
     },
     {
       "fund_id": "492",
@@ -173,14 +149,10 @@
       "momentum_4w": 0.737,
       "trend": "up",
       "hitrate_q50": 46.35,
-      "coverage_pct": 42.19,
+      "coverage_pct": 43.23,
       "recommended": false,
       "low_coverage": true,
-      "seasonal": {
-        "verdict": "strong",
-        "lead": "Aktiefond",
-        "pct": 73.6
-      }
+      "seasonal": null
     },
     {
       "fund_id": "334858",
@@ -195,14 +167,10 @@
       "momentum_4w": -0.766,
       "trend": "down",
       "hitrate_q50": 42.14,
-      "coverage_pct": 30.0,
+      "coverage_pct": 34.29,
       "recommended": false,
       "low_coverage": true,
-      "seasonal": {
-        "verdict": "strong",
-        "lead": "Råvaror",
-        "pct": 84.7
-      }
+      "seasonal": null
     },
     {
       "fund_id": "350",
@@ -216,15 +184,11 @@
       "streak_dir": "up",
       "momentum_4w": 2.007,
       "trend": "up",
-      "hitrate_q50": 68.23,
-      "coverage_pct": 69.79,
+      "hitrate_q50": 69.27,
+      "coverage_pct": 70.31,
       "recommended": false,
       "low_coverage": false,
-      "seasonal": {
-        "verdict": "strong",
-        "lead": "Fastighetsbolag",
-        "pct": 95.8
-      }
+      "seasonal": null
     },
     {
       "fund_id": "1263",
@@ -238,15 +202,11 @@
       "streak_dir": "up",
       "momentum_4w": 0.181,
       "trend": "flat",
-      "hitrate_q50": 45.83,
-      "coverage_pct": 74.48,
+      "hitrate_q50": 44.79,
+      "coverage_pct": 75.0,
       "recommended": false,
       "low_coverage": false,
-      "seasonal": {
-        "verdict": "neutral",
-        "lead": "Japan",
-        "pct": 62.5
-      }
+      "seasonal": null
     },
     {
       "fund_id": "1324",
@@ -260,15 +220,11 @@
       "streak_dir": "up",
       "momentum_4w": 0.644,
       "trend": "up",
-      "hitrate_q50": 56.77,
-      "coverage_pct": 64.58,
+      "hitrate_q50": 56.25,
+      "coverage_pct": 67.19,
       "recommended": false,
       "low_coverage": false,
-      "seasonal": {
-        "verdict": "neutral",
-        "lead": "Japan",
-        "pct": 62.5
-      }
+      "seasonal": null
     },
     {
       "fund_id": "198508",
@@ -282,15 +238,11 @@
       "streak_dir": "up",
       "momentum_4w": 0.943,
       "trend": "up",
-      "hitrate_q50": 70.78,
-      "coverage_pct": 74.68,
+      "hitrate_q50": 71.43,
+      "coverage_pct": 75.32,
       "recommended": false,
       "low_coverage": false,
-      "seasonal": {
-        "verdict": "strong",
-        "lead": "Aktiefond",
-        "pct": 73.6
-      }
+      "seasonal": null
     },
     {
       "fund_id": "910093",
@@ -308,11 +260,7 @@
       "coverage_pct": 55.17,
       "recommended": false,
       "low_coverage": true,
-      "seasonal": {
-        "verdict": "strong",
-        "lead": "Tillväxtmarknader",
-        "pct": 70.8
-      }
+      "seasonal": null
     },
     {
       "fund_id": "459035",
@@ -330,11 +278,7 @@
       "coverage_pct": 83.04,
       "recommended": false,
       "low_coverage": false,
-      "seasonal": {
-        "verdict": "strong",
-        "lead": "Aktiefond",
-        "pct": 73.6
-      }
+      "seasonal": null
     },
     {
       "fund_id": "143369",
@@ -349,14 +293,10 @@
       "momentum_4w": -0.5,
       "trend": "down",
       "hitrate_q50": 40.61,
-      "coverage_pct": 77.58,
+      "coverage_pct": 76.36,
       "recommended": false,
       "low_coverage": false,
-      "seasonal": {
-        "verdict": "strong",
-        "lead": "Aktiefond",
-        "pct": 73.6
-      }
+      "seasonal": null
     },
     {
       "fund_id": "2012",
@@ -370,8 +310,8 @@
       "streak_dir": "up",
       "momentum_4w": 0.858,
       "trend": "up",
-      "hitrate_q50": 64.02,
-      "coverage_pct": 54.5,
+      "hitrate_q50": 63.49,
+      "coverage_pct": 51.85,
       "recommended": false,
       "low_coverage": true,
       "seasonal": null
@@ -388,15 +328,11 @@
       "streak_dir": "up",
       "momentum_4w": -0.614,
       "trend": "down",
-      "hitrate_q50": 73.81,
+      "hitrate_q50": 71.43,
       "coverage_pct": 78.57,
       "recommended": false,
       "low_coverage": false,
-      "seasonal": {
-        "verdict": "weak",
-        "lead": "Global",
-        "pct": 31.9
-      }
+      "seasonal": null
     },
     {
       "fund_id": "2155",
@@ -410,15 +346,11 @@
       "streak_dir": "up",
       "momentum_4w": -0.291,
       "trend": "flat",
-      "hitrate_q50": 41.15,
-      "coverage_pct": 67.19,
+      "hitrate_q50": 40.62,
+      "coverage_pct": 67.71,
       "recommended": false,
       "low_coverage": false,
-      "seasonal": {
-        "verdict": "strong",
-        "lead": "Tillväxtmarknader",
-        "pct": 70.8
-      }
+      "seasonal": null
     },
     {
       "fund_id": "135",
@@ -433,14 +365,10 @@
       "momentum_4w": -0.937,
       "trend": "down",
       "hitrate_q50": 39.58,
-      "coverage_pct": 63.02,
+      "coverage_pct": 63.54,
       "recommended": false,
       "low_coverage": false,
-      "seasonal": {
-        "verdict": "strong",
-        "lead": "Asien ex Japan",
-        "pct": 79.2
-      }
+      "seasonal": null
     },
     {
       "fund_id": "2138",
@@ -455,14 +383,10 @@
       "momentum_4w": -0.549,
       "trend": "down",
       "hitrate_q50": 39.58,
-      "coverage_pct": 63.54,
+      "coverage_pct": 64.06,
       "recommended": false,
       "low_coverage": false,
-      "seasonal": {
-        "verdict": "strong",
-        "lead": "Tillväxtmarknader",
-        "pct": 70.8
-      }
+      "seasonal": null
     },
     {
       "fund_id": "909774",
@@ -477,14 +401,10 @@
       "momentum_4w": 1.727,
       "trend": "up",
       "hitrate_q50": 66.67,
-      "coverage_pct": 36.67,
+      "coverage_pct": 35.0,
       "recommended": false,
       "low_coverage": true,
-      "seasonal": {
-        "verdict": "strong",
-        "lead": "Aktiefond",
-        "pct": 73.6
-      }
+      "seasonal": null
     },
     {
       "fund_id": "1011686",
@@ -499,14 +419,10 @@
       "momentum_4w": 1.215,
       "trend": "up",
       "hitrate_q50": 46.54,
-      "coverage_pct": 27.67,
+      "coverage_pct": 30.82,
       "recommended": false,
       "low_coverage": true,
-      "seasonal": {
-        "verdict": "neutral",
-        "lead": "Kina",
-        "pct": 45.8
-      }
+      "seasonal": null
     },
     {
       "fund_id": "473",
@@ -524,11 +440,7 @@
       "coverage_pct": 56.25,
       "recommended": false,
       "low_coverage": true,
-      "seasonal": {
-        "verdict": "weak",
-        "lead": "Läkemedel",
-        "pct": 29.2
-      }
+      "seasonal": null
     },
     {
       "fund_id": "1506920",
@@ -542,15 +454,11 @@
       "streak_dir": "up",
       "momentum_4w": 1.729,
       "trend": "up",
-      "hitrate_q50": 68.85,
-      "coverage_pct": 80.33,
+      "hitrate_q50": 70.49,
+      "coverage_pct": 77.05,
       "recommended": false,
       "low_coverage": false,
-      "seasonal": {
-        "verdict": "weak",
-        "lead": "Läkemedel",
-        "pct": 29.2
-      }
+      "seasonal": null
     },
     {
       "fund_id": "112622",
@@ -564,15 +472,11 @@
       "streak_dir": "up",
       "momentum_4w": -0.809,
       "trend": "down",
-      "hitrate_q50": 76.97,
-      "coverage_pct": 75.28,
+      "hitrate_q50": 78.09,
+      "coverage_pct": 74.72,
       "recommended": false,
       "low_coverage": false,
-      "seasonal": {
-        "verdict": "strong",
-        "lead": "Aktiefond",
-        "pct": 73.6
-      }
+      "seasonal": null
     },
     {
       "fund_id": "316507",
@@ -586,15 +490,11 @@
       "streak_dir": "up",
       "momentum_4w": -0.554,
       "trend": "down",
-      "hitrate_q50": 80.43,
+      "hitrate_q50": 82.61,
       "coverage_pct": 36.96,
       "recommended": false,
       "low_coverage": true,
-      "seasonal": {
-        "verdict": "strong",
-        "lead": "Råvaror",
-        "pct": 84.7
-      }
+      "seasonal": null
     },
     {
       "fund_id": "1604",
@@ -608,15 +508,11 @@
       "streak_dir": "up",
       "momentum_4w": 0.832,
       "trend": "up",
-      "hitrate_q50": 67.71,
-      "coverage_pct": 52.08,
+      "hitrate_q50": 70.83,
+      "coverage_pct": 52.6,
       "recommended": false,
       "low_coverage": true,
-      "seasonal": {
-        "verdict": "weak",
-        "lead": "USA",
-        "pct": 4.2
-      }
+      "seasonal": null
     },
     {
       "fund_id": "2821",
@@ -631,14 +527,10 @@
       "momentum_4w": -1.294,
       "trend": "down",
       "hitrate_q50": 50.0,
-      "coverage_pct": 48.96,
+      "coverage_pct": 49.48,
       "recommended": false,
       "low_coverage": true,
-      "seasonal": {
-        "verdict": "strong",
-        "lead": "Råvaror",
-        "pct": 84.7
-      }
+      "seasonal": null
     },
     {
       "fund_id": "142",
@@ -656,11 +548,7 @@
       "coverage_pct": 61.46,
       "recommended": false,
       "low_coverage": false,
-      "seasonal": {
-        "verdict": "strong",
-        "lead": "Asien ex Japan",
-        "pct": 79.2
-      }
+      "seasonal": null
     },
     {
       "fund_id": "166",
@@ -675,14 +563,10 @@
       "momentum_4w": -0.615,
       "trend": "down",
       "hitrate_q50": 41.88,
-      "coverage_pct": 62.83,
+      "coverage_pct": 61.26,
       "recommended": false,
       "low_coverage": false,
-      "seasonal": {
-        "verdict": "strong",
-        "lead": "Asien ex Japan",
-        "pct": 79.2
-      }
+      "seasonal": null
     },
     {
       "fund_id": "2801",
@@ -696,15 +580,11 @@
       "streak_dir": "up",
       "momentum_4w": 0.897,
       "trend": "up",
-      "hitrate_q50": 68.23,
-      "coverage_pct": 36.98,
+      "hitrate_q50": 68.75,
+      "coverage_pct": 38.02,
       "recommended": false,
       "low_coverage": true,
-      "seasonal": {
-        "verdict": "strong",
-        "lead": "Små-/medelstora bolag",
-        "pct": 93.1
-      }
+      "seasonal": null
     },
     {
       "fund_id": "799913",
@@ -718,15 +598,11 @@
       "streak_dir": "up",
       "momentum_4w": 0.378,
       "trend": "flat",
-      "hitrate_q50": 64.29,
-      "coverage_pct": 65.71,
+      "hitrate_q50": 58.57,
+      "coverage_pct": 67.14,
       "recommended": false,
       "low_coverage": false,
-      "seasonal": {
-        "verdict": "mixed",
-        "lead": "Små-/medelstora bolag",
-        "pct": 93.1
-      }
+      "seasonal": null
     },
     {
       "fund_id": "73",
@@ -744,11 +620,7 @@
       "coverage_pct": 42.19,
       "recommended": false,
       "low_coverage": true,
-      "seasonal": {
-        "verdict": "neutral",
-        "lead": "Kina",
-        "pct": 45.8
-      }
+      "seasonal": null
     },
     {
       "fund_id": "453",
@@ -763,14 +635,10 @@
       "momentum_4w": 1.272,
       "trend": "up",
       "hitrate_q50": 54.17,
-      "coverage_pct": 32.81,
+      "coverage_pct": 33.33,
       "recommended": false,
       "low_coverage": true,
-      "seasonal": {
-        "verdict": "weak",
-        "lead": "Läkemedel",
-        "pct": 29.2
-      }
+      "seasonal": null
     },
     {
       "fund_id": "464",
@@ -788,11 +656,7 @@
       "coverage_pct": 41.67,
       "recommended": false,
       "low_coverage": true,
-      "seasonal": {
-        "verdict": "weak",
-        "lead": "Läkemedel",
-        "pct": 29.2
-      }
+      "seasonal": null
     },
     {
       "fund_id": "39648",
@@ -806,15 +670,11 @@
       "streak_dir": "up",
       "momentum_4w": 0.877,
       "trend": "up",
-      "hitrate_q50": 68.75,
+      "hitrate_q50": 69.27,
       "coverage_pct": 61.98,
       "recommended": false,
       "low_coverage": false,
-      "seasonal": {
-        "verdict": "weak",
-        "lead": "Värdebolag",
-        "pct": 9.7
-      }
+      "seasonal": null
     },
     {
       "fund_id": "1996",
@@ -828,15 +688,11 @@
       "streak_dir": "up",
       "momentum_4w": 0.145,
       "trend": "flat",
-      "hitrate_q50": 62.5,
-      "coverage_pct": 41.67,
+      "hitrate_q50": 60.94,
+      "coverage_pct": 41.15,
       "recommended": false,
       "low_coverage": true,
-      "seasonal": {
-        "verdict": "strong",
-        "lead": "Små-/medelstora bolag",
-        "pct": 93.1
-      }
+      "seasonal": null
     },
     {
       "fund_id": "2014",
@@ -850,15 +706,11 @@
       "streak_dir": "up",
       "momentum_4w": 0.49,
       "trend": "flat",
-      "hitrate_q50": 65.1,
-      "coverage_pct": 59.9,
+      "hitrate_q50": 65.62,
+      "coverage_pct": 58.33,
       "recommended": false,
       "low_coverage": true,
-      "seasonal": {
-        "verdict": "strong",
-        "lead": "Små-/medelstora bolag",
-        "pct": 93.1
-      }
+      "seasonal": null
     },
     {
       "fund_id": "20949",
@@ -876,11 +728,7 @@
       "coverage_pct": 36.98,
       "recommended": false,
       "low_coverage": true,
-      "seasonal": {
-        "verdict": "strong",
-        "lead": "Aktiefond",
-        "pct": 73.6
-      }
+      "seasonal": null
     },
     {
       "fund_id": "2006",
@@ -894,15 +742,11 @@
       "streak_dir": "up",
       "momentum_4w": 0.534,
       "trend": "up",
-      "hitrate_q50": 65.62,
-      "coverage_pct": 45.83,
+      "hitrate_q50": 66.15,
+      "coverage_pct": 46.35,
       "recommended": false,
       "low_coverage": true,
-      "seasonal": {
-        "verdict": "strong",
-        "lead": "Små-/medelstora bolag",
-        "pct": 93.1
-      }
+      "seasonal": null
     },
     {
       "fund_id": "1949",
@@ -916,15 +760,11 @@
       "streak_dir": "up",
       "momentum_4w": 0.383,
       "trend": "flat",
-      "hitrate_q50": 71.35,
+      "hitrate_q50": 70.31,
       "coverage_pct": 62.5,
       "recommended": false,
       "low_coverage": false,
-      "seasonal": {
-        "verdict": "strong",
-        "lead": "Sverige",
-        "pct": 90.3
-      }
+      "seasonal": null
     },
     {
       "fund_id": "1288",
@@ -938,15 +778,11 @@
       "streak_dir": "up",
       "momentum_4w": -0.293,
       "trend": "flat",
-      "hitrate_q50": 51.56,
-      "coverage_pct": 72.4,
+      "hitrate_q50": 47.4,
+      "coverage_pct": 74.48,
       "recommended": false,
       "low_coverage": false,
-      "seasonal": {
-        "verdict": "neutral",
-        "lead": "Japan",
-        "pct": 62.5
-      }
+      "seasonal": null
     },
     {
       "fund_id": "68",
@@ -961,14 +797,10 @@
       "momentum_4w": 0.052,
       "trend": "flat",
       "hitrate_q50": 54.69,
-      "coverage_pct": 52.08,
+      "coverage_pct": 52.6,
       "recommended": false,
       "low_coverage": true,
-      "seasonal": {
-        "verdict": "neutral",
-        "lead": "Kina",
-        "pct": 45.8
-      }
+      "seasonal": null
     },
     {
       "fund_id": "1268",
@@ -982,15 +814,11 @@
       "streak_dir": "up",
       "momentum_4w": -0.311,
       "trend": "flat",
-      "hitrate_q50": 49.48,
-      "coverage_pct": 71.35,
+      "hitrate_q50": 47.92,
+      "coverage_pct": 70.83,
       "recommended": false,
       "low_coverage": false,
-      "seasonal": {
-        "verdict": "neutral",
-        "lead": "Japan",
-        "pct": 62.5
-      }
+      "seasonal": null
     },
     {
       "fund_id": "1599",
@@ -1005,14 +833,10 @@
       "momentum_4w": 0.532,
       "trend": "up",
       "hitrate_q50": 63.02,
-      "coverage_pct": 45.31,
+      "coverage_pct": 44.27,
       "recommended": false,
       "low_coverage": true,
-      "seasonal": {
-        "verdict": "weak",
-        "lead": "USA",
-        "pct": 4.2
-      }
+      "seasonal": null
     },
     {
       "fund_id": "347",
@@ -1027,14 +851,10 @@
       "momentum_4w": 1.292,
       "trend": "up",
       "hitrate_q50": 72.92,
-      "coverage_pct": 76.04,
+      "coverage_pct": 75.52,
       "recommended": false,
       "low_coverage": false,
-      "seasonal": {
-        "verdict": "strong",
-        "lead": "Fastighetsbolag",
-        "pct": 95.8
-      }
+      "seasonal": null
     },
     {
       "fund_id": "221608",
@@ -1048,10 +868,10 @@
       "streak_dir": "up",
       "momentum_4w": 0.989,
       "trend": "up",
-      "hitrate_q50": 71.81,
-      "coverage_pct": 71.81,
+      "hitrate_q50": 72.48,
+      "coverage_pct": 53.69,
       "recommended": false,
-      "low_coverage": false,
+      "low_coverage": true,
       "seasonal": null
     },
     {
@@ -1066,15 +886,11 @@
       "streak_dir": "up",
       "momentum_4w": 0.998,
       "trend": "up",
-      "hitrate_q50": 56.25,
-      "coverage_pct": 32.29,
+      "hitrate_q50": 55.73,
+      "coverage_pct": 32.81,
       "recommended": false,
       "low_coverage": true,
-      "seasonal": {
-        "verdict": "weak",
-        "lead": "Läkemedel",
-        "pct": 29.2
-      }
+      "seasonal": null
     },
     {
       "fund_id": "1607583",
@@ -1088,8 +904,8 @@
       "streak_dir": "up",
       "momentum_4w": 0.35,
       "trend": "flat",
-      "hitrate_q50": 78.43,
-      "coverage_pct": 58.82,
+      "hitrate_q50": 47.06,
+      "coverage_pct": 50.98,
       "recommended": false,
       "low_coverage": true,
       "seasonal": null
@@ -1107,14 +923,10 @@
       "momentum_4w": -0.653,
       "trend": "down",
       "hitrate_q50": 39.06,
-      "coverage_pct": 65.1,
+      "coverage_pct": 64.06,
       "recommended": false,
       "low_coverage": false,
-      "seasonal": {
-        "verdict": "strong",
-        "lead": "Tillväxtmarknader",
-        "pct": 70.8
-      }
+      "seasonal": null
     },
     {
       "fund_id": "334856",
@@ -1128,15 +940,11 @@
       "streak_dir": "up",
       "momentum_4w": 0.375,
       "trend": "flat",
-      "hitrate_q50": 60.77,
-      "coverage_pct": 55.38,
+      "hitrate_q50": 58.46,
+      "coverage_pct": 49.23,
       "recommended": false,
       "low_coverage": true,
-      "seasonal": {
-        "verdict": "strong",
-        "lead": "Små-/medelstora bolag",
-        "pct": 93.1
-      }
+      "seasonal": null
     },
     {
       "fund_id": "2983",
@@ -1154,11 +962,7 @@
       "coverage_pct": 50.52,
       "recommended": false,
       "low_coverage": true,
-      "seasonal": {
-        "verdict": "weak",
-        "lead": "Läkemedel",
-        "pct": 29.2
-      }
+      "seasonal": null
     },
     {
       "fund_id": "512557",
@@ -1172,15 +976,11 @@
       "streak_dir": "up",
       "momentum_4w": 0.314,
       "trend": "flat",
-      "hitrate_q50": 82.35,
-      "coverage_pct": 65.69,
+      "hitrate_q50": 83.33,
+      "coverage_pct": 60.78,
       "recommended": false,
       "low_coverage": false,
-      "seasonal": {
-        "verdict": "strong",
-        "lead": "Norden",
-        "pct": 87.5
-      }
+      "seasonal": null
     },
     {
       "fund_id": "540",
@@ -1194,15 +994,11 @@
       "streak_dir": "up",
       "momentum_4w": -1.222,
       "trend": "down",
-      "hitrate_q50": 63.54,
-      "coverage_pct": 71.35,
+      "hitrate_q50": 63.02,
+      "coverage_pct": 73.44,
       "recommended": false,
       "low_coverage": false,
-      "seasonal": {
-        "verdict": "strong",
-        "lead": "Aktiefond",
-        "pct": 73.6
-      }
+      "seasonal": null
     },
     {
       "fund_id": "2247",
@@ -1216,15 +1012,11 @@
       "streak_dir": "up",
       "momentum_4w": 0.799,
       "trend": "up",
-      "hitrate_q50": 73.44,
-      "coverage_pct": 58.33,
+      "hitrate_q50": 74.48,
+      "coverage_pct": 59.38,
       "recommended": false,
       "low_coverage": true,
-      "seasonal": {
-        "verdict": "weak",
-        "lead": "Global",
-        "pct": 31.9
-      }
+      "seasonal": null
     },
     {
       "fund_id": "1651",
@@ -1238,15 +1030,11 @@
       "streak_dir": "up",
       "momentum_4w": 0.583,
       "trend": "up",
-      "hitrate_q50": 64.06,
-      "coverage_pct": 65.62,
+      "hitrate_q50": 61.98,
+      "coverage_pct": 64.58,
       "recommended": false,
       "low_coverage": false,
-      "seasonal": {
-        "verdict": "strong",
-        "lead": "Norden",
-        "pct": 87.5
-      }
+      "seasonal": null
     },
     {
       "fund_id": "1546",
@@ -1260,15 +1048,11 @@
       "streak_dir": "up",
       "momentum_4w": 0.8,
       "trend": "up",
-      "hitrate_q50": 67.71,
-      "coverage_pct": 51.56,
+      "hitrate_q50": 68.23,
+      "coverage_pct": 50.52,
       "recommended": false,
       "low_coverage": true,
-      "seasonal": {
-        "verdict": "weak",
-        "lead": "USA",
-        "pct": 4.2
-      }
+      "seasonal": null
     },
     {
       "fund_id": "2011",
@@ -1283,7 +1067,7 @@
       "momentum_4w": 0.301,
       "trend": "flat",
       "hitrate_q50": 65.08,
-      "coverage_pct": 49.21,
+      "coverage_pct": 46.03,
       "recommended": false,
       "low_coverage": true,
       "seasonal": null
@@ -1301,14 +1085,10 @@
       "momentum_4w": -0.441,
       "trend": "flat",
       "hitrate_q50": 67.19,
-      "coverage_pct": 69.27,
+      "coverage_pct": 55.21,
       "recommended": false,
-      "low_coverage": false,
-      "seasonal": {
-        "verdict": "strong",
-        "lead": "Norge",
-        "pct": 98.6
-      }
+      "low_coverage": true,
+      "seasonal": null
     },
     {
       "fund_id": "864973",
@@ -1322,15 +1102,11 @@
       "streak_dir": "up",
       "momentum_4w": 0.481,
       "trend": "flat",
-      "hitrate_q50": 77.01,
-      "coverage_pct": 60.92,
+      "hitrate_q50": 75.86,
+      "coverage_pct": 58.62,
       "recommended": false,
-      "low_coverage": false,
-      "seasonal": {
-        "verdict": "strong",
-        "lead": "Tillväxtmarknader",
-        "pct": 70.8
-      }
+      "low_coverage": true,
+      "seasonal": null
     },
     {
       "fund_id": "512559",
@@ -1345,14 +1121,10 @@
       "momentum_4w": -0.77,
       "trend": "down",
       "hitrate_q50": 51.96,
-      "coverage_pct": 58.82,
+      "coverage_pct": 59.8,
       "recommended": false,
       "low_coverage": true,
-      "seasonal": {
-        "verdict": "neutral",
-        "lead": "Ny energi",
-        "pct": 59.7
-      }
+      "seasonal": null
     },
     {
       "fund_id": "508255",
@@ -1366,15 +1138,11 @@
       "streak_dir": "up",
       "momentum_4w": 0.292,
       "trend": "flat",
-      "hitrate_q50": 63.73,
-      "coverage_pct": 68.63,
+      "hitrate_q50": 64.71,
+      "coverage_pct": 66.67,
       "recommended": false,
       "low_coverage": false,
-      "seasonal": {
-        "verdict": "strong",
-        "lead": "Sverige",
-        "pct": 90.3
-      }
+      "seasonal": null
     },
     {
       "fund_id": "315116",
@@ -1389,14 +1157,10 @@
       "momentum_4w": 0.295,
       "trend": "flat",
       "hitrate_q50": 65.67,
-      "coverage_pct": 54.48,
+      "coverage_pct": 51.49,
       "recommended": false,
       "low_coverage": true,
-      "seasonal": {
-        "verdict": "strong",
-        "lead": "Sverige",
-        "pct": 90.3
-      }
+      "seasonal": null
     },
     {
       "fund_id": "20993",
@@ -1410,15 +1174,11 @@
       "streak_dir": "up",
       "momentum_4w": 0.269,
       "trend": "flat",
-      "hitrate_q50": 71.35,
-      "coverage_pct": 53.65,
+      "hitrate_q50": 72.92,
+      "coverage_pct": 54.17,
       "recommended": false,
       "low_coverage": true,
-      "seasonal": {
-        "verdict": "strong",
-        "lead": "Sverige",
-        "pct": 90.3
-      }
+      "seasonal": null
     },
     {
       "fund_id": "1919",
@@ -1432,15 +1192,11 @@
       "streak_dir": "up",
       "momentum_4w": 0.465,
       "trend": "flat",
-      "hitrate_q50": 70.83,
-      "coverage_pct": 57.81,
+      "hitrate_q50": 70.31,
+      "coverage_pct": 58.33,
       "recommended": false,
       "low_coverage": true,
-      "seasonal": {
-        "verdict": "strong",
-        "lead": "Sverige",
-        "pct": 90.3
-      }
+      "seasonal": null
     },
     {
       "fund_id": "1892",
@@ -1454,15 +1210,11 @@
       "streak_dir": "up",
       "momentum_4w": 0.336,
       "trend": "flat",
-      "hitrate_q50": 69.79,
-      "coverage_pct": 63.54,
+      "hitrate_q50": 68.75,
+      "coverage_pct": 64.06,
       "recommended": false,
       "low_coverage": false,
-      "seasonal": {
-        "verdict": "strong",
-        "lead": "Sverige",
-        "pct": 90.3
-      }
+      "seasonal": null
     },
     {
       "fund_id": "286894",
@@ -1476,37 +1228,11 @@
       "streak_dir": "up",
       "momentum_4w": -0.057,
       "trend": "flat",
-      "hitrate_q50": 54.55,
-      "coverage_pct": 50.3,
+      "hitrate_q50": 53.94,
+      "coverage_pct": 50.91,
       "recommended": false,
       "low_coverage": true,
-      "seasonal": {
-        "verdict": "neutral",
-        "lead": "Kina",
-        "pct": 45.8
-      }
-    },
-    {
-      "fund_id": "2010",
-      "ppm_code": "416867",
-      "name": "Lannebo Sweden Micro Cap A",
-      "tags": "Aktiefond, Sverige, Små-/medelstora bolag",
-      "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/2010",
-      "change_pct": 1.313,
-      "direction": "up",
-      "streak": 1,
-      "streak_dir": "up",
-      "momentum_4w": 0.261,
-      "trend": "flat",
-      "hitrate_q50": 68.75,
-      "coverage_pct": 43.23,
-      "recommended": false,
-      "low_coverage": true,
-      "seasonal": {
-        "verdict": "strong",
-        "lead": "Små-/medelstora bolag",
-        "pct": 93.1
-      }
+      "seasonal": null
     },
     {
       "fund_id": "157699",
@@ -1520,15 +1246,29 @@
       "streak_dir": "up",
       "momentum_4w": 0.335,
       "trend": "flat",
-      "hitrate_q50": 66.05,
-      "coverage_pct": 51.85,
+      "hitrate_q50": 64.81,
+      "coverage_pct": 50.62,
       "recommended": false,
       "low_coverage": true,
-      "seasonal": {
-        "verdict": "strong",
-        "lead": "Små-/medelstora bolag",
-        "pct": 93.1
-      }
+      "seasonal": null
+    },
+    {
+      "fund_id": "2010",
+      "ppm_code": "416867",
+      "name": "Lannebo Sweden Micro Cap A",
+      "tags": "Aktiefond, Sverige, Små-/medelstora bolag",
+      "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/2010",
+      "change_pct": 1.313,
+      "direction": "up",
+      "streak": 1,
+      "streak_dir": "up",
+      "momentum_4w": 0.261,
+      "trend": "flat",
+      "hitrate_q50": 63.54,
+      "coverage_pct": 42.71,
+      "recommended": false,
+      "low_coverage": true,
+      "seasonal": null
     },
     {
       "fund_id": "2003",
@@ -1542,15 +1282,11 @@
       "streak_dir": "up",
       "momentum_4w": 0.201,
       "trend": "flat",
-      "hitrate_q50": 70.31,
-      "coverage_pct": 40.1,
+      "hitrate_q50": 68.23,
+      "coverage_pct": 39.06,
       "recommended": false,
       "low_coverage": true,
-      "seasonal": {
-        "verdict": "strong",
-        "lead": "Små-/medelstora bolag",
-        "pct": 93.1
-      }
+      "seasonal": null
     },
     {
       "fund_id": "70371",
@@ -1564,15 +1300,11 @@
       "streak_dir": "up",
       "momentum_4w": 3.982,
       "trend": "up",
-      "hitrate_q50": 68.75,
-      "coverage_pct": 68.75,
+      "hitrate_q50": 67.71,
+      "coverage_pct": 68.23,
       "recommended": false,
       "low_coverage": false,
-      "seasonal": {
-        "verdict": "weak",
-        "lead": "Indien",
-        "pct": 15.3
-      }
+      "seasonal": null
     },
     {
       "fund_id": "118",
@@ -1587,14 +1319,10 @@
       "momentum_4w": 0.28,
       "trend": "flat",
       "hitrate_q50": 51.85,
-      "coverage_pct": 53.44,
+      "coverage_pct": 52.38,
       "recommended": false,
       "low_coverage": true,
-      "seasonal": {
-        "verdict": "neutral",
-        "lead": "Kina",
-        "pct": 45.8
-      }
+      "seasonal": null
     },
     {
       "fund_id": "1983",
@@ -1608,15 +1336,11 @@
       "streak_dir": "up",
       "momentum_4w": 0.593,
       "trend": "up",
-      "hitrate_q50": 73.96,
-      "coverage_pct": 57.29,
+      "hitrate_q50": 71.88,
+      "coverage_pct": 55.73,
       "recommended": false,
       "low_coverage": true,
-      "seasonal": {
-        "verdict": "strong",
-        "lead": "Sverige",
-        "pct": 90.3
-      }
+      "seasonal": null
     },
     {
       "fund_id": "288001",
@@ -1630,8 +1354,8 @@
       "streak_dir": "up",
       "momentum_4w": 0.176,
       "trend": "flat",
-      "hitrate_q50": 65.08,
-      "coverage_pct": 58.2,
+      "hitrate_q50": 65.61,
+      "coverage_pct": 56.61,
       "recommended": false,
       "low_coverage": true,
       "seasonal": null
@@ -1648,15 +1372,11 @@
       "streak_dir": "up",
       "momentum_4w": -0.664,
       "trend": "down",
-      "hitrate_q50": 68.75,
-      "coverage_pct": 65.1,
+      "hitrate_q50": 71.88,
+      "coverage_pct": 53.12,
       "recommended": false,
-      "low_coverage": false,
-      "seasonal": {
-        "verdict": "strong",
-        "lead": "Norge",
-        "pct": 98.6
-      }
+      "low_coverage": true,
+      "seasonal": null
     },
     {
       "fund_id": "364655",
@@ -1674,11 +1394,7 @@
       "coverage_pct": 62.4,
       "recommended": false,
       "low_coverage": false,
-      "seasonal": {
-        "verdict": "strong",
-        "lead": "Tillväxtmarknader",
-        "pct": 70.8
-      }
+      "seasonal": null
     },
     {
       "fund_id": "74107",
@@ -1692,15 +1408,11 @@
       "streak_dir": "up",
       "momentum_4w": 0.142,
       "trend": "flat",
-      "hitrate_q50": 65.1,
-      "coverage_pct": 63.02,
+      "hitrate_q50": 64.58,
+      "coverage_pct": 62.5,
       "recommended": false,
       "low_coverage": false,
-      "seasonal": {
-        "verdict": "strong",
-        "lead": "Norge",
-        "pct": 98.6
-      }
+      "seasonal": null
     },
     {
       "fund_id": "944976",
@@ -1715,14 +1427,10 @@
       "momentum_4w": -1.108,
       "trend": "down",
       "hitrate_q50": 46.3,
-      "coverage_pct": 55.56,
+      "coverage_pct": 57.41,
       "recommended": false,
       "low_coverage": true,
-      "seasonal": {
-        "verdict": "strong",
-        "lead": "Tillväxtmarknader",
-        "pct": 70.8
-      }
+      "seasonal": null
     },
     {
       "fund_id": "2187",
@@ -1737,14 +1445,10 @@
       "momentum_4w": 0.052,
       "trend": "flat",
       "hitrate_q50": 33.85,
-      "coverage_pct": 59.38,
+      "coverage_pct": 57.29,
       "recommended": false,
       "low_coverage": true,
-      "seasonal": {
-        "verdict": "strong",
-        "lead": "Tillväxtmarknader",
-        "pct": 70.8
-      }
+      "seasonal": null
     },
     {
       "fund_id": "266309",
@@ -1758,15 +1462,11 @@
       "streak_dir": "up",
       "momentum_4w": -1.026,
       "trend": "down",
-      "hitrate_q50": 44.37,
-      "coverage_pct": 69.01,
+      "hitrate_q50": 42.25,
+      "coverage_pct": 69.72,
       "recommended": false,
       "low_coverage": false,
-      "seasonal": {
-        "verdict": "strong",
-        "lead": "Tillväxtmarknader",
-        "pct": 70.8
-      }
+      "seasonal": null
     },
     {
       "fund_id": "436351",
@@ -1780,15 +1480,11 @@
       "streak_dir": "up",
       "momentum_4w": 1.061,
       "trend": "up",
-      "hitrate_q50": 66.96,
-      "coverage_pct": 51.79,
+      "hitrate_q50": 68.75,
+      "coverage_pct": 50.0,
       "recommended": false,
       "low_coverage": true,
-      "seasonal": {
-        "verdict": "weak",
-        "lead": "Värdebolag",
-        "pct": 9.7
-      }
+      "seasonal": null
     },
     {
       "fund_id": "2300",
@@ -1802,15 +1498,11 @@
       "streak_dir": "up",
       "momentum_4w": 0.072,
       "trend": "flat",
-      "hitrate_q50": 54.17,
-      "coverage_pct": 67.71,
+      "hitrate_q50": 52.08,
+      "coverage_pct": 68.23,
       "recommended": false,
       "low_coverage": false,
-      "seasonal": {
-        "verdict": "strong",
-        "lead": "Global & Sverige",
-        "pct": 76.4
-      }
+      "seasonal": null
     },
     {
       "fund_id": "581",
@@ -1824,15 +1516,11 @@
       "streak_dir": "up",
       "momentum_4w": 0.546,
       "trend": "up",
-      "hitrate_q50": 52.08,
-      "coverage_pct": 63.02,
+      "hitrate_q50": 51.04,
+      "coverage_pct": 62.5,
       "recommended": false,
       "low_coverage": false,
-      "seasonal": {
-        "verdict": "strong",
-        "lead": "Europa",
-        "pct": 81.9
-      }
+      "seasonal": null
     },
     {
       "fund_id": "637",
@@ -1846,15 +1534,29 @@
       "streak_dir": "up",
       "momentum_4w": 0.56,
       "trend": "up",
-      "hitrate_q50": 51.04,
-      "coverage_pct": 64.06,
+      "hitrate_q50": 52.08,
+      "coverage_pct": 64.58,
       "recommended": false,
       "low_coverage": false,
-      "seasonal": {
-        "verdict": "strong",
-        "lead": "Europa",
-        "pct": 81.9
-      }
+      "seasonal": null
+    },
+    {
+      "fund_id": "43947",
+      "ppm_code": "469692",
+      "name": "Nordea Indienfond",
+      "tags": "Aktiefond, Indien",
+      "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/43947",
+      "change_pct": 1.013,
+      "direction": "up",
+      "streak": 5,
+      "streak_dir": "up",
+      "momentum_4w": 3.756,
+      "trend": "up",
+      "hitrate_q50": 71.96,
+      "coverage_pct": 70.9,
+      "recommended": false,
+      "low_coverage": false,
+      "seasonal": null
     },
     {
       "fund_id": "212549",
@@ -1868,15 +1570,11 @@
       "streak_dir": "up",
       "momentum_4w": -0.337,
       "trend": "flat",
-      "hitrate_q50": 70.2,
-      "coverage_pct": 45.03,
+      "hitrate_q50": 71.52,
+      "coverage_pct": 44.37,
       "recommended": false,
       "low_coverage": true,
-      "seasonal": {
-        "verdict": "mixed",
-        "lead": "Övriga",
-        "pct": 68.1
-      }
+      "seasonal": null
     },
     {
       "fund_id": "487076",
@@ -1891,14 +1589,10 @@
       "momentum_4w": -1.162,
       "trend": "down",
       "hitrate_q50": 44.76,
-      "coverage_pct": 64.76,
+      "coverage_pct": 63.81,
       "recommended": false,
       "low_coverage": false,
-      "seasonal": {
-        "verdict": "strong",
-        "lead": "Tillväxtmarknader",
-        "pct": 70.8
-      }
+      "seasonal": null
     },
     {
       "fund_id": "1682",
@@ -1912,15 +1606,11 @@
       "streak_dir": "up",
       "momentum_4w": 0.387,
       "trend": "flat",
-      "hitrate_q50": 66.15,
-      "coverage_pct": 50.52,
+      "hitrate_q50": 65.1,
+      "coverage_pct": 50.0,
       "recommended": false,
       "low_coverage": true,
-      "seasonal": {
-        "verdict": "strong",
-        "lead": "Små-/medelstora bolag",
-        "pct": 93.1
-      }
+      "seasonal": null
     },
     {
       "fund_id": "281",
@@ -1934,15 +1624,11 @@
       "streak_dir": "up",
       "momentum_4w": 0.121,
       "trend": "flat",
-      "hitrate_q50": 70.83,
+      "hitrate_q50": 69.79,
       "coverage_pct": 70.31,
       "recommended": false,
       "low_coverage": false,
-      "seasonal": {
-        "verdict": "neutral",
-        "lead": "Balanserad",
-        "pct": 48.6
-      }
+      "seasonal": null
     },
     {
       "fund_id": "2164",
@@ -1957,14 +1643,10 @@
       "momentum_4w": -0.957,
       "trend": "down",
       "hitrate_q50": 35.94,
-      "coverage_pct": 65.62,
+      "coverage_pct": 66.67,
       "recommended": false,
       "low_coverage": false,
-      "seasonal": {
-        "verdict": "strong",
-        "lead": "Tillväxtmarknader",
-        "pct": 70.8
-      }
+      "seasonal": null
     },
     {
       "fund_id": "133428",
@@ -1978,15 +1660,11 @@
       "streak_dir": "up",
       "momentum_4w": 0.391,
       "trend": "flat",
-      "hitrate_q50": 57.65,
-      "coverage_pct": 37.06,
+      "hitrate_q50": 56.47,
+      "coverage_pct": 35.29,
       "recommended": false,
       "low_coverage": true,
-      "seasonal": {
-        "verdict": "strong",
-        "lead": "Aktiefond",
-        "pct": 73.6
-      }
+      "seasonal": null
     },
     {
       "fund_id": "1029",
@@ -2000,15 +1678,11 @@
       "streak_dir": "up",
       "momentum_4w": 0.272,
       "trend": "flat",
-      "hitrate_q50": 49.48,
-      "coverage_pct": 56.25,
+      "hitrate_q50": 47.4,
+      "coverage_pct": 56.77,
       "recommended": false,
       "low_coverage": true,
-      "seasonal": {
-        "verdict": "neutral",
-        "lead": "Blandfond",
-        "pct": 56.9
-      }
+      "seasonal": null
     },
     {
       "fund_id": "415690",
@@ -2022,15 +1696,11 @@
       "streak_dir": "up",
       "momentum_4w": 0.502,
       "trend": "up",
-      "hitrate_q50": 79.61,
-      "coverage_pct": 74.76,
+      "hitrate_q50": 78.64,
+      "coverage_pct": 72.82,
       "recommended": false,
       "low_coverage": false,
-      "seasonal": {
-        "verdict": "neutral",
-        "lead": "Flexibel storlek bolag",
-        "pct": 54.2
-      }
+      "seasonal": null
     },
     {
       "fund_id": "229",
@@ -2044,15 +1714,11 @@
       "streak_dir": "up",
       "momentum_4w": 0.386,
       "trend": "flat",
-      "hitrate_q50": 64.58,
-      "coverage_pct": 73.44,
+      "hitrate_q50": 67.19,
+      "coverage_pct": 71.88,
       "recommended": false,
       "low_coverage": false,
-      "seasonal": {
-        "verdict": "neutral",
-        "lead": "Balanserad",
-        "pct": 48.6
-      }
+      "seasonal": null
     },
     {
       "fund_id": "121",
@@ -2067,14 +1733,10 @@
       "momentum_4w": 3.319,
       "trend": "up",
       "hitrate_q50": 65.1,
-      "coverage_pct": 67.71,
+      "coverage_pct": 69.27,
       "recommended": false,
       "low_coverage": false,
-      "seasonal": {
-        "verdict": "weak",
-        "lead": "Indien",
-        "pct": 15.3
-      }
+      "seasonal": null
     },
     {
       "fund_id": "167",
@@ -2088,15 +1750,11 @@
       "streak_dir": "up",
       "momentum_4w": -0.107,
       "trend": "flat",
-      "hitrate_q50": 53.12,
-      "coverage_pct": 36.98,
+      "hitrate_q50": 52.6,
+      "coverage_pct": 35.42,
       "recommended": false,
       "low_coverage": true,
-      "seasonal": {
-        "verdict": "strong",
-        "lead": "Aktiefond",
-        "pct": 73.6
-      }
+      "seasonal": null
     },
     {
       "fund_id": "736",
@@ -2110,15 +1768,11 @@
       "streak_dir": "up",
       "momentum_4w": 0.434,
       "trend": "flat",
-      "hitrate_q50": 53.12,
-      "coverage_pct": 58.85,
+      "hitrate_q50": 51.56,
+      "coverage_pct": 58.33,
       "recommended": false,
       "low_coverage": true,
-      "seasonal": {
-        "verdict": "strong",
-        "lead": "Europa",
-        "pct": 81.9
-      }
+      "seasonal": null
     },
     {
       "fund_id": "663195",
@@ -2136,11 +1790,7 @@
       "coverage_pct": 58.82,
       "recommended": false,
       "low_coverage": true,
-      "seasonal": {
-        "verdict": "strong",
-        "lead": "Tillväxtmarknader",
-        "pct": 70.8
-      }
+      "seasonal": null
     },
     {
       "fund_id": "523895",
@@ -2155,14 +1805,10 @@
       "momentum_4w": 0.133,
       "trend": "flat",
       "hitrate_q50": 70.3,
-      "coverage_pct": 80.2,
+      "coverage_pct": 76.24,
       "recommended": false,
       "low_coverage": false,
-      "seasonal": {
-        "verdict": "weak",
-        "lead": "Global",
-        "pct": 31.9
-      }
+      "seasonal": null
     },
     {
       "fund_id": "210",
@@ -2180,11 +1826,7 @@
       "coverage_pct": 63.02,
       "recommended": false,
       "low_coverage": false,
-      "seasonal": {
-        "verdict": "neutral",
-        "lead": "Balanserad",
-        "pct": 48.6
-      }
+      "seasonal": null
     },
     {
       "fund_id": "596635",
@@ -2198,15 +1840,11 @@
       "streak_dir": "up",
       "momentum_4w": -1.212,
       "trend": "down",
-      "hitrate_q50": 47.83,
+      "hitrate_q50": 41.3,
       "coverage_pct": 61.96,
       "recommended": false,
       "low_coverage": false,
-      "seasonal": {
-        "verdict": "strong",
-        "lead": "Asien ex Japan",
-        "pct": 79.2
-      }
+      "seasonal": null
     },
     {
       "fund_id": "648075",
@@ -2220,15 +1858,11 @@
       "streak_dir": "up",
       "momentum_4w": 0.14,
       "trend": "flat",
-      "hitrate_q50": 71.11,
-      "coverage_pct": 61.11,
+      "hitrate_q50": 76.67,
+      "coverage_pct": 60.0,
       "recommended": false,
       "low_coverage": false,
-      "seasonal": {
-        "verdict": "strong",
-        "lead": "Sverige",
-        "pct": 90.3
-      }
+      "seasonal": null
     },
     {
       "fund_id": "2254",
@@ -2242,15 +1876,11 @@
       "streak_dir": "up",
       "momentum_4w": 0.173,
       "trend": "flat",
-      "hitrate_q50": 60.94,
-      "coverage_pct": 72.92,
+      "hitrate_q50": 60.42,
+      "coverage_pct": 72.4,
       "recommended": false,
       "low_coverage": false,
-      "seasonal": {
-        "verdict": "weak",
-        "lead": "Global",
-        "pct": 31.9
-      }
+      "seasonal": null
     },
     {
       "fund_id": "1478",
@@ -2265,14 +1895,10 @@
       "momentum_4w": 0.608,
       "trend": "up",
       "hitrate_q50": 67.71,
-      "coverage_pct": 59.38,
+      "coverage_pct": 59.9,
       "recommended": false,
       "low_coverage": true,
-      "seasonal": {
-        "verdict": "weak",
-        "lead": "USA",
-        "pct": 4.2
-      }
+      "seasonal": null
     },
     {
       "fund_id": "541",
@@ -2286,15 +1912,11 @@
       "streak_dir": "up",
       "momentum_4w": 0.448,
       "trend": "flat",
-      "hitrate_q50": 64.58,
-      "coverage_pct": 71.35,
+      "hitrate_q50": 63.54,
+      "coverage_pct": 69.27,
       "recommended": false,
       "low_coverage": false,
-      "seasonal": {
-        "verdict": "strong",
-        "lead": "Aktiefond",
-        "pct": 73.6
-      }
+      "seasonal": null
     },
     {
       "fund_id": "137448",
@@ -2308,8 +1930,8 @@
       "streak_dir": "up",
       "momentum_4w": 0.451,
       "trend": "flat",
-      "hitrate_q50": 73.65,
-      "coverage_pct": 42.51,
+      "hitrate_q50": 72.46,
+      "coverage_pct": 46.71,
       "recommended": false,
       "low_coverage": true,
       "seasonal": null
@@ -2326,15 +1948,11 @@
       "streak_dir": "up",
       "momentum_4w": -0.057,
       "trend": "flat",
-      "hitrate_q50": 81.03,
-      "coverage_pct": 74.14,
+      "hitrate_q50": 79.31,
+      "coverage_pct": 72.41,
       "recommended": false,
       "low_coverage": false,
-      "seasonal": {
-        "verdict": "weak",
-        "lead": "Global",
-        "pct": 31.9
-      }
+      "seasonal": null
     },
     {
       "fund_id": "209089",
@@ -2348,8 +1966,8 @@
       "streak_dir": "up",
       "momentum_4w": 0.298,
       "trend": "flat",
-      "hitrate_q50": 70.76,
-      "coverage_pct": 49.12,
+      "hitrate_q50": 69.59,
+      "coverage_pct": 45.03,
       "recommended": false,
       "low_coverage": true,
       "seasonal": null
@@ -2366,15 +1984,11 @@
       "streak_dir": "up",
       "momentum_4w": 0.393,
       "trend": "flat",
-      "hitrate_q50": 66.07,
-      "coverage_pct": 65.48,
+      "hitrate_q50": 65.48,
+      "coverage_pct": 64.88,
       "recommended": false,
       "low_coverage": false,
-      "seasonal": {
-        "verdict": "neutral",
-        "lead": "Kina",
-        "pct": 45.8
-      }
+      "seasonal": null
     },
     {
       "fund_id": "316079",
@@ -2388,15 +2002,11 @@
       "streak_dir": "up",
       "momentum_4w": 0.1,
       "trend": "flat",
-      "hitrate_q50": 59.7,
+      "hitrate_q50": 61.19,
       "coverage_pct": 68.66,
       "recommended": false,
       "low_coverage": false,
-      "seasonal": {
-        "verdict": "weak",
-        "lead": "Global",
-        "pct": 31.9
-      }
+      "seasonal": null
     },
     {
       "fund_id": "192",
@@ -2410,15 +2020,11 @@
       "streak_dir": "up",
       "momentum_4w": 0.184,
       "trend": "flat",
-      "hitrate_q50": 59.9,
-      "coverage_pct": 63.02,
+      "hitrate_q50": 58.85,
+      "coverage_pct": 60.94,
       "recommended": false,
       "low_coverage": false,
-      "seasonal": {
-        "verdict": "neutral",
-        "lead": "SEK",
-        "pct": 34.7
-      }
+      "seasonal": null
     },
     {
       "fund_id": "375216",
@@ -2432,15 +2038,11 @@
       "streak_dir": "up",
       "momentum_4w": 0.21,
       "trend": "flat",
-      "hitrate_q50": 73.77,
+      "hitrate_q50": 75.41,
       "coverage_pct": 61.48,
       "recommended": false,
       "low_coverage": false,
-      "seasonal": {
-        "verdict": "weak",
-        "lead": "Global",
-        "pct": 31.9
-      }
+      "seasonal": null
     },
     {
       "fund_id": "187",
@@ -2455,14 +2057,10 @@
       "momentum_4w": -1.329,
       "trend": "down",
       "hitrate_q50": 41.88,
-      "coverage_pct": 58.12,
+      "coverage_pct": 58.64,
       "recommended": false,
       "low_coverage": true,
-      "seasonal": {
-        "verdict": "strong",
-        "lead": "Asien ex Japan",
-        "pct": 79.2
-      }
+      "seasonal": null
     },
     {
       "fund_id": "1040",
@@ -2476,37 +2074,11 @@
       "streak_dir": "up",
       "momentum_4w": 0.179,
       "trend": "flat",
-      "hitrate_q50": 71.35,
-      "coverage_pct": 66.15,
+      "hitrate_q50": 67.71,
+      "coverage_pct": 67.71,
       "recommended": false,
       "low_coverage": false,
-      "seasonal": {
-        "verdict": "neutral",
-        "lead": "Blandfond",
-        "pct": 56.9
-      }
-    },
-    {
-      "fund_id": "1887",
-      "ppm_code": "908277",
-      "name": "AMF Aktiefond Global",
-      "tags": "Aktiefond, Global, Mix bolag",
-      "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/1887",
-      "change_pct": 0.265,
-      "direction": "up",
-      "streak": 1,
-      "streak_dir": "up",
-      "momentum_4w": -0.227,
-      "trend": "flat",
-      "hitrate_q50": 45.83,
-      "coverage_pct": 80.73,
-      "recommended": false,
-      "low_coverage": false,
-      "seasonal": {
-        "verdict": "weak",
-        "lead": "Global",
-        "pct": 31.9
-      }
+      "seasonal": null
     },
     {
       "fund_id": "1339",
@@ -2521,14 +2093,28 @@
       "momentum_4w": -0.395,
       "trend": "flat",
       "hitrate_q50": 43.46,
-      "coverage_pct": 76.96,
+      "coverage_pct": 77.49,
       "recommended": false,
       "low_coverage": false,
-      "seasonal": {
-        "verdict": "strong",
-        "lead": "Små-/medelstora bolag",
-        "pct": 93.1
-      }
+      "seasonal": null
+    },
+    {
+      "fund_id": "1887",
+      "ppm_code": "908277",
+      "name": "AMF Aktiefond Global",
+      "tags": "Aktiefond, Global, Mix bolag",
+      "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/1887",
+      "change_pct": 0.265,
+      "direction": "up",
+      "streak": 1,
+      "streak_dir": "up",
+      "momentum_4w": -0.227,
+      "trend": "flat",
+      "hitrate_q50": 43.23,
+      "coverage_pct": 81.25,
+      "recommended": false,
+      "low_coverage": false,
+      "seasonal": null
     },
     {
       "fund_id": "1886",
@@ -2542,15 +2128,11 @@
       "streak_dir": "up",
       "momentum_4w": -0.183,
       "trend": "flat",
-      "hitrate_q50": 49.48,
+      "hitrate_q50": 50.0,
       "coverage_pct": 83.85,
       "recommended": false,
       "low_coverage": false,
-      "seasonal": {
-        "verdict": "strong",
-        "lead": "Global & Sverige",
-        "pct": 76.4
-      }
+      "seasonal": null
     },
     {
       "fund_id": "217470",
@@ -2564,15 +2146,11 @@
       "streak_dir": "up",
       "momentum_4w": 0.521,
       "trend": "up",
-      "hitrate_q50": 69.74,
-      "coverage_pct": 69.74,
+      "hitrate_q50": 69.08,
+      "coverage_pct": 71.05,
       "recommended": false,
       "low_coverage": false,
-      "seasonal": {
-        "verdict": "neutral",
-        "lead": "Flexibel storlek bolag",
-        "pct": 54.2
-      }
+      "seasonal": null
     },
     {
       "fund_id": "510",
@@ -2586,15 +2164,11 @@
       "streak_dir": "up",
       "momentum_4w": 0.311,
       "trend": "flat",
-      "hitrate_q50": 50.0,
-      "coverage_pct": 73.44,
+      "hitrate_q50": 49.48,
+      "coverage_pct": 73.96,
       "recommended": false,
       "low_coverage": false,
-      "seasonal": {
-        "verdict": "weak",
-        "lead": "Global",
-        "pct": 31.9
-      }
+      "seasonal": null
     },
     {
       "fund_id": "429935",
@@ -2608,15 +2182,11 @@
       "streak_dir": "up",
       "momentum_4w": 0.001,
       "trend": "flat",
-      "hitrate_q50": 73.68,
+      "hitrate_q50": 71.93,
       "coverage_pct": 78.07,
       "recommended": false,
       "low_coverage": false,
-      "seasonal": {
-        "verdict": "weak",
-        "lead": "Global",
-        "pct": 31.9
-      }
+      "seasonal": null
     },
     {
       "fund_id": "202568",
@@ -2630,15 +2200,11 @@
       "streak_dir": "up",
       "momentum_4w": 0.282,
       "trend": "flat",
-      "hitrate_q50": 63.02,
-      "coverage_pct": 70.31,
+      "hitrate_q50": 66.67,
+      "coverage_pct": 54.17,
       "recommended": false,
-      "low_coverage": false,
-      "seasonal": {
-        "verdict": "strong",
-        "lead": "Norge",
-        "pct": 98.6
-      }
+      "low_coverage": true,
+      "seasonal": null
     },
     {
       "fund_id": "333557",
@@ -2652,15 +2218,11 @@
       "streak_dir": "up",
       "momentum_4w": 0.105,
       "trend": "flat",
-      "hitrate_q50": 78.46,
-      "coverage_pct": 77.69,
+      "hitrate_q50": 77.69,
+      "coverage_pct": 76.15,
       "recommended": false,
       "low_coverage": false,
-      "seasonal": {
-        "verdict": "mixed",
-        "lead": "Övriga",
-        "pct": 68.1
-      }
+      "seasonal": null
     },
     {
       "fund_id": "70501",
@@ -2674,15 +2236,11 @@
       "streak_dir": "up",
       "momentum_4w": 0.713,
       "trend": "up",
-      "hitrate_q50": 55.73,
+      "hitrate_q50": 54.17,
       "coverage_pct": 75.0,
       "recommended": false,
       "low_coverage": false,
-      "seasonal": {
-        "verdict": "weak",
-        "lead": "Euro",
-        "pct": 1.4
-      }
+      "seasonal": null
     },
     {
       "fund_id": "286898",
@@ -2697,14 +2255,10 @@
       "momentum_4w": 0.706,
       "trend": "up",
       "hitrate_q50": 51.66,
-      "coverage_pct": 80.79,
+      "coverage_pct": 79.47,
       "recommended": false,
       "low_coverage": false,
-      "seasonal": {
-        "verdict": "weak",
-        "lead": "Euro",
-        "pct": 1.4
-      }
+      "seasonal": null
     },
     {
       "fund_id": "862036",
@@ -2718,15 +2272,11 @@
       "streak_dir": "up",
       "momentum_4w": 0.06,
       "trend": "flat",
-      "hitrate_q50": 84.38,
+      "hitrate_q50": 79.69,
       "coverage_pct": 76.56,
       "recommended": false,
       "low_coverage": false,
-      "seasonal": {
-        "verdict": "mixed",
-        "lead": "Övriga",
-        "pct": 68.1
-      }
+      "seasonal": null
     },
     {
       "fund_id": "471796",
@@ -2740,15 +2290,11 @@
       "streak_dir": "up",
       "momentum_4w": 0.142,
       "trend": "flat",
-      "hitrate_q50": 47.66,
-      "coverage_pct": 83.18,
+      "hitrate_q50": 46.73,
+      "coverage_pct": 82.24,
       "recommended": false,
       "low_coverage": false,
-      "seasonal": {
-        "verdict": "weak",
-        "lead": "Högrisk",
-        "pct": 12.5
-      }
+      "seasonal": null
     },
     {
       "fund_id": "346775",
@@ -2762,15 +2308,11 @@
       "streak_dir": "up",
       "momentum_4w": -0.047,
       "trend": "flat",
-      "hitrate_q50": 70.31,
+      "hitrate_q50": 66.41,
       "coverage_pct": 89.06,
       "recommended": false,
       "low_coverage": false,
-      "seasonal": {
-        "verdict": "neutral",
-        "lead": "SEK",
-        "pct": 34.7
-      }
+      "seasonal": null
     },
     {
       "fund_id": "389820",
@@ -2784,15 +2326,11 @@
       "streak_dir": "up",
       "momentum_4w": 0.056,
       "trend": "flat",
-      "hitrate_q50": 33.88,
-      "coverage_pct": 86.78,
+      "hitrate_q50": 34.71,
+      "coverage_pct": 85.95,
       "recommended": false,
       "low_coverage": false,
-      "seasonal": {
-        "verdict": "weak",
-        "lead": "Högrisk",
-        "pct": 12.5
-      }
+      "seasonal": null
     },
     {
       "fund_id": "457577",
@@ -2807,14 +2345,10 @@
       "momentum_4w": 0.13,
       "trend": "flat",
       "hitrate_q50": 85.32,
-      "coverage_pct": 90.83,
+      "coverage_pct": 85.32,
       "recommended": false,
       "low_coverage": false,
-      "seasonal": {
-        "verdict": "mixed",
-        "lead": "Övriga",
-        "pct": 68.1
-      }
+      "seasonal": null
     },
     {
       "fund_id": "2103",
@@ -2832,11 +2366,7 @@
       "coverage_pct": 60.94,
       "recommended": false,
       "low_coverage": false,
-      "seasonal": {
-        "verdict": "weak",
-        "lead": "Reala",
-        "pct": 6.9
-      }
+      "seasonal": null
     },
     {
       "fund_id": "342255",
@@ -2850,15 +2380,11 @@
       "streak_dir": "up",
       "momentum_4w": 0.094,
       "trend": "flat",
-      "hitrate_q50": 42.97,
+      "hitrate_q50": 39.84,
       "coverage_pct": 75.78,
       "recommended": false,
       "low_coverage": false,
-      "seasonal": {
-        "verdict": "weak",
-        "lead": "Högrisk",
-        "pct": 12.5
-      }
+      "seasonal": null
     },
     {
       "fund_id": "476475",
@@ -2876,11 +2402,7 @@
       "coverage_pct": 85.71,
       "recommended": false,
       "low_coverage": false,
-      "seasonal": {
-        "verdict": "mixed",
-        "lead": "Tillväxtmarknader",
-        "pct": 70.8
-      }
+      "seasonal": null
     },
     {
       "fund_id": "331222",
@@ -2895,14 +2417,10 @@
       "momentum_4w": -0.098,
       "trend": "flat",
       "hitrate_q50": 54.2,
-      "coverage_pct": 87.79,
+      "coverage_pct": 86.26,
       "recommended": false,
       "low_coverage": false,
-      "seasonal": {
-        "verdict": "neutral",
-        "lead": "Balanserad",
-        "pct": 48.6
-      }
+      "seasonal": null
     },
     {
       "fund_id": "1731",
@@ -2916,15 +2434,11 @@
       "streak_dir": "up",
       "momentum_4w": 0.198,
       "trend": "flat",
-      "hitrate_q50": 73.96,
-      "coverage_pct": 66.15,
+      "hitrate_q50": 74.48,
+      "coverage_pct": 66.67,
       "recommended": false,
       "low_coverage": false,
-      "seasonal": {
-        "verdict": "weak",
-        "lead": "Obligationer",
-        "pct": 22.2
-      }
+      "seasonal": null
     },
     {
       "fund_id": "2109",
@@ -2939,14 +2453,10 @@
       "momentum_4w": 0.2,
       "trend": "flat",
       "hitrate_q50": 73.96,
-      "coverage_pct": 71.35,
+      "coverage_pct": 68.75,
       "recommended": false,
       "low_coverage": false,
-      "seasonal": {
-        "verdict": "weak",
-        "lead": "Obligationer",
-        "pct": 22.2
-      }
+      "seasonal": null
     },
     {
       "fund_id": "331224",
@@ -2961,14 +2471,10 @@
       "momentum_4w": -0.204,
       "trend": "flat",
       "hitrate_q50": 49.62,
-      "coverage_pct": 83.97,
+      "coverage_pct": 84.73,
       "recommended": false,
       "low_coverage": false,
-      "seasonal": {
-        "verdict": "neutral",
-        "lead": "SEK",
-        "pct": 34.7
-      }
+      "seasonal": null
     },
     {
       "fund_id": "2058",
@@ -2982,15 +2488,11 @@
       "streak_dir": "up",
       "momentum_4w": 0.044,
       "trend": "flat",
-      "hitrate_q50": 80.21,
-      "coverage_pct": 43.23,
+      "hitrate_q50": 80.73,
+      "coverage_pct": 42.71,
       "recommended": false,
       "low_coverage": true,
-      "seasonal": {
-        "verdict": "weak",
-        "lead": "Korta",
-        "pct": 18.1
-      }
+      "seasonal": null
     },
     {
       "fund_id": "56127",
@@ -3004,15 +2506,11 @@
       "streak_dir": "up",
       "momentum_4w": 0.046,
       "trend": "flat",
-      "hitrate_q50": 83.78,
-      "coverage_pct": 49.19,
+      "hitrate_q50": 85.95,
+      "coverage_pct": 47.03,
       "recommended": false,
       "low_coverage": true,
-      "seasonal": {
-        "verdict": "weak",
-        "lead": "Korta",
-        "pct": 18.1
-      }
+      "seasonal": null
     },
     {
       "fund_id": "2066",
@@ -3026,15 +2524,11 @@
       "streak_dir": "up",
       "momentum_4w": 0.071,
       "trend": "flat",
-      "hitrate_q50": 95.31,
+      "hitrate_q50": 94.27,
       "coverage_pct": 57.29,
       "recommended": false,
       "low_coverage": true,
-      "seasonal": {
-        "verdict": "weak",
-        "lead": "Obligationer",
-        "pct": 22.2
-      }
+      "seasonal": null
     },
     {
       "fund_id": "901673",
@@ -3048,15 +2542,11 @@
       "streak_dir": "up",
       "momentum_4w": 0.07,
       "trend": "flat",
-      "hitrate_q50": 76.27,
-      "coverage_pct": 91.53,
+      "hitrate_q50": 77.97,
+      "coverage_pct": 93.22,
       "recommended": false,
       "low_coverage": false,
-      "seasonal": {
-        "verdict": "weak",
-        "lead": "Korta",
-        "pct": 18.1
-      }
+      "seasonal": null
     },
     {
       "fund_id": "2026",
@@ -3071,14 +2561,10 @@
       "momentum_4w": 0.046,
       "trend": "flat",
       "hitrate_q50": 90.62,
-      "coverage_pct": 49.48,
+      "coverage_pct": 53.65,
       "recommended": false,
       "low_coverage": true,
-      "seasonal": {
-        "verdict": "weak",
-        "lead": "Korta",
-        "pct": 18.1
-      }
+      "seasonal": null
     },
     {
       "fund_id": "94867",
@@ -3092,15 +2578,11 @@
       "streak_dir": "up",
       "momentum_4w": 0.051,
       "trend": "flat",
-      "hitrate_q50": 89.14,
-      "coverage_pct": 58.86,
+      "hitrate_q50": 89.71,
+      "coverage_pct": 60.57,
       "recommended": false,
-      "low_coverage": true,
-      "seasonal": {
-        "verdict": "weak",
-        "lead": "Obligationer",
-        "pct": 22.2
-      }
+      "low_coverage": false,
+      "seasonal": null
     },
     {
       "fund_id": "2108",
@@ -3114,15 +2596,11 @@
       "streak_dir": "up",
       "momentum_4w": 0.192,
       "trend": "flat",
-      "hitrate_q50": 62.5,
-      "coverage_pct": 62.5,
+      "hitrate_q50": 65.1,
+      "coverage_pct": 65.62,
       "recommended": false,
       "low_coverage": false,
-      "seasonal": {
-        "verdict": "weak",
-        "lead": "Reala",
-        "pct": 6.9
-      }
+      "seasonal": null
     },
     {
       "fund_id": "388595",
@@ -3136,15 +2614,11 @@
       "streak_dir": "up",
       "momentum_4w": 0.051,
       "trend": "flat",
-      "hitrate_q50": 83.47,
-      "coverage_pct": 89.26,
+      "hitrate_q50": 81.82,
+      "coverage_pct": 88.43,
       "recommended": false,
       "low_coverage": false,
-      "seasonal": {
-        "verdict": "weak",
-        "lead": "Obligationer",
-        "pct": 22.2
-      }
+      "seasonal": null
     },
     {
       "fund_id": "377809",
@@ -3158,15 +2632,11 @@
       "streak_dir": "up",
       "momentum_4w": 0.055,
       "trend": "flat",
-      "hitrate_q50": 87.7,
-      "coverage_pct": 81.97,
+      "hitrate_q50": 89.34,
+      "coverage_pct": 81.15,
       "recommended": false,
       "low_coverage": false,
-      "seasonal": {
-        "verdict": "weak",
-        "lead": "Obligationer",
-        "pct": 22.2
-      }
+      "seasonal": null
     },
     {
       "fund_id": "2131",
@@ -3180,15 +2650,11 @@
       "streak_dir": "up",
       "momentum_4w": 0.069,
       "trend": "flat",
-      "hitrate_q50": 88.54,
-      "coverage_pct": 59.38,
+      "hitrate_q50": 90.1,
+      "coverage_pct": 57.81,
       "recommended": false,
       "low_coverage": true,
-      "seasonal": {
-        "verdict": "weak",
-        "lead": "Obligationer",
-        "pct": 22.2
-      }
+      "seasonal": null
     },
     {
       "fund_id": "2111",
@@ -3202,15 +2668,11 @@
       "streak_dir": "up",
       "momentum_4w": 0.192,
       "trend": "flat",
-      "hitrate_q50": 76.56,
-      "coverage_pct": 68.23,
+      "hitrate_q50": 77.08,
+      "coverage_pct": 66.15,
       "recommended": false,
       "low_coverage": false,
-      "seasonal": {
-        "verdict": "weak",
-        "lead": "Obligationer",
-        "pct": 22.2
-      }
+      "seasonal": null
     },
     {
       "fund_id": "2032",
@@ -3224,15 +2686,11 @@
       "streak_dir": "up",
       "momentum_4w": 0.035,
       "trend": "flat",
-      "hitrate_q50": 86.98,
-      "coverage_pct": 64.06,
+      "hitrate_q50": 88.02,
+      "coverage_pct": 64.58,
       "recommended": false,
       "low_coverage": false,
-      "seasonal": {
-        "verdict": "weak",
-        "lead": "Korta",
-        "pct": 18.1
-      }
+      "seasonal": null
     },
     {
       "fund_id": "2084",
@@ -3246,15 +2704,11 @@
       "streak_dir": "up",
       "momentum_4w": 0.038,
       "trend": "flat",
-      "hitrate_q50": 89.06,
+      "hitrate_q50": 90.1,
       "coverage_pct": 54.69,
       "recommended": false,
       "low_coverage": true,
-      "seasonal": {
-        "verdict": "weak",
-        "lead": "Korta",
-        "pct": 18.1
-      }
+      "seasonal": null
     },
     {
       "fund_id": "2052",
@@ -3269,14 +2723,10 @@
       "momentum_4w": 0.036,
       "trend": "flat",
       "hitrate_q50": 85.42,
-      "coverage_pct": 44.79,
+      "coverage_pct": 45.83,
       "recommended": false,
       "low_coverage": true,
-      "seasonal": {
-        "verdict": "weak",
-        "lead": "Korta",
-        "pct": 18.1
-      }
+      "seasonal": null
     },
     {
       "fund_id": "2802",
@@ -3291,14 +2741,10 @@
       "momentum_4w": 0.038,
       "trend": "flat",
       "hitrate_q50": 82.81,
-      "coverage_pct": 50.0,
+      "coverage_pct": 50.52,
       "recommended": false,
       "low_coverage": true,
-      "seasonal": {
-        "verdict": "weak",
-        "lead": "Korta",
-        "pct": 18.1
-      }
+      "seasonal": null
     },
     {
       "fund_id": "2034",
@@ -3312,15 +2758,11 @@
       "streak_dir": "up",
       "momentum_4w": 0.053,
       "trend": "flat",
-      "hitrate_q50": 82.29,
+      "hitrate_q50": 84.9,
       "coverage_pct": 58.85,
       "recommended": false,
       "low_coverage": true,
-      "seasonal": {
-        "verdict": "weak",
-        "lead": "Obligationer",
-        "pct": 22.2
-      }
+      "seasonal": null
     },
     {
       "fund_id": "476836",
@@ -3334,15 +2776,11 @@
       "streak_dir": "up",
       "momentum_4w": 0.054,
       "trend": "flat",
-      "hitrate_q50": 86.79,
-      "coverage_pct": 92.45,
+      "hitrate_q50": 85.85,
+      "coverage_pct": 87.74,
       "recommended": false,
       "low_coverage": false,
-      "seasonal": {
-        "verdict": "mixed",
-        "lead": "Övriga",
-        "pct": 68.1
-      }
+      "seasonal": null
     },
     {
       "fund_id": "92827",
@@ -3360,11 +2798,7 @@
       "coverage_pct": 43.23,
       "recommended": false,
       "low_coverage": true,
-      "seasonal": {
-        "verdict": "weak",
-        "lead": "Korta",
-        "pct": 18.1
-      }
+      "seasonal": null
     },
     {
       "fund_id": "544596",
@@ -3378,15 +2812,11 @@
       "streak_dir": "up",
       "momentum_4w": 0.185,
       "trend": "flat",
-      "hitrate_q50": 88.66,
+      "hitrate_q50": 90.72,
       "coverage_pct": 88.66,
       "recommended": false,
       "low_coverage": false,
-      "seasonal": {
-        "verdict": "weak",
-        "lead": "Obligationer",
-        "pct": 22.2
-      }
+      "seasonal": null
     },
     {
       "fund_id": "416235",
@@ -3400,15 +2830,11 @@
       "streak_dir": "down",
       "momentum_4w": 0.03,
       "trend": "flat",
-      "hitrate_q50": 72.41,
-      "coverage_pct": 87.93,
+      "hitrate_q50": 71.55,
+      "coverage_pct": 88.79,
       "recommended": false,
       "low_coverage": false,
-      "seasonal": {
-        "verdict": "mixed",
-        "lead": "Övriga",
-        "pct": 68.1
-      }
+      "seasonal": null
     },
     {
       "fund_id": "2075",
@@ -3422,15 +2848,11 @@
       "streak_dir": "down",
       "momentum_4w": 0.228,
       "trend": "flat",
-      "hitrate_q50": 65.1,
-      "coverage_pct": 65.1,
+      "hitrate_q50": 64.58,
+      "coverage_pct": 64.58,
       "recommended": false,
       "low_coverage": false,
-      "seasonal": {
-        "verdict": "weak",
-        "lead": "Obligationer",
-        "pct": 22.2
-      }
+      "seasonal": null
     },
     {
       "fund_id": "490477",
@@ -3444,15 +2866,11 @@
       "streak_dir": "down",
       "momentum_4w": -0.335,
       "trend": "flat",
-      "hitrate_q50": 36.19,
+      "hitrate_q50": 34.29,
       "coverage_pct": 66.67,
       "recommended": false,
       "low_coverage": false,
-      "seasonal": {
-        "verdict": "weak",
-        "lead": "Högrisk",
-        "pct": 12.5
-      }
+      "seasonal": null
     },
     {
       "fund_id": "2079",
@@ -3466,15 +2884,11 @@
       "streak_dir": "down",
       "momentum_4w": 0.187,
       "trend": "flat",
-      "hitrate_q50": 67.19,
-      "coverage_pct": 63.54,
+      "hitrate_q50": 67.71,
+      "coverage_pct": 61.98,
       "recommended": false,
       "low_coverage": false,
-      "seasonal": {
-        "verdict": "weak",
-        "lead": "Obligationer",
-        "pct": 22.2
-      }
+      "seasonal": null
     },
     {
       "fund_id": "355599",
@@ -3489,14 +2903,10 @@
       "momentum_4w": 0.058,
       "trend": "flat",
       "hitrate_q50": 85.83,
-      "coverage_pct": 86.61,
+      "coverage_pct": 83.46,
       "recommended": false,
       "low_coverage": false,
-      "seasonal": {
-        "verdict": "weak",
-        "lead": "Obligationer",
-        "pct": 22.2
-      }
+      "seasonal": null
     },
     {
       "fund_id": "180708",
@@ -3510,15 +2920,11 @@
       "streak_dir": "down",
       "momentum_4w": 0.055,
       "trend": "flat",
-      "hitrate_q50": 77.08,
-      "coverage_pct": 68.75,
+      "hitrate_q50": 76.56,
+      "coverage_pct": 67.71,
       "recommended": false,
       "low_coverage": false,
-      "seasonal": {
-        "verdict": "weak",
-        "lead": "Obligationer",
-        "pct": 22.2
-      }
+      "seasonal": null
     },
     {
       "fund_id": "2098",
@@ -3532,15 +2938,11 @@
       "streak_dir": "down",
       "momentum_4w": 0.207,
       "trend": "flat",
-      "hitrate_q50": 64.06,
-      "coverage_pct": 66.67,
+      "hitrate_q50": 65.1,
+      "coverage_pct": 67.71,
       "recommended": false,
       "low_coverage": false,
-      "seasonal": {
-        "verdict": "weak",
-        "lead": "Obligationer",
-        "pct": 22.2
-      }
+      "seasonal": null
     },
     {
       "fund_id": "686931",
@@ -3555,14 +2957,10 @@
       "momentum_4w": 0.157,
       "trend": "flat",
       "hitrate_q50": 79.27,
-      "coverage_pct": 85.37,
+      "coverage_pct": 82.93,
       "recommended": false,
       "low_coverage": false,
-      "seasonal": {
-        "verdict": "weak",
-        "lead": "Obligationer",
-        "pct": 22.2
-      }
+      "seasonal": null
     },
     {
       "fund_id": "1833",
@@ -3576,15 +2974,11 @@
       "streak_dir": "down",
       "momentum_4w": 0.14,
       "trend": "flat",
-      "hitrate_q50": 50.52,
-      "coverage_pct": 67.71,
+      "hitrate_q50": 51.04,
+      "coverage_pct": 67.19,
       "recommended": false,
       "low_coverage": false,
-      "seasonal": {
-        "verdict": "weak",
-        "lead": "Obligationer",
-        "pct": 22.2
-      }
+      "seasonal": null
     },
     {
       "fund_id": "26827",
@@ -3598,15 +2992,11 @@
       "streak_dir": "down",
       "momentum_4w": 0.163,
       "trend": "flat",
-      "hitrate_q50": 63.02,
+      "hitrate_q50": 61.98,
       "coverage_pct": 67.19,
       "recommended": false,
       "low_coverage": false,
-      "seasonal": {
-        "verdict": "weak",
-        "lead": "Reala",
-        "pct": 6.9
-      }
+      "seasonal": null
     },
     {
       "fund_id": "573156",
@@ -3620,15 +3010,11 @@
       "streak_dir": "down",
       "momentum_4w": -0.034,
       "trend": "flat",
-      "hitrate_q50": 76.53,
-      "coverage_pct": 71.43,
+      "hitrate_q50": 77.55,
+      "coverage_pct": 68.37,
       "recommended": false,
       "low_coverage": false,
-      "seasonal": {
-        "verdict": "strong",
-        "lead": "Norden",
-        "pct": 87.5
-      }
+      "seasonal": null
     },
     {
       "fund_id": "2088",
@@ -3642,15 +3028,11 @@
       "streak_dir": "down",
       "momentum_4w": 0.182,
       "trend": "flat",
-      "hitrate_q50": 63.54,
+      "hitrate_q50": 63.02,
       "coverage_pct": 54.69,
       "recommended": false,
       "low_coverage": true,
-      "seasonal": {
-        "verdict": "weak",
-        "lead": "Obligationer",
-        "pct": 22.2
-      }
+      "seasonal": null
     },
     {
       "fund_id": "592236",
@@ -3665,14 +3047,10 @@
       "momentum_4w": 0.217,
       "trend": "flat",
       "hitrate_q50": 80.43,
-      "coverage_pct": 78.26,
+      "coverage_pct": 77.17,
       "recommended": false,
       "low_coverage": false,
-      "seasonal": {
-        "verdict": "strong",
-        "lead": "Europa",
-        "pct": 81.9
-      }
+      "seasonal": null
     },
     {
       "fund_id": "2128",
@@ -3686,15 +3064,11 @@
       "streak_dir": "down",
       "momentum_4w": 0.211,
       "trend": "flat",
-      "hitrate_q50": 68.75,
-      "coverage_pct": 65.62,
+      "hitrate_q50": 69.27,
+      "coverage_pct": 65.1,
       "recommended": false,
       "low_coverage": false,
-      "seasonal": {
-        "verdict": "weak",
-        "lead": "Obligationer",
-        "pct": 22.2
-      }
+      "seasonal": null
     },
     {
       "fund_id": "2240",
@@ -3708,15 +3082,11 @@
       "streak_dir": "down",
       "momentum_4w": -0.119,
       "trend": "flat",
-      "hitrate_q50": 57.81,
-      "coverage_pct": 84.38,
+      "hitrate_q50": 55.21,
+      "coverage_pct": 83.33,
       "recommended": false,
       "low_coverage": false,
-      "seasonal": {
-        "verdict": "weak",
-        "lead": "Global",
-        "pct": 31.9
-      }
+      "seasonal": null
     },
     {
       "fund_id": "592235",
@@ -3731,14 +3101,10 @@
       "momentum_4w": -0.143,
       "trend": "flat",
       "hitrate_q50": 80.43,
-      "coverage_pct": 47.83,
+      "coverage_pct": 45.65,
       "recommended": false,
       "low_coverage": true,
-      "seasonal": {
-        "verdict": "strong",
-        "lead": "Sverige",
-        "pct": 90.3
-      }
+      "seasonal": null
     },
     {
       "fund_id": "355598",
@@ -3753,14 +3119,10 @@
       "momentum_4w": 0.095,
       "trend": "flat",
       "hitrate_q50": 27.56,
-      "coverage_pct": 92.91,
+      "coverage_pct": 94.49,
       "recommended": false,
       "low_coverage": false,
-      "seasonal": {
-        "verdict": "weak",
-        "lead": "Högrisk",
-        "pct": 12.5
-      }
+      "seasonal": null
     },
     {
       "fund_id": "869",
@@ -3774,37 +3136,11 @@
       "streak_dir": "down",
       "momentum_4w": 0.603,
       "trend": "up",
-      "hitrate_q50": 52.6,
-      "coverage_pct": 70.31,
+      "hitrate_q50": 53.12,
+      "coverage_pct": 69.79,
       "recommended": false,
       "low_coverage": false,
-      "seasonal": {
-        "verdict": "weak",
-        "lead": "Euro",
-        "pct": 1.4
-      }
-    },
-    {
-      "fund_id": "3101",
-      "ppm_code": "505586",
-      "name": "Carnegie Indienfond A",
-      "tags": "Aktiefond, Indien",
-      "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/3101",
-      "change_pct": -0.118,
-      "direction": "down",
-      "streak": 1,
-      "streak_dir": "down",
-      "momentum_4w": 3.32,
-      "trend": "up",
-      "hitrate_q50": 66.15,
-      "coverage_pct": 68.23,
-      "recommended": false,
-      "low_coverage": false,
-      "seasonal": {
-        "verdict": "weak",
-        "lead": "Indien",
-        "pct": 15.3
-      }
+      "seasonal": null
     },
     {
       "fund_id": "291",
@@ -3818,15 +3154,11 @@
       "streak_dir": "down",
       "momentum_4w": 0.183,
       "trend": "flat",
-      "hitrate_q50": 64.06,
-      "coverage_pct": 54.17,
+      "hitrate_q50": 64.58,
+      "coverage_pct": 55.21,
       "recommended": false,
       "low_coverage": true,
-      "seasonal": {
-        "verdict": "neutral",
-        "lead": "Flexibel storlek bolag",
-        "pct": 54.2
-      }
+      "seasonal": null
     },
     {
       "fund_id": "2439",
@@ -3840,15 +3172,11 @@
       "streak_dir": "down",
       "momentum_4w": 0.104,
       "trend": "flat",
-      "hitrate_q50": 59.9,
+      "hitrate_q50": 58.33,
       "coverage_pct": 75.52,
       "recommended": false,
       "low_coverage": false,
-      "seasonal": {
-        "verdict": "neutral",
-        "lead": "Balanserad",
-        "pct": 48.6
-      }
+      "seasonal": null
     },
     {
       "fund_id": "164908",
@@ -3862,15 +3190,11 @@
       "streak_dir": "down",
       "momentum_4w": -0.04,
       "trend": "flat",
-      "hitrate_q50": 72.67,
-      "coverage_pct": 88.2,
+      "hitrate_q50": 73.29,
+      "coverage_pct": 88.82,
       "recommended": false,
       "low_coverage": false,
-      "seasonal": {
-        "verdict": "mixed",
-        "lead": "Övriga",
-        "pct": 68.1
-      }
+      "seasonal": null
     },
     {
       "fund_id": "237975",
@@ -3884,15 +3208,11 @@
       "streak_dir": "down",
       "momentum_4w": 0.642,
       "trend": "up",
-      "hitrate_q50": 56.77,
-      "coverage_pct": 75.0,
+      "hitrate_q50": 55.21,
+      "coverage_pct": 73.96,
       "recommended": false,
       "low_coverage": false,
-      "seasonal": {
-        "verdict": "weak",
-        "lead": "Euro",
-        "pct": 1.4
-      }
+      "seasonal": null
     },
     {
       "fund_id": "1023",
@@ -3906,15 +3226,11 @@
       "streak_dir": "down",
       "momentum_4w": 0.056,
       "trend": "flat",
-      "hitrate_q50": 69.27,
-      "coverage_pct": 64.58,
+      "hitrate_q50": 66.67,
+      "coverage_pct": 63.02,
       "recommended": false,
       "low_coverage": false,
-      "seasonal": {
-        "verdict": "neutral",
-        "lead": "Blandfond",
-        "pct": 56.9
-      }
+      "seasonal": null
     },
     {
       "fund_id": "2008",
@@ -3928,15 +3244,11 @@
       "streak_dir": "down",
       "momentum_4w": 0.019,
       "trend": "flat",
-      "hitrate_q50": 64.58,
-      "coverage_pct": 39.58,
+      "hitrate_q50": 64.06,
+      "coverage_pct": 54.69,
       "recommended": false,
       "low_coverage": true,
-      "seasonal": {
-        "verdict": "strong",
-        "lead": "Små-/medelstora bolag",
-        "pct": 93.1
-      }
+      "seasonal": null
     },
     {
       "fund_id": "599",
@@ -3950,15 +3262,11 @@
       "streak_dir": "down",
       "momentum_4w": 0.191,
       "trend": "flat",
-      "hitrate_q50": 53.12,
-      "coverage_pct": 61.46,
+      "hitrate_q50": 53.65,
+      "coverage_pct": 61.98,
       "recommended": false,
       "low_coverage": false,
-      "seasonal": {
-        "verdict": "strong",
-        "lead": "Europa",
-        "pct": 81.9
-      }
+      "seasonal": null
     },
     {
       "fund_id": "404075",
@@ -3972,15 +3280,11 @@
       "streak_dir": "down",
       "momentum_4w": 1.692,
       "trend": "up",
-      "hitrate_q50": 45.76,
+      "hitrate_q50": 44.92,
       "coverage_pct": 86.44,
       "recommended": false,
       "low_coverage": false,
-      "seasonal": {
-        "verdict": "strong",
-        "lead": "Tillväxtmarknader",
-        "pct": 70.8
-      }
+      "seasonal": null
     },
     {
       "fund_id": "398157",
@@ -3998,11 +3302,7 @@
       "coverage_pct": 73.95,
       "recommended": false,
       "low_coverage": false,
-      "seasonal": {
-        "verdict": "neutral",
-        "lead": "Balanserad",
-        "pct": 48.6
-      }
+      "seasonal": null
     },
     {
       "fund_id": "411236",
@@ -4020,11 +3320,7 @@
       "coverage_pct": 79.66,
       "recommended": false,
       "low_coverage": false,
-      "seasonal": {
-        "verdict": "weak",
-        "lead": "USA",
-        "pct": 4.2
-      }
+      "seasonal": null
     },
     {
       "fund_id": "41567",
@@ -4038,8 +3334,8 @@
       "streak_dir": "down",
       "momentum_4w": -0.278,
       "trend": "flat",
-      "hitrate_q50": 67.02,
-      "coverage_pct": 46.28,
+      "hitrate_q50": 71.81,
+      "coverage_pct": 48.4,
       "recommended": false,
       "low_coverage": true,
       "seasonal": null
@@ -4060,11 +3356,7 @@
       "coverage_pct": 74.48,
       "recommended": false,
       "low_coverage": false,
-      "seasonal": {
-        "verdict": "weak",
-        "lead": "Global",
-        "pct": 31.9
-      }
+      "seasonal": null
     },
     {
       "fund_id": "1022",
@@ -4078,15 +3370,11 @@
       "streak_dir": "down",
       "momentum_4w": -0.015,
       "trend": "flat",
-      "hitrate_q50": 55.21,
-      "coverage_pct": 65.1,
+      "hitrate_q50": 54.17,
+      "coverage_pct": 64.06,
       "recommended": false,
       "low_coverage": false,
-      "seasonal": {
-        "verdict": "neutral",
-        "lead": "Blandfond",
-        "pct": 56.9
-      }
+      "seasonal": null
     },
     {
       "fund_id": "367456",
@@ -4104,11 +3392,7 @@
       "coverage_pct": 72.54,
       "recommended": false,
       "low_coverage": false,
-      "seasonal": {
-        "verdict": "strong",
-        "lead": "Tillväxtmarknader",
-        "pct": 70.8
-      }
+      "seasonal": null
     },
     {
       "fund_id": "96927",
@@ -4122,15 +3406,11 @@
       "streak_dir": "down",
       "momentum_4w": 0.017,
       "trend": "flat",
-      "hitrate_q50": 69.71,
+      "hitrate_q50": 70.29,
       "coverage_pct": 72.57,
       "recommended": false,
       "low_coverage": false,
-      "seasonal": {
-        "verdict": "weak",
-        "lead": "USA",
-        "pct": 4.2
-      }
+      "seasonal": null
     },
     {
       "fund_id": "343415",
@@ -4145,14 +3425,10 @@
       "momentum_4w": 1.094,
       "trend": "up",
       "hitrate_q50": 67.97,
-      "coverage_pct": 71.09,
+      "coverage_pct": 69.53,
       "recommended": false,
       "low_coverage": false,
-      "seasonal": {
-        "verdict": "weak",
-        "lead": "Högrisk",
-        "pct": 12.5
-      }
+      "seasonal": null
     },
     {
       "fund_id": "476838",
@@ -4166,15 +3442,11 @@
       "streak_dir": "down",
       "momentum_4w": -0.046,
       "trend": "flat",
-      "hitrate_q50": 71.7,
-      "coverage_pct": 82.08,
+      "hitrate_q50": 69.81,
+      "coverage_pct": 79.25,
       "recommended": false,
       "low_coverage": false,
-      "seasonal": {
-        "verdict": "neutral",
-        "lead": "Balanserad",
-        "pct": 48.6
-      }
+      "seasonal": null
     },
     {
       "fund_id": "181868",
@@ -4188,15 +3460,11 @@
       "streak_dir": "down",
       "momentum_4w": -0.156,
       "trend": "flat",
-      "hitrate_q50": 72.33,
-      "coverage_pct": 69.18,
+      "hitrate_q50": 70.44,
+      "coverage_pct": 69.81,
       "recommended": false,
       "low_coverage": false,
-      "seasonal": {
-        "verdict": "strong",
-        "lead": "Global & Sverige",
-        "pct": 76.4
-      }
+      "seasonal": null
     },
     {
       "fund_id": "1870",
@@ -4210,15 +3478,11 @@
       "streak_dir": "down",
       "momentum_4w": -0.189,
       "trend": "flat",
-      "hitrate_q50": 53.12,
-      "coverage_pct": 66.15,
+      "hitrate_q50": 52.08,
+      "coverage_pct": 65.62,
       "recommended": false,
       "low_coverage": false,
-      "seasonal": {
-        "verdict": "strong",
-        "lead": "Sverige",
-        "pct": 90.3
-      }
+      "seasonal": null
     },
     {
       "fund_id": "1674",
@@ -4233,14 +3497,10 @@
       "momentum_4w": -0.347,
       "trend": "flat",
       "hitrate_q50": 43.23,
-      "coverage_pct": 43.23,
+      "coverage_pct": 42.71,
       "recommended": false,
       "low_coverage": true,
-      "seasonal": {
-        "verdict": "strong",
-        "lead": "Aktiefond",
-        "pct": 73.6
-      }
+      "seasonal": null
     },
     {
       "fund_id": "373",
@@ -4255,14 +3515,10 @@
       "momentum_4w": -0.261,
       "trend": "flat",
       "hitrate_q50": 76.04,
-      "coverage_pct": 78.12,
+      "coverage_pct": 78.65,
       "recommended": false,
       "low_coverage": false,
-      "seasonal": {
-        "verdict": "neutral",
-        "lead": "Ny teknik",
-        "pct": 43.1
-      }
+      "seasonal": null
     },
     {
       "fund_id": "315115",
@@ -4276,15 +3532,11 @@
       "streak_dir": "down",
       "momentum_4w": -0.146,
       "trend": "flat",
-      "hitrate_q50": 65.67,
-      "coverage_pct": 85.07,
+      "hitrate_q50": 67.16,
+      "coverage_pct": 85.82,
       "recommended": false,
       "low_coverage": false,
-      "seasonal": {
-        "verdict": "weak",
-        "lead": "USA",
-        "pct": 4.2
-      }
+      "seasonal": null
     },
     {
       "fund_id": "1024",
@@ -4298,15 +3550,11 @@
       "streak_dir": "down",
       "momentum_4w": -0.118,
       "trend": "flat",
-      "hitrate_q50": 51.04,
-      "coverage_pct": 61.98,
+      "hitrate_q50": 48.96,
+      "coverage_pct": 62.5,
       "recommended": false,
       "low_coverage": false,
-      "seasonal": {
-        "verdict": "neutral",
-        "lead": "Blandfond",
-        "pct": 56.9
-      }
+      "seasonal": null
     },
     {
       "fund_id": "236",
@@ -4320,15 +3568,11 @@
       "streak_dir": "down",
       "momentum_4w": -0.211,
       "trend": "flat",
-      "hitrate_q50": 58.85,
-      "coverage_pct": 60.42,
+      "hitrate_q50": 56.77,
+      "coverage_pct": 60.94,
       "recommended": false,
       "low_coverage": false,
-      "seasonal": {
-        "verdict": "neutral",
-        "lead": "Balanserad",
-        "pct": 48.6
-      }
+      "seasonal": null
     },
     {
       "fund_id": "1573",
@@ -4342,15 +3586,11 @@
       "streak_dir": "down",
       "momentum_4w": -0.019,
       "trend": "flat",
-      "hitrate_q50": 67.19,
-      "coverage_pct": 80.73,
+      "hitrate_q50": 65.62,
+      "coverage_pct": 82.29,
       "recommended": false,
       "low_coverage": false,
-      "seasonal": {
-        "verdict": "weak",
-        "lead": "USA",
-        "pct": 4.2
-      }
+      "seasonal": null
     },
     {
       "fund_id": "1961",
@@ -4365,14 +3605,10 @@
       "momentum_4w": -0.323,
       "trend": "flat",
       "hitrate_q50": 73.96,
-      "coverage_pct": 50.0,
+      "coverage_pct": 50.52,
       "recommended": false,
       "low_coverage": true,
-      "seasonal": {
-        "verdict": "strong",
-        "lead": "Sverige",
-        "pct": 90.3
-      }
+      "seasonal": null
     },
     {
       "fund_id": "1512",
@@ -4386,15 +3622,11 @@
       "streak_dir": "down",
       "momentum_4w": 0.019,
       "trend": "flat",
-      "hitrate_q50": 42.71,
+      "hitrate_q50": 41.15,
       "coverage_pct": 89.58,
       "recommended": false,
       "low_coverage": false,
-      "seasonal": {
-        "verdict": "weak",
-        "lead": "USA",
-        "pct": 4.2
-      }
+      "seasonal": null
     },
     {
       "fund_id": "600075",
@@ -4409,14 +3641,10 @@
       "momentum_4w": -0.014,
       "trend": "flat",
       "hitrate_q50": 78.02,
-      "coverage_pct": 69.23,
+      "coverage_pct": 68.13,
       "recommended": false,
       "low_coverage": false,
-      "seasonal": {
-        "verdict": "weak",
-        "lead": "Global",
-        "pct": 31.9
-      }
+      "seasonal": null
     },
     {
       "fund_id": "685395",
@@ -4431,7 +3659,7 @@
       "momentum_4w": -0.08,
       "trend": "flat",
       "hitrate_q50": 58.75,
-      "coverage_pct": 67.5,
+      "coverage_pct": 63.75,
       "recommended": false,
       "low_coverage": false,
       "seasonal": null
@@ -4448,15 +3676,11 @@
       "streak_dir": "down",
       "momentum_4w": -0.208,
       "trend": "flat",
-      "hitrate_q50": 58.33,
-      "coverage_pct": 67.19,
+      "hitrate_q50": 58.85,
+      "coverage_pct": 66.15,
       "recommended": false,
       "low_coverage": false,
-      "seasonal": {
-        "verdict": "strong",
-        "lead": "Europa",
-        "pct": 81.9
-      }
+      "seasonal": null
     },
     {
       "fund_id": "2145",
@@ -4474,11 +3698,7 @@
       "coverage_pct": 63.54,
       "recommended": false,
       "low_coverage": false,
-      "seasonal": {
-        "verdict": "strong",
-        "lead": "Tillväxtmarknader",
-        "pct": 70.8
-      }
+      "seasonal": null
     },
     {
       "fund_id": "86287",
@@ -4492,15 +3712,11 @@
       "streak_dir": "down",
       "momentum_4w": -0.773,
       "trend": "down",
-      "hitrate_q50": 46.63,
-      "coverage_pct": 74.72,
+      "hitrate_q50": 47.75,
+      "coverage_pct": 75.84,
       "recommended": false,
       "low_coverage": false,
-      "seasonal": {
-        "verdict": "neutral",
-        "lead": "Ny energi",
-        "pct": 59.7
-      }
+      "seasonal": null
     },
     {
       "fund_id": "936",
@@ -4514,15 +3730,11 @@
       "streak_dir": "down",
       "momentum_4w": -0.257,
       "trend": "flat",
-      "hitrate_q50": 66.67,
-      "coverage_pct": 58.33,
+      "hitrate_q50": 64.06,
+      "coverage_pct": 69.27,
       "recommended": false,
-      "low_coverage": true,
-      "seasonal": {
-        "verdict": "strong",
-        "lead": "Europa",
-        "pct": 81.9
-      }
+      "low_coverage": false,
+      "seasonal": null
     },
     {
       "fund_id": "596636",
@@ -4536,15 +3748,11 @@
       "streak_dir": "down",
       "momentum_4w": 0.115,
       "trend": "flat",
-      "hitrate_q50": 63.04,
-      "coverage_pct": 73.91,
+      "hitrate_q50": 59.78,
+      "coverage_pct": 75.0,
       "recommended": false,
       "low_coverage": false,
-      "seasonal": {
-        "verdict": "weak",
-        "lead": "USA",
-        "pct": 4.2
-      }
+      "seasonal": null
     },
     {
       "fund_id": "1681",
@@ -4558,15 +3766,11 @@
       "streak_dir": "down",
       "momentum_4w": -0.127,
       "trend": "flat",
-      "hitrate_q50": 65.1,
+      "hitrate_q50": 64.58,
       "coverage_pct": 49.48,
       "recommended": false,
       "low_coverage": true,
-      "seasonal": {
-        "verdict": "strong",
-        "lead": "Små-/medelstora bolag",
-        "pct": 93.1
-      }
+      "seasonal": null
     },
     {
       "fund_id": "1509085",
@@ -4581,14 +3785,10 @@
       "momentum_4w": -0.552,
       "trend": "down",
       "hitrate_q50": 82.35,
-      "coverage_pct": 94.12,
+      "coverage_pct": 64.71,
       "recommended": false,
       "low_coverage": false,
-      "seasonal": {
-        "verdict": "strong",
-        "lead": "Norge",
-        "pct": 98.6
-      }
+      "seasonal": null
     },
     {
       "fund_id": "1505",
@@ -4606,11 +3806,7 @@
       "coverage_pct": 79.17,
       "recommended": false,
       "low_coverage": false,
-      "seasonal": {
-        "verdict": "weak",
-        "lead": "USA",
-        "pct": 4.2
-      }
+      "seasonal": null
     },
     {
       "fund_id": "524110",
@@ -4625,14 +3821,10 @@
       "momentum_4w": 0.59,
       "trend": "up",
       "hitrate_q50": 55.0,
-      "coverage_pct": 69.0,
+      "coverage_pct": 68.0,
       "recommended": false,
       "low_coverage": false,
-      "seasonal": {
-        "verdict": "strong",
-        "lead": "Tillväxtmarknader",
-        "pct": 70.8
-      }
+      "seasonal": null
     },
     {
       "fund_id": "181108",
@@ -4646,15 +3838,11 @@
       "streak_dir": "down",
       "momentum_4w": 0.08,
       "trend": "flat",
-      "hitrate_q50": 53.8,
-      "coverage_pct": 84.81,
+      "hitrate_q50": 54.43,
+      "coverage_pct": 82.28,
       "recommended": false,
       "low_coverage": false,
-      "seasonal": {
-        "verdict": "weak",
-        "lead": "USA",
-        "pct": 4.2
-      }
+      "seasonal": null
     },
     {
       "fund_id": "247",
@@ -4668,15 +3856,11 @@
       "streak_dir": "down",
       "momentum_4w": -0.295,
       "trend": "flat",
-      "hitrate_q50": 53.65,
-      "coverage_pct": 73.44,
+      "hitrate_q50": 51.04,
+      "coverage_pct": 72.4,
       "recommended": false,
       "low_coverage": false,
-      "seasonal": {
-        "verdict": "neutral",
-        "lead": "SEK",
-        "pct": 34.7
-      }
+      "seasonal": null
     },
     {
       "fund_id": "901093",
@@ -4690,15 +3874,11 @@
       "streak_dir": "down",
       "momentum_4w": -0.278,
       "trend": "flat",
-      "hitrate_q50": 48.33,
-      "coverage_pct": 61.67,
+      "hitrate_q50": 46.67,
+      "coverage_pct": 58.33,
       "recommended": false,
-      "low_coverage": false,
-      "seasonal": {
-        "verdict": "weak",
-        "lead": "Global",
-        "pct": 31.9
-      }
+      "low_coverage": true,
+      "seasonal": null
     },
     {
       "fund_id": "396",
@@ -4712,15 +3892,11 @@
       "streak_dir": "down",
       "momentum_4w": -0.95,
       "trend": "down",
-      "hitrate_q50": 55.21,
-      "coverage_pct": 84.38,
+      "hitrate_q50": 55.73,
+      "coverage_pct": 84.9,
       "recommended": false,
       "low_coverage": false,
-      "seasonal": {
-        "verdict": "neutral",
-        "lead": "Ny teknik",
-        "pct": 43.1
-      }
+      "seasonal": null
     },
     {
       "fund_id": "372",
@@ -4734,15 +3910,11 @@
       "streak_dir": "down",
       "momentum_4w": -1.27,
       "trend": "down",
-      "hitrate_q50": 38.54,
-      "coverage_pct": 79.69,
+      "hitrate_q50": 39.06,
+      "coverage_pct": 81.25,
       "recommended": false,
       "low_coverage": false,
-      "seasonal": {
-        "verdict": "neutral",
-        "lead": "Ny teknik",
-        "pct": 43.1
-      }
+      "seasonal": null
     },
     {
       "fund_id": "73884",
@@ -4756,15 +3928,11 @@
       "streak_dir": "down",
       "momentum_4w": -1.286,
       "trend": "down",
-      "hitrate_q50": 49.46,
-      "coverage_pct": 86.56,
+      "hitrate_q50": 47.31,
+      "coverage_pct": 87.63,
       "recommended": false,
       "low_coverage": false,
-      "seasonal": {
-        "verdict": "strong",
-        "lead": "Övriga",
-        "pct": 68.1
-      }
+      "seasonal": null
     },
     {
       "fund_id": "1506",
@@ -4779,14 +3947,10 @@
       "momentum_4w": -0.051,
       "trend": "flat",
       "hitrate_q50": 47.4,
-      "coverage_pct": 82.29,
+      "coverage_pct": 82.81,
       "recommended": false,
       "low_coverage": false,
-      "seasonal": {
-        "verdict": "weak",
-        "lead": "USA",
-        "pct": 4.2
-      }
+      "seasonal": null
     },
     {
       "fund_id": "547",
@@ -4800,15 +3964,11 @@
       "streak_dir": "down",
       "momentum_4w": -0.427,
       "trend": "flat",
-      "hitrate_q50": 54.69,
-      "coverage_pct": 57.29,
+      "hitrate_q50": 54.17,
+      "coverage_pct": 56.25,
       "recommended": false,
       "low_coverage": true,
-      "seasonal": {
-        "verdict": "neutral",
-        "lead": "Ny energi",
-        "pct": 59.7
-      }
+      "seasonal": null
     },
     {
       "fund_id": "2253",
@@ -4822,15 +3982,11 @@
       "streak_dir": "down",
       "momentum_4w": -0.228,
       "trend": "flat",
-      "hitrate_q50": 50.0,
-      "coverage_pct": 72.4,
+      "hitrate_q50": 47.92,
+      "coverage_pct": 71.35,
       "recommended": false,
       "low_coverage": false,
-      "seasonal": {
-        "verdict": "weak",
-        "lead": "Global",
-        "pct": 31.9
-      }
+      "seasonal": null
     },
     {
       "fund_id": "118857",
@@ -4844,15 +4000,11 @@
       "streak_dir": "down",
       "momentum_4w": 0.105,
       "trend": "flat",
-      "hitrate_q50": 55.17,
-      "coverage_pct": 85.06,
+      "hitrate_q50": 53.45,
+      "coverage_pct": 86.21,
       "recommended": false,
       "low_coverage": false,
-      "seasonal": {
-        "verdict": "weak",
-        "lead": "Global",
-        "pct": 31.9
-      }
+      "seasonal": null
     },
     {
       "fund_id": "74108",
@@ -4866,15 +4018,11 @@
       "streak_dir": "down",
       "momentum_4w": -0.362,
       "trend": "flat",
-      "hitrate_q50": 52.6,
-      "coverage_pct": 76.04,
+      "hitrate_q50": 52.08,
+      "coverage_pct": 76.56,
       "recommended": false,
       "low_coverage": false,
-      "seasonal": {
-        "verdict": "weak",
-        "lead": "Global",
-        "pct": 31.9
-      }
+      "seasonal": null
     },
     {
       "fund_id": "56067",
@@ -4888,15 +4036,11 @@
       "streak_dir": "down",
       "momentum_4w": 3.738,
       "trend": "up",
-      "hitrate_q50": 70.83,
-      "coverage_pct": 60.42,
+      "hitrate_q50": 68.75,
+      "coverage_pct": 60.94,
       "recommended": false,
       "low_coverage": false,
-      "seasonal": {
-        "verdict": "weak",
-        "lead": "Indien",
-        "pct": 15.3
-      }
+      "seasonal": null
     },
     {
       "fund_id": "1464",
@@ -4910,15 +4054,11 @@
       "streak_dir": "down",
       "momentum_4w": -0.501,
       "trend": "down",
-      "hitrate_q50": 55.21,
-      "coverage_pct": 83.33,
+      "hitrate_q50": 51.56,
+      "coverage_pct": 83.85,
       "recommended": false,
       "low_coverage": false,
-      "seasonal": {
-        "verdict": "weak",
-        "lead": "USA",
-        "pct": 4.2
-      }
+      "seasonal": null
     },
     {
       "fund_id": "130487",
@@ -4933,14 +4073,10 @@
       "momentum_4w": -0.254,
       "trend": "flat",
       "hitrate_q50": 52.1,
-      "coverage_pct": 80.24,
+      "coverage_pct": 79.64,
       "recommended": false,
       "low_coverage": false,
-      "seasonal": {
-        "verdict": "strong",
-        "lead": "Aktiefond",
-        "pct": 73.6
-      }
+      "seasonal": null
     },
     {
       "fund_id": "1482",
@@ -4954,15 +4090,11 @@
       "streak_dir": "down",
       "momentum_4w": 0.076,
       "trend": "flat",
-      "hitrate_q50": 56.25,
-      "coverage_pct": 75.0,
+      "hitrate_q50": 56.77,
+      "coverage_pct": 73.96,
       "recommended": false,
       "low_coverage": false,
-      "seasonal": {
-        "verdict": "weak",
-        "lead": "USA",
-        "pct": 4.2
-      }
+      "seasonal": null
     },
     {
       "fund_id": "58",
@@ -4977,14 +4109,10 @@
       "momentum_4w": -0.597,
       "trend": "down",
       "hitrate_q50": 43.23,
-      "coverage_pct": 69.27,
+      "coverage_pct": 67.19,
       "recommended": false,
       "low_coverage": false,
-      "seasonal": {
-        "verdict": "strong",
-        "lead": "Asien ex Japan",
-        "pct": 79.2
-      }
+      "seasonal": null
     },
     {
       "fund_id": "397",
@@ -4998,8 +4126,8 @@
       "streak_dir": "down",
       "momentum_4w": -0.649,
       "trend": "down",
-      "hitrate_q50": 44.05,
-      "coverage_pct": 27.98,
+      "hitrate_q50": 41.67,
+      "coverage_pct": 25.0,
       "recommended": false,
       "low_coverage": true,
       "seasonal": null
@@ -5016,15 +4144,11 @@
       "streak_dir": "down",
       "momentum_4w": -0.195,
       "trend": "flat",
-      "hitrate_q50": 58.92,
-      "coverage_pct": 89.73,
+      "hitrate_q50": 58.38,
+      "coverage_pct": 90.81,
       "recommended": false,
       "low_coverage": false,
-      "seasonal": {
-        "verdict": "weak",
-        "lead": "Global",
-        "pct": 31.9
-      }
+      "seasonal": null
     },
     {
       "fund_id": "1509086",
@@ -5039,14 +4163,10 @@
       "momentum_4w": -0.396,
       "trend": "flat",
       "hitrate_q50": 100.0,
-      "coverage_pct": 23.53,
+      "coverage_pct": 52.94,
       "recommended": false,
       "low_coverage": true,
-      "seasonal": {
-        "verdict": "neutral",
-        "lead": "Ny teknik",
-        "pct": 43.1
-      }
+      "seasonal": null
     },
     {
       "fund_id": "2294",
@@ -5064,11 +4184,7 @@
       "coverage_pct": 71.35,
       "recommended": false,
       "low_coverage": false,
-      "seasonal": {
-        "verdict": "weak",
-        "lead": "Global",
-        "pct": 31.9
-      }
+      "seasonal": null
     },
     {
       "fund_id": "26767",
@@ -5083,14 +4199,10 @@
       "momentum_4w": -1.414,
       "trend": "down",
       "hitrate_q50": 49.48,
-      "coverage_pct": 45.83,
+      "coverage_pct": 48.96,
       "recommended": false,
       "low_coverage": true,
-      "seasonal": {
-        "verdict": "neutral",
-        "lead": "Kina",
-        "pct": 45.8
-      }
+      "seasonal": null
     },
     {
       "fund_id": "2338",
@@ -5104,15 +4216,11 @@
       "streak_dir": "down",
       "momentum_4w": -1.246,
       "trend": "down",
-      "hitrate_q50": 63.54,
+      "hitrate_q50": 59.9,
       "coverage_pct": 85.94,
       "recommended": false,
       "low_coverage": false,
-      "seasonal": {
-        "verdict": "neutral",
-        "lead": "Ny teknik",
-        "pct": 43.1
-      }
+      "seasonal": null
     },
     {
       "fund_id": "364",
@@ -5130,11 +4238,7 @@
       "coverage_pct": 91.15,
       "recommended": false,
       "low_coverage": false,
-      "seasonal": {
-        "verdict": "neutral",
-        "lead": "Ny teknik",
-        "pct": 43.1
-      }
+      "seasonal": null
     },
     {
       "fund_id": "431",
@@ -5149,14 +4253,10 @@
       "momentum_4w": -2.616,
       "trend": "down",
       "hitrate_q50": 38.02,
-      "coverage_pct": 88.54,
+      "coverage_pct": 89.58,
       "recommended": false,
       "low_coverage": false,
-      "seasonal": {
-        "verdict": "neutral",
-        "lead": "Ny teknik",
-        "pct": 43.1
-      }
+      "seasonal": null
     },
     {
       "fund_id": "363",
@@ -5171,14 +4271,10 @@
       "momentum_4w": -1.832,
       "trend": "down",
       "hitrate_q50": 38.54,
-      "coverage_pct": 90.1,
+      "coverage_pct": 91.15,
       "recommended": false,
       "low_coverage": false,
-      "seasonal": {
-        "verdict": "neutral",
-        "lead": "Ny teknik",
-        "pct": 43.1
-      }
+      "seasonal": null
     }
   ]
 }
