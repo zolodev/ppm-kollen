@@ -10,7 +10,104 @@
   ],
   "top_n_funds": 3,
   "winner_funds": 3,
-  "seasonal_month": null,
+  "seasonal_month": {
+    "month": 12,
+    "month_name": "december",
+    "strongest": [
+      {
+        "category": "Norge",
+        "avg_return": 0.4409,
+        "win_rate": 64.8,
+        "n_weeks": 389
+      },
+      {
+        "category": "Fastighetsbolag",
+        "avg_return": 0.3771,
+        "win_rate": 62.2,
+        "n_weeks": 249
+      },
+      {
+        "category": "Små-/medelstora bolag",
+        "avg_return": 0.3372,
+        "win_rate": 63.8,
+        "n_weeks": 1114
+      }
+    ],
+    "weakest": [
+      {
+        "category": "Euro",
+        "avg_return": -0.0258,
+        "win_rate": 48.4,
+        "n_weeks": 411
+      },
+      {
+        "category": "USA",
+        "avg_return": -0.0193,
+        "win_rate": 48.8,
+        "n_weeks": 1264
+      },
+      {
+        "category": "Reala",
+        "avg_return": -0.0137,
+        "win_rate": 48.4,
+        "n_weeks": 279
+      }
+    ],
+    "n_categories": 36,
+    "n_negative": 4,
+    "median_return": 0.0864,
+    "breadth": "mixed",
+    "remaining": {
+      "favours": [
+        {
+          "category": "Norge",
+          "avg_return": 0.6986,
+          "win_rate": 69.3,
+          "n_weeks": 218
+        },
+        {
+          "category": "Råvaror",
+          "avg_return": 0.5997,
+          "win_rate": 67.8,
+          "n_weeks": 183
+        },
+        {
+          "category": "Fastighetsbolag",
+          "avg_return": 0.4438,
+          "win_rate": 69.1,
+          "n_weeks": 139
+        }
+      ],
+      "n_categories": 36
+    },
+    "top_funds": [
+      {
+        "fund_id": "2011",
+        "name": "ISIN SE0000837239",
+        "avg_return": 0.9054,
+        "win_rate": 75.3,
+        "n_weeks": 89,
+        "n_years": 20
+      },
+      {
+        "fund_id": "137448",
+        "name": "ISIN FI0008813142",
+        "avg_return": 0.8928,
+        "win_rate": 73.8,
+        "n_weeks": 80,
+        "n_years": 18
+      },
+      {
+        "fund_id": "221608",
+        "name": "ISIN LU0424682077",
+        "avg_return": 0.8756,
+        "win_rate": 71.8,
+        "n_weeks": 71,
+        "n_years": 16
+      }
+    ],
+    "n_excluded": 4
+  },
   "horizons": {
     "1w": [
       {
@@ -19,17 +116,46 @@
         "name": "Spiltan Globalfond Investmentbolag",
         "tags": "Aktiefond, Global, Mix bolag",
         "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/693994",
-        "score": 80.527,
+        "score": 86.65,
         "hitrate_q50": 62.96,
         "coverage_pct": 53.09,
         "mae_q50": 0.423,
         "signal": "HOLD",
         "forecast": {
-          "q10": 0.3111,
-          "q50": 0.5393,
-          "q90": 1.2146
+          "q10": 0.4226,
+          "q50": 0.6106,
+          "q90": 1.4246
         },
-        "seasonal": null,
+        "seasonal": {
+          "month": 12,
+          "month_name": "december",
+          "verdict": "weak",
+          "lead": "Global",
+          "categories": [
+            {
+              "category": "Mix bolag",
+              "avg_return": 0.0429,
+              "win_rate": 51.5,
+              "n_weeks": 3133,
+              "month_percentile": 37.5
+            },
+            {
+              "category": "Global",
+              "avg_return": 0.0367,
+              "win_rate": 52.1,
+              "n_weeks": 1630,
+              "month_percentile": 31.9
+            },
+            {
+              "category": "Aktiefond",
+              "avg_return": 0.14,
+              "win_rate": 54.6,
+              "n_weeks": 12513,
+              "month_percentile": 73.6
+            }
+          ],
+          "summary": "Global hör historiskt till de svagaste i december: +0.04%/vecka, 52% positiva veckor (1630 veckor)"
+        },
         "consensus": {
           "n_agree": 3,
           "n_models": 3,
@@ -44,6 +170,10 @@
         },
         "warnings": [
           {
+            "reason": "seasonal_weak",
+            "detail": "Global hör historiskt till de svagaste i december: +0.04%/vecka, 52% positiva veckor (1630 veckor)"
+          },
+          {
             "reason": "overheat_reversal",
             "detail": "4w return +2.7% is 5.0pp off its +7.6% peak in the last 8 weeks"
           }
@@ -51,10 +181,10 @@
         "backtest": {
           "weeks": 12,
           "hit_rate_pct": 66.7,
-          "mae": 1.1044,
-          "last_pred_q50": 0.9849,
+          "mae": 1.1074,
+          "last_pred_q50": 1.1447,
           "last_actual": -0.0313,
-          "last_error": 1.0162,
+          "last_error": 1.176,
           "last_direction_ok": false,
           "date_from": "2026-09-07",
           "date_to": "2026-11-30"
@@ -72,17 +202,39 @@
         "name": "UB Infra A",
         "tags": "Aktiefond, Branschfond, Infrastruktur",
         "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/600081",
-        "score": 164.212,
+        "score": 160.768,
         "hitrate_q50": 65.14,
         "coverage_pct": 78.9,
         "mae_q50": 0.3593,
         "signal": "BUY",
         "forecast": {
-          "q10": 0.2324,
-          "q50": 0.9196,
-          "q90": 1.5508
+          "q10": 0.2264,
+          "q50": 0.9786,
+          "q90": 1.558
         },
-        "seasonal": null,
+        "seasonal": {
+          "month": 12,
+          "month_name": "december",
+          "verdict": "strong",
+          "lead": "Aktiefond",
+          "categories": [
+            {
+              "category": "Aktiefond",
+              "avg_return": 0.14,
+              "win_rate": 54.6,
+              "n_weeks": 12513,
+              "month_percentile": 73.6
+            },
+            {
+              "category": "Branschfond",
+              "avg_return": 0.1069,
+              "win_rate": 54.0,
+              "n_weeks": 2677,
+              "month_percentile": 65.3
+            }
+          ],
+          "summary": "Aktiefond historiskt i december: +0.14%/vecka, 55% positiva veckor, percentil 74 (12513 veckor)"
+        },
         "consensus": {
           "n_agree": 3,
           "n_models": 3,
@@ -99,20 +251,24 @@
           {
             "reason": "overheat_reversal",
             "detail": "4w return +4.2% is 5.0pp off its +9.3% peak in the last 8 weeks"
+          },
+          {
+            "reason": "anomaly",
+            "detail": "fc=+0.98% = 3.0× mean_pred (limit 3.0×)"
           }
         ],
         "backtest": {
           "weeks": 12,
-          "hit_rate_pct": 83.3,
-          "mae": 0.9987,
-          "last_pred_q50": 1.3983,
+          "hit_rate_pct": 75.0,
+          "mae": 0.9828,
+          "last_pred_q50": 1.4423,
           "last_actual": 1.8085,
-          "last_error": -0.4102,
+          "last_error": -0.3661,
           "last_direction_ok": true,
           "date_from": "2026-08-31",
           "date_to": "2026-11-23"
         },
-        "rationale": "65% hit-rate; 0.359pp MAE; 3/3 models agree (bullish); 83% hit-rate over last 12 weeks; cycle phase PANIC/CRISIS (bias -1.0, favors bonds, money-market, gold).",
+        "rationale": "65% hit-rate; 0.359pp MAE; 3/3 models agree (bullish); 75% hit-rate over last 12 weeks; cycle phase PANIC/CRISIS (bias -1.0, favors bonds, money-market, gold).",
         "charts": {
           "ensemble": "top-2026-12-03/600081/h1w_ensemble.png",
           "individual": "top-2026-12-03/600081/h1w_individual.png"
@@ -124,22 +280,44 @@
         "name": "Carnegie Indienfond A",
         "tags": "Aktiefond, Indien",
         "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/3101",
-        "score": 85.623,
+        "score": 90.702,
         "hitrate_q50": 65.1,
         "coverage_pct": 68.23,
         "mae_q50": 0.6123,
         "signal": "BUY",
         "forecast": {
-          "q10": 0.441,
-          "q50": 0.9764,
-          "q90": 2.7923
+          "q10": 0.5265,
+          "q50": 0.9526,
+          "q90": 2.987
         },
-        "seasonal": null,
+        "seasonal": {
+          "month": 12,
+          "month_name": "december",
+          "verdict": "weak",
+          "lead": "Indien",
+          "categories": [
+            {
+              "category": "Indien",
+              "avg_return": 0.0119,
+              "win_rate": 51.1,
+              "n_weeks": 464,
+              "month_percentile": 15.3
+            },
+            {
+              "category": "Aktiefond",
+              "avg_return": 0.14,
+              "win_rate": 54.6,
+              "n_weeks": 12513,
+              "month_percentile": 73.6
+            }
+          ],
+          "summary": "Indien hör historiskt till de svagaste i december: +0.01%/vecka, 51% positiva veckor (464 veckor)"
+        },
         "consensus": {
-          "n_agree": 2,
+          "n_agree": 3,
           "n_models": 3,
-          "n_up": 2,
-          "n_down": 1,
+          "n_up": 3,
+          "n_down": 0,
           "models": [
             "gru",
             "lstm",
@@ -149,30 +327,26 @@
         },
         "warnings": [
           {
-            "reason": "consensus",
-            "detail": "2↑ 1↓ of 3 models"
+            "reason": "seasonal_weak",
+            "detail": "Indien hör historiskt till de svagaste i december: +0.01%/vecka, 51% positiva veckor (464 veckor)"
           },
           {
             "reason": "overheat_reversal",
             "detail": "4w return +7.9% is 9.6pp off its +17.5% peak in the last 8 weeks"
-          },
-          {
-            "reason": "backtest",
-            "detail": "backtest 58.3% < 60%"
           }
         ],
         "backtest": {
           "weeks": 12,
-          "hit_rate_pct": 58.3,
-          "mae": 2.1508,
-          "last_pred_q50": 1.9208,
+          "hit_rate_pct": 66.7,
+          "mae": 2.1334,
+          "last_pred_q50": 1.6324,
           "last_actual": -1.945,
-          "last_error": 3.8658,
+          "last_error": 3.5774,
           "last_direction_ok": false,
           "date_from": "2026-09-07",
           "date_to": "2026-11-30"
         },
-        "rationale": "65% hit-rate; 0.612pp MAE; 2/3 models agree (bullish); 58% hit-rate over last 12 weeks; cycle phase PANIC/CRISIS (bias -1.0, favors bonds, money-market, gold).",
+        "rationale": "65% hit-rate; 0.612pp MAE; 3/3 models agree (bullish); 67% hit-rate over last 12 weeks; cycle phase PANIC/CRISIS (bias -1.0, favors bonds, money-market, gold).",
         "charts": {
           "ensemble": "top-2026-12-03/3101/h1w_ensemble.png",
           "individual": "top-2026-12-03/3101/h1w_individual.png"
