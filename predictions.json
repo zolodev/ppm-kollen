@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-04",
+  "generated": "2026-12-07",
   "target_mode": "quantile",
   "scaler_mode": "robust",
   "active_models": [
@@ -14,73 +14,20 @@
   "horizons": {
     "1w": [
       {
-        "fund_id": "693994",
-        "ppm_code": "465147",
-        "name": "Spiltan Globalfond Investmentbolag",
-        "tags": "Aktiefond, Global, Mix bolag",
-        "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/693994",
-        "score": 102.426,
-        "hitrate_q50": 86.42,
-        "coverage_pct": 85.19,
-        "mae_q50": 0.2359,
-        "signal": "HOLD",
-        "forecast": {
-          "q10": 0.1442,
-          "q50": 0.3008,
-          "q90": 1.1026
-        },
-        "seasonal": null,
-        "consensus": {
-          "n_agree": 3,
-          "n_models": 3,
-          "n_up": 3,
-          "n_down": 0,
-          "models": [
-            "gru",
-            "lstm",
-            "tcn",
-            "xgboost"
-          ]
-        },
-        "warnings": [
-          {
-            "reason": "overheat_reversal",
-            "detail": "4w return +3.5% is 4.1pp off its +7.6% peak in the last 8 weeks"
-          }
-        ],
-        "backtest": {
-          "weeks": 12,
-          "hit_rate_pct": 66.7,
-          "mae": 1.1569,
-          "last_pred_q50": 0.6867,
-          "last_actual": 0.759,
-          "last_error": -0.0722,
-          "last_direction_ok": true,
-          "date_from": "2026-09-07",
-          "date_to": "2026-11-30"
-        },
-        "rationale": "86% hit-rate; 0.236pp MAE; 3/3 models agree (bullish); 67% hit-rate over last 12 weeks; cycle phase PANIC/CRISIS (bias -1.0, favors bonds, money-market, gold).",
-        "charts": {
-          "ensemble": "top-2026-12-04/693994/h1w_ensemble.png",
-          "individual": "top-2026-12-04/693994/h1w_individual.png"
-        },
-        "sticky": true
-      },
-      {
         "fund_id": "121",
         "ppm_code": "874271",
         "name": "Pictet-Indian Equities R USD",
         "tags": "Aktiefond, Indien",
         "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/121",
-        "score": 121.738,
+        "score": 127.323,
         "hitrate_q50": 82.29,
         "coverage_pct": 81.77,
         "mae_q50": 0.294,
         "signal": "BUY",
         "forecast": {
-          "q10": 0.6673,
-          "q50": 1.0675,
-          "q90": 2.5317
+          "q10": 0.7814,
+          "q50": 1.177,
+          "q90": 2.4943
         },
         "seasonal": null,
         "consensus": {
@@ -118,9 +65,10 @@
         },
         "rationale": "82% hit-rate; 0.294pp MAE; 3/3 models agree (bullish); 50% hit-rate over last 12 weeks; cycle phase PANIC/CRISIS (bias -1.0, favors bonds, money-market, gold).",
         "charts": {
-          "ensemble": "top-2026-12-04/121/h1w_ensemble.png",
-          "individual": "top-2026-12-04/121/h1w_individual.png"
-        }
+          "ensemble": "top-2026-12-07/121/h1w_ensemble.png",
+          "individual": "top-2026-12-07/121/h1w_individual.png"
+        },
+        "sticky": false
       },
       {
         "fund_id": "397",
@@ -128,15 +76,15 @@
         "name": "Franklin Technology Fund A",
         "tags": "",
         "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/397",
-        "score": 121.543,
+        "score": 122.649,
         "hitrate_q50": 91.07,
         "coverage_pct": 90.48,
         "mae_q50": 3.729,
         "signal": "BUY",
         "forecast": {
-          "q10": -0.0542,
-          "q50": 2.792,
-          "q90": 3.7806
+          "q10": -0.0223,
+          "q50": 2.8709,
+          "q90": 3.282
         },
         "seasonal": null,
         "consensus": {
@@ -170,8 +118,64 @@
         },
         "rationale": "91% hit-rate; 3.729pp MAE; 3/3 models agree (bullish); 58% hit-rate over last 12 weeks; cycle phase PANIC/CRISIS (bias -1.0, favors bonds, money-market, gold).",
         "charts": {
-          "ensemble": "top-2026-12-04/397/h1w_ensemble.png",
-          "individual": "top-2026-12-04/397/h1w_individual.png"
+          "ensemble": "top-2026-12-07/397/h1w_ensemble.png",
+          "individual": "top-2026-12-07/397/h1w_individual.png"
+        }
+      },
+      {
+        "fund_id": "58850",
+        "ppm_code": "968891",
+        "name": "Pictet-Security R USD",
+        "tags": "Aktiefond, Global, Flexibel storlek bolag",
+        "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/58850",
+        "score": 77.908,
+        "hitrate_q50": 84.86,
+        "coverage_pct": 70.27,
+        "mae_q50": 0.4677,
+        "signal": "BUY",
+        "forecast": {
+          "q10": 0.6251,
+          "q50": 2.4367,
+          "q90": 4.7958
+        },
+        "seasonal": null,
+        "consensus": {
+          "n_agree": 3,
+          "n_models": 3,
+          "n_up": 3,
+          "n_down": 0,
+          "models": [
+            "gru",
+            "lstm",
+            "tcn",
+            "xgboost"
+          ]
+        },
+        "warnings": [
+          {
+            "reason": "anomaly",
+            "detail": "fc=+2.44% = 11.0× mean_pred (limit 3.0×)"
+          },
+          {
+            "reason": "backtest",
+            "detail": "backtest 33.3% < 60%"
+          }
+        ],
+        "backtest": {
+          "weeks": 12,
+          "hit_rate_pct": 33.3,
+          "mae": 4.3782,
+          "last_pred_q50": 1.203,
+          "last_actual": 7.8991,
+          "last_error": -6.6961,
+          "last_direction_ok": true,
+          "date_from": "2026-09-07",
+          "date_to": "2026-11-30"
+        },
+        "rationale": "85% hit-rate; 0.468pp MAE; 3/3 models agree (bullish); 33% hit-rate over last 12 weeks; cycle phase PANIC/CRISIS (bias -1.0, favors bonds, money-market, gold).",
+        "charts": {
+          "ensemble": "top-2026-12-07/58850/h1w_ensemble.png",
+          "individual": "top-2026-12-07/58850/h1w_individual.png"
         }
       }
     ]
@@ -439,19 +443,19 @@
         "signal": "BUY"
       },
       {
-        "fund_id": "693994",
-        "ppm_code": "465147",
-        "name": "Spiltan Globalfond Investmentbolag",
-        "tags": "Aktiefond, Global, Mix bolag",
-        "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/693994",
-        "hitrate_q50": 86.42,
-        "coverage_pct": 85.19,
-        "mae_q50": 0.2359,
-        "forecast_q10": 0.1622,
-        "forecast_q50": 0.6867,
-        "forecast_q90": 1.8077,
-        "last_actual": 0.759,
-        "momentum_4w": 0.881,
+        "fund_id": "58850",
+        "ppm_code": "968891",
+        "name": "Pictet-Security R USD",
+        "tags": "Aktiefond, Global, Flexibel storlek bolag",
+        "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/58850",
+        "hitrate_q50": 84.86,
+        "coverage_pct": 70.27,
+        "mae_q50": 0.4677,
+        "forecast_q10": -0.514,
+        "forecast_q50": 1.203,
+        "forecast_q90": 3.0919,
+        "last_actual": 7.8991,
+        "momentum_4w": 3.9235,
         "tritch_score": -1.0,
         "tritch_phase": 0,
         "signal": "BUY"
@@ -515,58 +519,58 @@
     ],
     "top_streak": [
       {
-        "fund_id": "693994",
-        "ppm_code": "465147",
-        "name": "Spiltan Globalfond Investmentbolag",
-        "tags": "Aktiefond, Global, Mix bolag",
-        "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/693994",
-        "hitrate_q50": 86.42,
-        "coverage_pct": 85.19,
-        "mae_q50": 0.2359,
-        "forecast_q10": 0.1622,
-        "forecast_q50": 0.6867,
-        "forecast_q90": 1.8077,
-        "last_actual": 0.759,
-        "momentum_4w": 0.881,
+        "fund_id": "397",
+        "ppm_code": "",
+        "name": "Franklin Technology Fund A",
+        "tags": "",
+        "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/397",
+        "hitrate_q50": 91.07,
+        "coverage_pct": 90.48,
+        "mae_q50": 3.729,
+        "forecast_q10": -0.1609,
+        "forecast_q50": 1.535,
+        "forecast_q90": 3.2359,
+        "last_actual": 3.6145,
+        "momentum_4w": 0.9562,
         "tritch_score": -1.0,
         "tritch_phase": 0,
         "signal": "BUY"
       },
       {
-        "fund_id": "2802",
-        "ppm_code": "305185",
-        "name": "AMF Räntefond Kort",
-        "tags": "Räntefond, SEK, Obligationer, Korta",
-        "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/2802",
-        "hitrate_q50": 99.48,
-        "coverage_pct": 97.92,
-        "mae_q50": 0.0148,
-        "forecast_q10": 0.0489,
-        "forecast_q50": 0.067,
-        "forecast_q90": 0.2197,
-        "last_actual": 0.0,
-        "momentum_4w": 0.0279,
+        "fund_id": "121",
+        "ppm_code": "874271",
+        "name": "Pictet-Indian Equities R USD",
+        "tags": "Aktiefond, Indien",
+        "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/121",
+        "hitrate_q50": 82.29,
+        "coverage_pct": 81.77,
+        "mae_q50": 0.294,
+        "forecast_q10": 0.9709,
+        "forecast_q50": 1.2076,
+        "forecast_q90": 2.6838,
+        "last_actual": -1.0259,
+        "momentum_4w": 1.8563,
         "tritch_score": -1.0,
         "tritch_phase": 0,
-        "signal": "HOLD"
+        "signal": "BUY"
       },
       {
-        "fund_id": "2058",
-        "ppm_code": "331983",
-        "name": "Skandia Korträntefond",
-        "tags": "Räntefond, SEK, Obligationer, Korta",
-        "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/2058",
-        "hitrate_q50": 97.92,
-        "coverage_pct": 98.44,
-        "mae_q50": 0.0116,
-        "forecast_q10": 0.0177,
-        "forecast_q50": 0.0613,
-        "forecast_q90": 0.2205,
-        "last_actual": -0.0135,
-        "momentum_4w": 0.0254,
+        "fund_id": "58850",
+        "ppm_code": "968891",
+        "name": "Pictet-Security R USD",
+        "tags": "Aktiefond, Global, Flexibel storlek bolag",
+        "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/58850",
+        "hitrate_q50": 84.86,
+        "coverage_pct": 70.27,
+        "mae_q50": 0.4677,
+        "forecast_q10": -0.514,
+        "forecast_q50": 1.203,
+        "forecast_q90": 3.0919,
+        "last_actual": 7.8991,
+        "momentum_4w": 3.9235,
         "tritch_score": -1.0,
         "tritch_phase": 0,
-        "signal": "HOLD"
+        "signal": "BUY"
       }
     ]
   }
