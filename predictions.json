@@ -10,7 +10,104 @@
   ],
   "top_n_funds": 3,
   "winner_funds": 3,
-  "seasonal_month": null,
+  "seasonal_month": {
+    "month": 12,
+    "month_name": "december",
+    "strongest": [
+      {
+        "category": "Norge",
+        "avg_return": 0.4409,
+        "win_rate": 64.8,
+        "n_weeks": 389
+      },
+      {
+        "category": "Fastighetsbolag",
+        "avg_return": 0.3771,
+        "win_rate": 62.2,
+        "n_weeks": 249
+      },
+      {
+        "category": "Små-/medelstora bolag",
+        "avg_return": 0.3372,
+        "win_rate": 63.8,
+        "n_weeks": 1114
+      }
+    ],
+    "weakest": [
+      {
+        "category": "Euro",
+        "avg_return": -0.0258,
+        "win_rate": 48.4,
+        "n_weeks": 411
+      },
+      {
+        "category": "USA",
+        "avg_return": -0.0193,
+        "win_rate": 48.8,
+        "n_weeks": 1264
+      },
+      {
+        "category": "Reala",
+        "avg_return": -0.0137,
+        "win_rate": 48.4,
+        "n_weeks": 279
+      }
+    ],
+    "n_categories": 36,
+    "n_negative": 4,
+    "median_return": 0.0864,
+    "breadth": "mixed",
+    "remaining": {
+      "favours": [
+        {
+          "category": "Norge",
+          "avg_return": 0.6986,
+          "win_rate": 69.3,
+          "n_weeks": 218
+        },
+        {
+          "category": "Råvaror",
+          "avg_return": 0.5997,
+          "win_rate": 67.8,
+          "n_weeks": 183
+        },
+        {
+          "category": "Fastighetsbolag",
+          "avg_return": 0.4438,
+          "win_rate": 69.1,
+          "n_weeks": 139
+        }
+      ],
+      "n_categories": 36
+    },
+    "top_funds": [
+      {
+        "fund_id": "2011",
+        "name": "ISIN SE0000837239",
+        "avg_return": 0.8665,
+        "win_rate": 75.3,
+        "n_weeks": 77,
+        "n_years": 17
+      },
+      {
+        "fund_id": "221608",
+        "name": "ISIN LU0424682077",
+        "avg_return": 0.7088,
+        "win_rate": 69.8,
+        "n_weeks": 63,
+        "n_years": 14
+      },
+      {
+        "fund_id": "209089",
+        "name": "ISIN SE0002229658",
+        "avg_return": 0.7066,
+        "win_rate": 66.1,
+        "n_weeks": 62,
+        "n_years": 14
+      }
+    ],
+    "n_excluded": 4
+  },
   "horizons": {
     "1w": [
       {
@@ -19,17 +116,39 @@
         "name": "Pictet-Indian Equities R USD",
         "tags": "Aktiefond, Indien",
         "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/121",
-        "score": 96.17,
+        "score": 95.774,
         "hitrate_q50": 72.4,
         "coverage_pct": 58.85,
         "mae_q50": 0.4787,
         "signal": "HOLD",
         "forecast": {
-          "q10": 0.1671,
-          "q50": 1.3974,
-          "q90": 2.3907
+          "q10": 0.2501,
+          "q50": 1.4563,
+          "q90": 2.5377
         },
-        "seasonal": null,
+        "seasonal": {
+          "month": 12,
+          "month_name": "december",
+          "verdict": "weak",
+          "lead": "Indien",
+          "categories": [
+            {
+              "category": "Indien",
+              "avg_return": 0.0119,
+              "win_rate": 51.1,
+              "n_weeks": 464,
+              "month_percentile": 15.3
+            },
+            {
+              "category": "Aktiefond",
+              "avg_return": 0.14,
+              "win_rate": 54.6,
+              "n_weeks": 12513,
+              "month_percentile": 73.6
+            }
+          ],
+          "summary": "Indien hör historiskt till de svagaste i december: +0.01%/vecka, 51% positiva veckor (464 veckor)"
+        },
         "consensus": {
           "n_agree": 3,
           "n_models": 3,
@@ -44,12 +163,16 @@
         },
         "warnings": [
           {
+            "reason": "seasonal_weak",
+            "detail": "Indien hör historiskt till de svagaste i december: +0.01%/vecka, 51% positiva veckor (464 veckor)"
+          },
+          {
             "reason": "overheat_reversal",
             "detail": "4w return +8.1% is 8.3pp off its +16.3% peak in the last 8 weeks"
           },
           {
             "reason": "anomaly",
-            "detail": "fc=+1.40% = 8.5× mean_pred (limit 3.0×)"
+            "detail": "fc=+1.46% = 8.9× mean_pred (limit 3.0×)"
           },
           {
             "reason": "backtest",
@@ -59,10 +182,10 @@
         "backtest": {
           "weeks": 12,
           "hit_rate_pct": 58.3,
-          "mae": 1.6692,
-          "last_pred_q50": 1.7811,
+          "mae": 1.6852,
+          "last_pred_q50": 2.0413,
           "last_actual": -0.5737,
-          "last_error": 2.3549,
+          "last_error": 2.615,
           "last_direction_ok": false,
           "date_from": "2026-09-07",
           "date_to": "2026-11-30"
@@ -80,17 +203,39 @@
         "name": "Franklin India A(acc)USD",
         "tags": "Aktiefond, Indien",
         "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/70371",
-        "score": 118.197,
+        "score": 120.867,
         "hitrate_q50": 60.42,
         "coverage_pct": 54.69,
         "mae_q50": 0.563,
         "signal": "BUY",
         "forecast": {
-          "q10": 0.4414,
-          "q50": 1.8496,
-          "q90": 2.8377
+          "q10": 0.5303,
+          "q50": 1.903,
+          "q90": 3.0411
         },
-        "seasonal": null,
+        "seasonal": {
+          "month": 12,
+          "month_name": "december",
+          "verdict": "weak",
+          "lead": "Indien",
+          "categories": [
+            {
+              "category": "Indien",
+              "avg_return": 0.0119,
+              "win_rate": 51.1,
+              "n_weeks": 464,
+              "month_percentile": 15.3
+            },
+            {
+              "category": "Aktiefond",
+              "avg_return": 0.14,
+              "win_rate": 54.6,
+              "n_weeks": 12513,
+              "month_percentile": 73.6
+            }
+          ],
+          "summary": "Indien hör historiskt till de svagaste i december: +0.01%/vecka, 51% positiva veckor (464 veckor)"
+        },
         "consensus": {
           "n_agree": 3,
           "n_models": 3,
@@ -105,12 +250,16 @@
         },
         "warnings": [
           {
+            "reason": "seasonal_weak",
+            "detail": "Indien hör historiskt till de svagaste i december: +0.01%/vecka, 51% positiva veckor (464 veckor)"
+          },
+          {
             "reason": "overheat_reversal",
             "detail": "4w return +9.8% is 9.2pp off its +19.0% peak in the last 8 weeks"
           },
           {
             "reason": "anomaly",
-            "detail": "fc=+1.85% = 5.2× mean_pred (limit 3.0×)"
+            "detail": "fc=+1.90% = 5.4× mean_pred (limit 3.0×)"
           },
           {
             "reason": "backtest",
@@ -120,10 +269,10 @@
         "backtest": {
           "weeks": 12,
           "hit_rate_pct": 58.3,
-          "mae": 1.9695,
-          "last_pred_q50": 2.3019,
+          "mae": 1.9634,
+          "last_pred_q50": 2.3655,
           "last_actual": -0.4322,
-          "last_error": 2.7341,
+          "last_error": 2.7977,
           "last_direction_ok": false,
           "date_from": "2026-09-07",
           "date_to": "2026-11-30"
@@ -140,17 +289,39 @@
         "name": "Nordea Indienfond",
         "tags": "Aktiefond, Indien",
         "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/43947",
-        "score": 90.464,
+        "score": 98.798,
         "hitrate_q50": 70.9,
         "coverage_pct": 58.2,
         "mae_q50": 0.5384,
         "signal": "BUY",
         "forecast": {
-          "q10": 0.7029,
-          "q50": 1.2976,
-          "q90": 2.8554
+          "q10": 0.7341,
+          "q50": 1.5086,
+          "q90": 2.9495
         },
-        "seasonal": null,
+        "seasonal": {
+          "month": 12,
+          "month_name": "december",
+          "verdict": "weak",
+          "lead": "Indien",
+          "categories": [
+            {
+              "category": "Indien",
+              "avg_return": 0.0119,
+              "win_rate": 51.1,
+              "n_weeks": 464,
+              "month_percentile": 15.3
+            },
+            {
+              "category": "Aktiefond",
+              "avg_return": 0.14,
+              "win_rate": 54.6,
+              "n_weeks": 12513,
+              "month_percentile": 73.6
+            }
+          ],
+          "summary": "Indien hör historiskt till de svagaste i december: +0.01%/vecka, 51% positiva veckor (464 veckor)"
+        },
         "consensus": {
           "n_agree": 3,
           "n_models": 3,
@@ -165,12 +336,16 @@
         },
         "warnings": [
           {
+            "reason": "seasonal_weak",
+            "detail": "Indien hör historiskt till de svagaste i december: +0.01%/vecka, 51% positiva veckor (464 veckor)"
+          },
+          {
             "reason": "overheat_reversal",
             "detail": "4w return +8.0% is 11.3pp off its +19.2% peak in the last 8 weeks"
           },
           {
             "reason": "anomaly",
-            "detail": "fc=+1.30% = 3.5× mean_pred (limit 3.0×)"
+            "detail": "fc=+1.51% = 4.0× mean_pred (limit 3.0×)"
           },
           {
             "reason": "backtest",
@@ -180,10 +355,10 @@
         "backtest": {
           "weeks": 12,
           "hit_rate_pct": 50.0,
-          "mae": 2.099,
-          "last_pred_q50": 1.7162,
+          "mae": 2.0837,
+          "last_pred_q50": 2.0581,
           "last_actual": -1.4181,
-          "last_error": 3.1343,
+          "last_error": 3.4763,
           "last_direction_ok": false,
           "date_from": "2026-09-07",
           "date_to": "2026-11-30"
