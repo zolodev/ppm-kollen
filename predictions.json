@@ -10,7 +10,104 @@
   ],
   "top_n_funds": 3,
   "winner_funds": 3,
-  "seasonal_month": null,
+  "seasonal_month": {
+    "month": 12,
+    "month_name": "december",
+    "strongest": [
+      {
+        "category": "Norge",
+        "avg_return": 0.4402,
+        "win_rate": 65.0,
+        "n_weeks": 391
+      },
+      {
+        "category": "Fastighetsbolag",
+        "avg_return": 0.3763,
+        "win_rate": 62.4,
+        "n_weeks": 250
+      },
+      {
+        "category": "Små-/medelstora bolag",
+        "avg_return": 0.3364,
+        "win_rate": 63.9,
+        "n_weeks": 1123
+      }
+    ],
+    "weakest": [
+      {
+        "category": "Euro",
+        "avg_return": -0.0253,
+        "win_rate": 48.7,
+        "n_weeks": 413
+      },
+      {
+        "category": "USA",
+        "avg_return": -0.0183,
+        "win_rate": 48.9,
+        "n_weeks": 1274
+      },
+      {
+        "category": "Reala",
+        "avg_return": -0.0124,
+        "win_rate": 48.8,
+        "n_weeks": 281
+      }
+    ],
+    "n_categories": 36,
+    "n_negative": 4,
+    "median_return": 0.087,
+    "breadth": "mixed",
+    "remaining": {
+      "favours": [
+        {
+          "category": "Norge",
+          "avg_return": 0.6986,
+          "win_rate": 69.3,
+          "n_weeks": 218
+        },
+        {
+          "category": "Råvaror",
+          "avg_return": 0.5997,
+          "win_rate": 67.8,
+          "n_weeks": 183
+        },
+        {
+          "category": "Fastighetsbolag",
+          "avg_return": 0.4438,
+          "win_rate": 69.1,
+          "n_weeks": 139
+        }
+      ],
+      "n_categories": 36
+    },
+    "top_funds": [
+      {
+        "fund_id": "2011",
+        "name": "ISIN SE0000837239",
+        "avg_return": 0.8665,
+        "win_rate": 75.3,
+        "n_weeks": 77,
+        "n_years": 17
+      },
+      {
+        "fund_id": "209089",
+        "name": "ISIN SE0002229658",
+        "avg_return": 0.7066,
+        "win_rate": 66.1,
+        "n_weeks": 62,
+        "n_years": 14
+      },
+      {
+        "fund_id": "221608",
+        "name": "ISIN LU0424682077",
+        "avg_return": 0.7044,
+        "win_rate": 70.3,
+        "n_weeks": 64,
+        "n_years": 15
+      }
+    ],
+    "n_excluded": 4
+  },
   "horizons": {
     "1w": [
       {
@@ -19,17 +116,39 @@
         "name": "Franklin India A(acc)USD",
         "tags": "Aktiefond, Indien",
         "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/70371",
-        "score": 100.971,
+        "score": 127.136,
         "hitrate_q50": 60.42,
         "coverage_pct": 58.85,
         "mae_q50": 0.5606,
         "signal": "BUY",
         "forecast": {
-          "q10": 0.1419,
-          "q50": 1.4848,
-          "q90": 2.7162
+          "q10": 0.2394,
+          "q50": 2.1226,
+          "q90": 3.5632
         },
-        "seasonal": null,
+        "seasonal": {
+          "month": 12,
+          "month_name": "december",
+          "verdict": "weak",
+          "lead": "Indien",
+          "categories": [
+            {
+              "category": "Indien",
+              "avg_return": 0.0185,
+              "win_rate": 51.6,
+              "n_weeks": 469,
+              "month_percentile": 23.6
+            },
+            {
+              "category": "Aktiefond",
+              "avg_return": 0.1398,
+              "win_rate": 54.8,
+              "n_weeks": 12614,
+              "month_percentile": 73.6
+            }
+          ],
+          "summary": "Indien hör historiskt till de svagaste i december: +0.02%/vecka, 52% positiva veckor (469 veckor)"
+        },
         "consensus": {
           "n_agree": 3,
           "n_models": 3,
@@ -44,12 +163,16 @@
         },
         "warnings": [
           {
+            "reason": "seasonal_weak",
+            "detail": "Indien hör historiskt till de svagaste i december: +0.02%/vecka, 52% positiva veckor (469 veckor)"
+          },
+          {
             "reason": "overheat_reversal",
             "detail": "4w return +7.8% is 11.2pp off its +19.0% peak in the last 8 weeks"
           },
           {
             "reason": "anomaly",
-            "detail": "fc=+1.48% = 4.0× mean_pred (limit 3.0×)"
+            "detail": "fc=+2.12% = 5.8× mean_pred (limit 3.0×)"
           },
           {
             "reason": "backtest",
@@ -59,10 +182,10 @@
         "backtest": {
           "weeks": 12,
           "hit_rate_pct": 58.3,
-          "mae": 2.0861,
-          "last_pred_q50": 2.2254,
+          "mae": 2.142,
+          "last_pred_q50": 2.918,
           "last_actual": 0.6309,
-          "last_error": 1.5945,
+          "last_error": 2.2871,
           "last_direction_ok": true,
           "date_from": "2026-09-14",
           "date_to": "2026-12-07"
@@ -72,7 +195,7 @@
           "ensemble": "top-2026-12-10/70371/h1w_ensemble.png",
           "individual": "top-2026-12-10/70371/h1w_individual.png"
         },
-        "sticky": false
+        "sticky": true
       },
       {
         "fund_id": "43947",
@@ -80,17 +203,39 @@
         "name": "Nordea Indienfond",
         "tags": "Aktiefond, Indien",
         "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/43947",
-        "score": 91.914,
+        "score": 123.501,
         "hitrate_q50": 73.16,
         "coverage_pct": 58.42,
         "mae_q50": 0.5243,
         "signal": "BUY",
         "forecast": {
-          "q10": 0.4559,
-          "q50": 1.2639,
-          "q90": 2.7189
+          "q10": 0.487,
+          "q50": 1.893,
+          "q90": 3.3299
         },
-        "seasonal": null,
+        "seasonal": {
+          "month": 12,
+          "month_name": "december",
+          "verdict": "weak",
+          "lead": "Indien",
+          "categories": [
+            {
+              "category": "Indien",
+              "avg_return": 0.0185,
+              "win_rate": 51.6,
+              "n_weeks": 469,
+              "month_percentile": 23.6
+            },
+            {
+              "category": "Aktiefond",
+              "avg_return": 0.1398,
+              "win_rate": 54.8,
+              "n_weeks": 12614,
+              "month_percentile": 73.6
+            }
+          ],
+          "summary": "Indien hör historiskt till de svagaste i december: +0.02%/vecka, 52% positiva veckor (469 veckor)"
+        },
         "consensus": {
           "n_agree": 3,
           "n_models": 3,
@@ -105,30 +250,34 @@
         },
         "warnings": [
           {
+            "reason": "seasonal_weak",
+            "detail": "Indien hör historiskt till de svagaste i december: +0.02%/vecka, 52% positiva veckor (469 veckor)"
+          },
+          {
             "reason": "overheat_reversal",
             "detail": "4w return +5.5% is 13.8pp off its +19.2% peak in the last 8 weeks"
           },
           {
             "reason": "anomaly",
-            "detail": "fc=+1.26% = 3.3× mean_pred (limit 3.0×)"
+            "detail": "fc=+1.89% = 5.0× mean_pred (limit 3.0×)"
           },
           {
             "reason": "backtest",
-            "detail": "backtest 50.0% < 60%"
+            "detail": "backtest 58.3% < 60%"
           }
         ],
         "backtest": {
           "weeks": 12,
-          "hit_rate_pct": 50.0,
-          "mae": 2.0459,
-          "last_pred_q50": 1.8939,
+          "hit_rate_pct": 58.3,
+          "mae": 2.2087,
+          "last_pred_q50": 2.4923,
           "last_actual": 0.9953,
-          "last_error": 0.8986,
+          "last_error": 1.4969,
           "last_direction_ok": true,
           "date_from": "2026-09-14",
           "date_to": "2026-12-07"
         },
-        "rationale": "73% hit-rate; 0.524pp MAE; 3/3 models agree (bullish); 50% hit-rate over last 12 weeks; cycle phase PANIC/CRISIS (bias -1.0, favors bonds, money-market, gold).",
+        "rationale": "73% hit-rate; 0.524pp MAE; 3/3 models agree (bullish); 58% hit-rate over last 12 weeks; cycle phase PANIC/CRISIS (bias -1.0, favors bonds, money-market, gold).",
         "charts": {
           "ensemble": "top-2026-12-10/43947/h1w_ensemble.png",
           "individual": "top-2026-12-10/43947/h1w_individual.png"
@@ -140,17 +289,39 @@
         "name": "BGF India A2",
         "tags": "Aktiefond, Indien",
         "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/56067",
-        "score": 76.513,
+        "score": 111.437,
         "hitrate_q50": 66.67,
         "coverage_pct": 53.65,
         "mae_q50": 0.5311,
         "signal": "BUY",
         "forecast": {
-          "q10": -0.1209,
-          "q50": 0.971,
-          "q90": 1.9443
+          "q10": -0.105,
+          "q50": 1.6934,
+          "q90": 3.1577
         },
-        "seasonal": null,
+        "seasonal": {
+          "month": 12,
+          "month_name": "december",
+          "verdict": "weak",
+          "lead": "Indien",
+          "categories": [
+            {
+              "category": "Indien",
+              "avg_return": 0.0185,
+              "win_rate": 51.6,
+              "n_weeks": 469,
+              "month_percentile": 23.6
+            },
+            {
+              "category": "Aktiefond",
+              "avg_return": 0.1398,
+              "win_rate": 54.8,
+              "n_weeks": 12614,
+              "month_percentile": 73.6
+            }
+          ],
+          "summary": "Indien hör historiskt till de svagaste i december: +0.02%/vecka, 52% positiva veckor (469 veckor)"
+        },
         "consensus": {
           "n_agree": 3,
           "n_models": 3,
@@ -165,30 +336,30 @@
         },
         "warnings": [
           {
+            "reason": "seasonal_weak",
+            "detail": "Indien hör historiskt till de svagaste i december: +0.02%/vecka, 52% positiva veckor (469 veckor)"
+          },
+          {
             "reason": "overheat_reversal",
             "detail": "4w return +6.6% is 12.2pp off its +18.8% peak in the last 8 weeks"
           },
           {
             "reason": "anomaly",
-            "detail": "fc=+0.97% = 3.6× mean_pred (limit 3.0×)"
-          },
-          {
-            "reason": "backtest",
-            "detail": "backtest 58.3% < 60%"
+            "detail": "fc=+1.69% = 6.3× mean_pred (limit 3.0×)"
           }
         ],
         "backtest": {
           "weeks": 12,
-          "hit_rate_pct": 58.3,
-          "mae": 2.2474,
-          "last_pred_q50": 1.6093,
+          "hit_rate_pct": 66.7,
+          "mae": 2.3206,
+          "last_pred_q50": 2.6711,
           "last_actual": 0.1758,
-          "last_error": 1.4335,
+          "last_error": 2.4953,
           "last_direction_ok": true,
           "date_from": "2026-09-14",
           "date_to": "2026-12-07"
         },
-        "rationale": "67% hit-rate; 0.531pp MAE; 3/3 models agree (bullish); 58% hit-rate over last 12 weeks; cycle phase PANIC/CRISIS (bias -1.0, favors bonds, money-market, gold).",
+        "rationale": "67% hit-rate; 0.531pp MAE; 3/3 models agree (bullish); 67% hit-rate over last 12 weeks; cycle phase PANIC/CRISIS (bias -1.0, favors bonds, money-market, gold).",
         "charts": {
           "ensemble": "top-2026-12-10/56067/h1w_ensemble.png",
           "individual": "top-2026-12-10/56067/h1w_individual.png"
