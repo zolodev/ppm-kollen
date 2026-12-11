@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-10",
+  "generated": "2026-12-11",
   "target_mode": "quantile",
   "scaler_mode": "robust",
   "active_models": [
@@ -10,104 +10,7 @@
   ],
   "top_n_funds": 3,
   "winner_funds": 3,
-  "seasonal_month": {
-    "month": 12,
-    "month_name": "december",
-    "strongest": [
-      {
-        "category": "Norge",
-        "avg_return": 0.4402,
-        "win_rate": 65.0,
-        "n_weeks": 391
-      },
-      {
-        "category": "Fastighetsbolag",
-        "avg_return": 0.3763,
-        "win_rate": 62.4,
-        "n_weeks": 250
-      },
-      {
-        "category": "Små-/medelstora bolag",
-        "avg_return": 0.3364,
-        "win_rate": 63.9,
-        "n_weeks": 1123
-      }
-    ],
-    "weakest": [
-      {
-        "category": "Euro",
-        "avg_return": -0.0253,
-        "win_rate": 48.7,
-        "n_weeks": 413
-      },
-      {
-        "category": "USA",
-        "avg_return": -0.0183,
-        "win_rate": 48.9,
-        "n_weeks": 1274
-      },
-      {
-        "category": "Reala",
-        "avg_return": -0.0124,
-        "win_rate": 48.8,
-        "n_weeks": 281
-      }
-    ],
-    "n_categories": 36,
-    "n_negative": 4,
-    "median_return": 0.087,
-    "breadth": "mixed",
-    "remaining": {
-      "favours": [
-        {
-          "category": "Norge",
-          "avg_return": 0.6986,
-          "win_rate": 69.3,
-          "n_weeks": 218
-        },
-        {
-          "category": "Råvaror",
-          "avg_return": 0.5997,
-          "win_rate": 67.8,
-          "n_weeks": 183
-        },
-        {
-          "category": "Fastighetsbolag",
-          "avg_return": 0.4438,
-          "win_rate": 69.1,
-          "n_weeks": 139
-        }
-      ],
-      "n_categories": 36
-    },
-    "top_funds": [
-      {
-        "fund_id": "2011",
-        "name": "ISIN SE0000837239",
-        "avg_return": 0.8665,
-        "win_rate": 75.3,
-        "n_weeks": 77,
-        "n_years": 17
-      },
-      {
-        "fund_id": "209089",
-        "name": "ISIN SE0002229658",
-        "avg_return": 0.7066,
-        "win_rate": 66.1,
-        "n_weeks": 62,
-        "n_years": 14
-      },
-      {
-        "fund_id": "221608",
-        "name": "ISIN LU0424682077",
-        "avg_return": 0.7044,
-        "win_rate": 70.3,
-        "n_weeks": 64,
-        "n_years": 15
-      }
-    ],
-    "n_excluded": 4
-  },
+  "seasonal_month": null,
   "horizons": {
     "1w": [
       {
@@ -116,39 +19,17 @@
         "name": "Franklin India A(acc)USD",
         "tags": "Aktiefond, Indien",
         "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/70371",
-        "score": 127.136,
-        "hitrate_q50": 60.42,
-        "coverage_pct": 58.85,
-        "mae_q50": 0.5606,
-        "signal": "BUY",
+        "score": 117.329,
+        "hitrate_q50": 85.42,
+        "coverage_pct": 79.69,
+        "mae_q50": 0.338,
+        "signal": "HOLD",
         "forecast": {
-          "q10": 0.2394,
-          "q50": 2.1226,
-          "q90": 3.5632
+          "q10": 0.3313,
+          "q50": 0.861,
+          "q90": 2.4267
         },
-        "seasonal": {
-          "month": 12,
-          "month_name": "december",
-          "verdict": "weak",
-          "lead": "Indien",
-          "categories": [
-            {
-              "category": "Indien",
-              "avg_return": 0.0185,
-              "win_rate": 51.6,
-              "n_weeks": 469,
-              "month_percentile": 23.6
-            },
-            {
-              "category": "Aktiefond",
-              "avg_return": 0.1398,
-              "win_rate": 54.8,
-              "n_weeks": 12614,
-              "month_percentile": 73.6
-            }
-          ],
-          "summary": "Indien hör historiskt till de svagaste i december: +0.02%/vecka, 52% positiva veckor (469 veckor)"
-        },
+        "seasonal": null,
         "consensus": {
           "n_agree": 3,
           "n_models": 3,
@@ -163,206 +44,134 @@
         },
         "warnings": [
           {
-            "reason": "seasonal_weak",
-            "detail": "Indien hör historiskt till de svagaste i december: +0.02%/vecka, 52% positiva veckor (469 veckor)"
-          },
-          {
             "reason": "overheat_reversal",
-            "detail": "4w return +7.8% is 11.2pp off its +19.0% peak in the last 8 weeks"
-          },
-          {
-            "reason": "anomaly",
-            "detail": "fc=+2.12% = 5.8× mean_pred (limit 3.0×)"
-          },
-          {
-            "reason": "backtest",
-            "detail": "backtest 58.3% < 60%"
-          }
-        ],
-        "backtest": {
-          "weeks": 12,
-          "hit_rate_pct": 58.3,
-          "mae": 2.142,
-          "last_pred_q50": 2.918,
-          "last_actual": 0.6309,
-          "last_error": 2.2871,
-          "last_direction_ok": true,
-          "date_from": "2026-09-14",
-          "date_to": "2026-12-07"
-        },
-        "rationale": "60% hit-rate; 0.561pp MAE; 3/3 models agree (bullish); 58% hit-rate over last 12 weeks; cycle phase PANIC/CRISIS (bias -1.0, favors bonds, money-market, gold).",
-        "charts": {
-          "ensemble": "top-2026-12-10/70371/h1w_ensemble.png",
-          "individual": "top-2026-12-10/70371/h1w_individual.png"
-        },
-        "sticky": true
-      },
-      {
-        "fund_id": "43947",
-        "ppm_code": "469692",
-        "name": "Nordea Indienfond",
-        "tags": "Aktiefond, Indien",
-        "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/43947",
-        "score": 123.501,
-        "hitrate_q50": 73.16,
-        "coverage_pct": 58.42,
-        "mae_q50": 0.5243,
-        "signal": "BUY",
-        "forecast": {
-          "q10": 0.487,
-          "q50": 1.893,
-          "q90": 3.3299
-        },
-        "seasonal": {
-          "month": 12,
-          "month_name": "december",
-          "verdict": "weak",
-          "lead": "Indien",
-          "categories": [
-            {
-              "category": "Indien",
-              "avg_return": 0.0185,
-              "win_rate": 51.6,
-              "n_weeks": 469,
-              "month_percentile": 23.6
-            },
-            {
-              "category": "Aktiefond",
-              "avg_return": 0.1398,
-              "win_rate": 54.8,
-              "n_weeks": 12614,
-              "month_percentile": 73.6
-            }
-          ],
-          "summary": "Indien hör historiskt till de svagaste i december: +0.02%/vecka, 52% positiva veckor (469 veckor)"
-        },
-        "consensus": {
-          "n_agree": 3,
-          "n_models": 3,
-          "n_up": 3,
-          "n_down": 0,
-          "models": [
-            "gru",
-            "lstm",
-            "tcn",
-            "xgboost"
-          ]
-        },
-        "warnings": [
-          {
-            "reason": "seasonal_weak",
-            "detail": "Indien hör historiskt till de svagaste i december: +0.02%/vecka, 52% positiva veckor (469 veckor)"
-          },
-          {
-            "reason": "overheat_reversal",
-            "detail": "4w return +5.5% is 13.8pp off its +19.2% peak in the last 8 weeks"
-          },
-          {
-            "reason": "anomaly",
-            "detail": "fc=+1.89% = 5.0× mean_pred (limit 3.0×)"
-          },
-          {
-            "reason": "backtest",
-            "detail": "backtest 58.3% < 60%"
-          }
-        ],
-        "backtest": {
-          "weeks": 12,
-          "hit_rate_pct": 58.3,
-          "mae": 2.2087,
-          "last_pred_q50": 2.4923,
-          "last_actual": 0.9953,
-          "last_error": 1.4969,
-          "last_direction_ok": true,
-          "date_from": "2026-09-14",
-          "date_to": "2026-12-07"
-        },
-        "rationale": "73% hit-rate; 0.524pp MAE; 3/3 models agree (bullish); 58% hit-rate over last 12 weeks; cycle phase PANIC/CRISIS (bias -1.0, favors bonds, money-market, gold).",
-        "charts": {
-          "ensemble": "top-2026-12-10/43947/h1w_ensemble.png",
-          "individual": "top-2026-12-10/43947/h1w_individual.png"
-        }
-      },
-      {
-        "fund_id": "56067",
-        "ppm_code": "768499",
-        "name": "BGF India A2",
-        "tags": "Aktiefond, Indien",
-        "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/56067",
-        "score": 111.437,
-        "hitrate_q50": 66.67,
-        "coverage_pct": 53.65,
-        "mae_q50": 0.5311,
-        "signal": "BUY",
-        "forecast": {
-          "q10": -0.105,
-          "q50": 1.6934,
-          "q90": 3.1577
-        },
-        "seasonal": {
-          "month": 12,
-          "month_name": "december",
-          "verdict": "weak",
-          "lead": "Indien",
-          "categories": [
-            {
-              "category": "Indien",
-              "avg_return": 0.0185,
-              "win_rate": 51.6,
-              "n_weeks": 469,
-              "month_percentile": 23.6
-            },
-            {
-              "category": "Aktiefond",
-              "avg_return": 0.1398,
-              "win_rate": 54.8,
-              "n_weeks": 12614,
-              "month_percentile": 73.6
-            }
-          ],
-          "summary": "Indien hör historiskt till de svagaste i december: +0.02%/vecka, 52% positiva veckor (469 veckor)"
-        },
-        "consensus": {
-          "n_agree": 3,
-          "n_models": 3,
-          "n_up": 3,
-          "n_down": 0,
-          "models": [
-            "gru",
-            "lstm",
-            "tcn",
-            "xgboost"
-          ]
-        },
-        "warnings": [
-          {
-            "reason": "seasonal_weak",
-            "detail": "Indien hör historiskt till de svagaste i december: +0.02%/vecka, 52% positiva veckor (469 veckor)"
-          },
-          {
-            "reason": "overheat_reversal",
-            "detail": "4w return +6.6% is 12.2pp off its +18.8% peak in the last 8 weeks"
-          },
-          {
-            "reason": "anomaly",
-            "detail": "fc=+1.69% = 6.3× mean_pred (limit 3.0×)"
+            "detail": "4w return +7.9% is 11.1pp off its +19.0% peak in the last 8 weeks"
           }
         ],
         "backtest": {
           "weeks": 12,
           "hit_rate_pct": 66.7,
-          "mae": 2.3206,
-          "last_pred_q50": 2.6711,
-          "last_actual": 0.1758,
-          "last_error": 2.4953,
+          "mae": 1.9935,
+          "last_pred_q50": 1.1751,
+          "last_actual": 0.7638,
+          "last_error": 0.4113,
           "last_direction_ok": true,
           "date_from": "2026-09-14",
           "date_to": "2026-12-07"
         },
-        "rationale": "67% hit-rate; 0.531pp MAE; 3/3 models agree (bullish); 67% hit-rate over last 12 weeks; cycle phase PANIC/CRISIS (bias -1.0, favors bonds, money-market, gold).",
+        "rationale": "85% hit-rate; 0.338pp MAE; 3/3 models agree (bullish); 67% hit-rate over last 12 weeks; cycle phase PANIC/CRISIS (bias -1.0, favors bonds, money-market, gold).",
         "charts": {
-          "ensemble": "top-2026-12-10/56067/h1w_ensemble.png",
-          "individual": "top-2026-12-10/56067/h1w_individual.png"
+          "ensemble": "top-2026-12-11/70371/h1w_ensemble.png",
+          "individual": "top-2026-12-11/70371/h1w_individual.png"
+        },
+        "sticky": true
+      },
+      {
+        "fund_id": "1509085",
+        "ppm_code": "290833",
+        "name": "DNB SMB S",
+        "tags": "Aktiefond, Norge",
+        "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/1509085",
+        "score": 209.948,
+        "hitrate_q50": 82.35,
+        "coverage_pct": 88.24,
+        "mae_q50": 0.5788,
+        "signal": "BUY",
+        "forecast": {
+          "q10": 0.423,
+          "q50": 2.727,
+          "q90": 4.0013
+        },
+        "seasonal": null,
+        "consensus": {
+          "n_agree": 3,
+          "n_models": 3,
+          "n_up": 3,
+          "n_down": 0,
+          "models": [
+            "gru",
+            "lstm",
+            "tcn",
+            "xgboost"
+          ]
+        },
+        "warnings": [
+          {
+            "reason": "backtest",
+            "detail": "backtest 58.3% < 60%"
+          }
+        ],
+        "backtest": {
+          "weeks": 12,
+          "hit_rate_pct": 58.3,
+          "mae": 1.7373,
+          "last_pred_q50": 1.775,
+          "last_actual": 2.2039,
+          "last_error": -0.4289,
+          "last_direction_ok": true,
+          "date_from": "2026-09-14",
+          "date_to": "2026-12-07"
+        },
+        "rationale": "82% hit-rate; 0.579pp MAE; 3/3 models agree (bullish); 58% hit-rate over last 12 weeks; cycle phase PANIC/CRISIS (bias -1.0, favors bonds, money-market, gold).",
+        "charts": {
+          "ensemble": "top-2026-12-11/1509085/h1w_ensemble.png",
+          "individual": "top-2026-12-11/1509085/h1w_individual.png"
+        }
+      },
+      {
+        "fund_id": "1506920",
+        "ppm_code": "255001",
+        "name": "DNB Health Care S",
+        "tags": "Aktiefond, Branschfond, Läkemedel",
+        "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/1506920",
+        "score": 193.817,
+        "hitrate_q50": 86.89,
+        "coverage_pct": 90.16,
+        "mae_q50": 0.3424,
+        "signal": "BUY",
+        "forecast": {
+          "q10": 0.0353,
+          "q50": 1.4096,
+          "q90": 2.4318
+        },
+        "seasonal": null,
+        "consensus": {
+          "n_agree": 3,
+          "n_models": 3,
+          "n_up": 3,
+          "n_down": 0,
+          "models": [
+            "gru",
+            "lstm",
+            "tcn",
+            "xgboost"
+          ]
+        },
+        "warnings": [
+          {
+            "reason": "overheat_reversal",
+            "detail": "4w return +3.4% is 7.3pp off its +10.7% peak in the last 8 weeks"
+          },
+          {
+            "reason": "anomaly",
+            "detail": "fc=+1.41% = 3.7× mean_pred (limit 3.0×)"
+          }
+        ],
+        "backtest": {
+          "weeks": 12,
+          "hit_rate_pct": 75.0,
+          "mae": 1.4886,
+          "last_pred_q50": 1.305,
+          "last_actual": -0.1906,
+          "last_error": 1.4955,
+          "last_direction_ok": false,
+          "date_from": "2026-09-14",
+          "date_to": "2026-12-07"
+        },
+        "rationale": "87% hit-rate; 0.342pp MAE; 3/3 models agree (bullish); 75% hit-rate over last 12 weeks; cycle phase PANIC/CRISIS (bias -1.0, favors bonds, money-market, gold).",
+        "charts": {
+          "ensemble": "top-2026-12-11/1506920/h1w_ensemble.png",
+          "individual": "top-2026-12-11/1506920/h1w_individual.png"
         }
       }
     ]
@@ -370,55 +179,55 @@
   "rankings": {
     "top_yield": [
       {
-        "fund_id": "70371",
-        "ppm_code": "170894",
-        "name": "Franklin India A(acc)USD",
-        "tags": "Aktiefond, Indien",
-        "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/70371",
-        "hitrate_q50": 60.42,
-        "coverage_pct": 58.85,
-        "mae_q50": 0.5606,
-        "forecast_q10": 0.5859,
-        "forecast_q50": 2.2254,
-        "forecast_q90": 3.4419,
-        "last_actual": 0.6309,
-        "momentum_4w": 1.9031,
+        "fund_id": "1509085",
+        "ppm_code": "290833",
+        "name": "DNB SMB S",
+        "tags": "Aktiefond, Norge",
+        "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/1509085",
+        "hitrate_q50": 82.35,
+        "coverage_pct": 88.24,
+        "mae_q50": 0.5788,
+        "forecast_q10": 0.1228,
+        "forecast_q50": 1.775,
+        "forecast_q90": 1.9068,
+        "last_actual": 2.2039,
+        "momentum_4w": 1.83,
         "tritch_score": -1.0,
         "tritch_phase": 0,
         "signal": "BUY"
       },
       {
-        "fund_id": "43947",
-        "ppm_code": "469692",
-        "name": "Nordea Indienfond",
-        "tags": "Aktiefond, Indien",
-        "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/43947",
-        "hitrate_q50": 73.16,
-        "coverage_pct": 58.42,
-        "mae_q50": 0.5243,
-        "forecast_q10": 0.8497,
-        "forecast_q50": 1.8939,
-        "forecast_q90": 3.2602,
-        "last_actual": 0.9953,
-        "momentum_4w": 1.3606,
+        "fund_id": "1506920",
+        "ppm_code": "255001",
+        "name": "DNB Health Care S",
+        "tags": "Aktiefond, Branschfond, Läkemedel",
+        "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/1506920",
+        "hitrate_q50": 86.89,
+        "coverage_pct": 90.16,
+        "mae_q50": 0.3424,
+        "forecast_q10": 0.3545,
+        "forecast_q50": 1.305,
+        "forecast_q90": 2.3694,
+        "last_actual": -0.1906,
+        "momentum_4w": 0.8495,
         "tritch_score": -1.0,
         "tritch_phase": 0,
         "signal": "BUY"
       },
       {
-        "fund_id": "56067",
-        "ppm_code": "768499",
-        "name": "BGF India A2",
-        "tags": "Aktiefond, Indien",
-        "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/56067",
-        "hitrate_q50": 66.67,
-        "coverage_pct": 53.65,
-        "mae_q50": 0.5311,
-        "forecast_q10": 0.2809,
-        "forecast_q50": 1.6093,
-        "forecast_q90": 2.6998,
-        "last_actual": 0.1758,
-        "momentum_4w": 1.6268,
+        "fund_id": "166",
+        "ppm_code": "914945",
+        "name": "SEB Asienfond ex Japan A",
+        "tags": "Aktiefond, Asien ex Japan",
+        "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/166",
+        "hitrate_q50": 84.9,
+        "coverage_pct": 80.21,
+        "mae_q50": 0.3643,
+        "forecast_q10": -0.2557,
+        "forecast_q50": 1.2926,
+        "forecast_q90": 2.013,
+        "last_actual": -0.2383,
+        "momentum_4w": 0.4046,
         "tritch_score": -1.0,
         "tritch_phase": 0,
         "signal": "BUY"
@@ -426,55 +235,55 @@
     ],
     "top_reliable": [
       {
-        "fund_id": "457577",
-        "ppm_code": "651679",
-        "name": "SEB Dynamisk Räntefond C SEK - Lux",
-        "tags": "Räntefond, Övriga, Obligationer",
-        "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/457577",
-        "hitrate_q50": 80.91,
-        "coverage_pct": 93.64,
-        "mae_q50": 0.0748,
-        "forecast_q10": 0.0174,
-        "forecast_q50": 0.093,
-        "forecast_q90": 0.2917,
-        "last_actual": 0.0722,
-        "momentum_4w": 0.1558,
+        "fund_id": "2802",
+        "ppm_code": "305185",
+        "name": "AMF Räntefond Kort",
+        "tags": "Räntefond, SEK, Obligationer, Korta",
+        "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/2802",
+        "hitrate_q50": 98.96,
+        "coverage_pct": 98.44,
+        "mae_q50": 0.0099,
+        "forecast_q10": -0.0572,
+        "forecast_q50": 0.0714,
+        "forecast_q90": 0.2807,
+        "last_actual": 0.0239,
+        "momentum_4w": 0.0398,
         "tritch_score": -1.0,
         "tritch_phase": 0,
         "signal": "HOLD"
       },
       {
-        "fund_id": "523895",
-        "ppm_code": "422709",
-        "name": "BMC Global Select R SEK",
-        "tags": "Aktiefond, Global, Tillväxtbolag",
-        "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/523895",
-        "hitrate_q50": 88.12,
-        "coverage_pct": 83.17,
-        "mae_q50": 0.472,
-        "forecast_q10": -0.4505,
-        "forecast_q50": 0.3018,
-        "forecast_q90": 0.6412,
-        "last_actual": -0.0372,
-        "momentum_4w": 0.1517,
+        "fund_id": "92827",
+        "ppm_code": "442897",
+        "name": "Storebrand Kortränta A SEK H",
+        "tags": "Räntefond, SEK, Obligationer, Korta",
+        "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/92827",
+        "hitrate_q50": 98.96,
+        "coverage_pct": 97.92,
+        "mae_q50": 0.0088,
+        "forecast_q10": -0.0041,
+        "forecast_q50": 0.0513,
+        "forecast_q90": 0.7072,
+        "last_actual": 0.0131,
+        "momentum_4w": 0.0427,
         "tritch_score": -1.0,
         "tritch_phase": 0,
-        "signal": "BUY"
+        "signal": "HOLD"
       },
       {
-        "fund_id": "476836",
-        "ppm_code": "144501",
-        "name": "Ålandsbanken Euro Bond SEK",
-        "tags": "Räntefond, Övriga, Obligationer",
-        "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/476836",
-        "hitrate_q50": 81.13,
-        "coverage_pct": 84.91,
-        "mae_q50": 0.0831,
-        "forecast_q10": 0.0081,
-        "forecast_q50": 0.138,
-        "forecast_q90": 0.1395,
-        "last_actual": 0.1899,
-        "momentum_4w": 0.0827,
+        "fund_id": "2052",
+        "ppm_code": "294918",
+        "name": "Lannebo Kort Ränta A",
+        "tags": "Räntefond, SEK, Obligationer, Korta",
+        "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/2052",
+        "hitrate_q50": 100.0,
+        "coverage_pct": 96.88,
+        "mae_q50": 0.0115,
+        "forecast_q10": -0.0876,
+        "forecast_q50": 0.057,
+        "forecast_q90": 0.4448,
+        "last_actual": 0.0095,
+        "momentum_4w": 0.038,
         "tritch_score": -1.0,
         "tritch_phase": 0,
         "signal": "HOLD"
@@ -482,55 +291,55 @@
     ],
     "top_balanced": [
       {
-        "fund_id": "70371",
-        "ppm_code": "170894",
-        "name": "Franklin India A(acc)USD",
-        "tags": "Aktiefond, Indien",
-        "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/70371",
-        "hitrate_q50": 60.42,
-        "coverage_pct": 58.85,
-        "mae_q50": 0.5606,
-        "forecast_q10": 0.5859,
-        "forecast_q50": 2.2254,
-        "forecast_q90": 3.4419,
-        "last_actual": 0.6309,
-        "momentum_4w": 1.9031,
+        "fund_id": "1509085",
+        "ppm_code": "290833",
+        "name": "DNB SMB S",
+        "tags": "Aktiefond, Norge",
+        "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/1509085",
+        "hitrate_q50": 82.35,
+        "coverage_pct": 88.24,
+        "mae_q50": 0.5788,
+        "forecast_q10": 0.1228,
+        "forecast_q50": 1.775,
+        "forecast_q90": 1.9068,
+        "last_actual": 2.2039,
+        "momentum_4w": 1.83,
         "tritch_score": -1.0,
         "tritch_phase": 0,
         "signal": "BUY"
       },
       {
-        "fund_id": "43947",
-        "ppm_code": "469692",
-        "name": "Nordea Indienfond",
-        "tags": "Aktiefond, Indien",
-        "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/43947",
-        "hitrate_q50": 73.16,
-        "coverage_pct": 58.42,
-        "mae_q50": 0.5243,
-        "forecast_q10": 0.8497,
-        "forecast_q50": 1.8939,
-        "forecast_q90": 3.2602,
-        "last_actual": 0.9953,
-        "momentum_4w": 1.3606,
+        "fund_id": "1506920",
+        "ppm_code": "255001",
+        "name": "DNB Health Care S",
+        "tags": "Aktiefond, Branschfond, Läkemedel",
+        "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/1506920",
+        "hitrate_q50": 86.89,
+        "coverage_pct": 90.16,
+        "mae_q50": 0.3424,
+        "forecast_q10": 0.3545,
+        "forecast_q50": 1.305,
+        "forecast_q90": 2.3694,
+        "last_actual": -0.1906,
+        "momentum_4w": 0.8495,
         "tritch_score": -1.0,
         "tritch_phase": 0,
         "signal": "BUY"
       },
       {
-        "fund_id": "56067",
-        "ppm_code": "768499",
-        "name": "BGF India A2",
-        "tags": "Aktiefond, Indien",
-        "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/56067",
-        "hitrate_q50": 66.67,
-        "coverage_pct": 53.65,
-        "mae_q50": 0.5311,
-        "forecast_q10": 0.2809,
-        "forecast_q50": 1.6093,
-        "forecast_q90": 2.6998,
-        "last_actual": 0.1758,
-        "momentum_4w": 1.6268,
+        "fund_id": "166",
+        "ppm_code": "914945",
+        "name": "SEB Asienfond ex Japan A",
+        "tags": "Aktiefond, Asien ex Japan",
+        "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/166",
+        "hitrate_q50": 84.9,
+        "coverage_pct": 80.21,
+        "mae_q50": 0.3643,
+        "forecast_q10": -0.2557,
+        "forecast_q50": 1.2926,
+        "forecast_q90": 2.013,
+        "last_actual": -0.2383,
+        "momentum_4w": 0.4046,
         "tritch_score": -1.0,
         "tritch_phase": 0,
         "signal": "BUY"
@@ -538,55 +347,55 @@
     ],
     "top_trending": [
       {
+        "fund_id": "1509085",
+        "ppm_code": "290833",
+        "name": "DNB SMB S",
+        "tags": "Aktiefond, Norge",
+        "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/1509085",
+        "hitrate_q50": 82.35,
+        "coverage_pct": 88.24,
+        "mae_q50": 0.5788,
+        "forecast_q10": 0.1228,
+        "forecast_q50": 1.775,
+        "forecast_q90": 1.9068,
+        "last_actual": 2.2039,
+        "momentum_4w": 1.83,
+        "tritch_score": -1.0,
+        "tritch_phase": 0,
+        "signal": "BUY"
+      },
+      {
+        "fund_id": "58850",
+        "ppm_code": "968891",
+        "name": "Pictet-Security R USD",
+        "tags": "Aktiefond, Global, Flexibel storlek bolag",
+        "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/58850",
+        "hitrate_q50": 85.95,
+        "coverage_pct": 72.43,
+        "mae_q50": 0.4704,
+        "forecast_q10": 0.026,
+        "forecast_q50": 1.7076,
+        "forecast_q90": 3.9506,
+        "last_actual": 0.971,
+        "momentum_4w": 2.6991,
+        "tritch_score": -1.0,
+        "tritch_phase": 0,
+        "signal": "BUY"
+      },
+      {
         "fund_id": "70371",
         "ppm_code": "170894",
         "name": "Franklin India A(acc)USD",
         "tags": "Aktiefond, Indien",
         "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/70371",
-        "hitrate_q50": 60.42,
-        "coverage_pct": 58.85,
-        "mae_q50": 0.5606,
-        "forecast_q10": 0.5859,
-        "forecast_q50": 2.2254,
-        "forecast_q90": 3.4419,
-        "last_actual": 0.6309,
-        "momentum_4w": 1.9031,
-        "tritch_score": -1.0,
-        "tritch_phase": 0,
-        "signal": "BUY"
-      },
-      {
-        "fund_id": "43947",
-        "ppm_code": "469692",
-        "name": "Nordea Indienfond",
-        "tags": "Aktiefond, Indien",
-        "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/43947",
-        "hitrate_q50": 73.16,
-        "coverage_pct": 58.42,
-        "mae_q50": 0.5243,
-        "forecast_q10": 0.8497,
-        "forecast_q50": 1.8939,
-        "forecast_q90": 3.2602,
-        "last_actual": 0.9953,
-        "momentum_4w": 1.3606,
-        "tritch_score": -1.0,
-        "tritch_phase": 0,
-        "signal": "BUY"
-      },
-      {
-        "fund_id": "56067",
-        "ppm_code": "768499",
-        "name": "BGF India A2",
-        "tags": "Aktiefond, Indien",
-        "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/56067",
-        "hitrate_q50": 66.67,
-        "coverage_pct": 53.65,
-        "mae_q50": 0.5311,
-        "forecast_q10": 0.2809,
-        "forecast_q50": 1.6093,
-        "forecast_q90": 2.6998,
-        "last_actual": 0.1758,
-        "momentum_4w": 1.6268,
+        "hitrate_q50": 85.42,
+        "coverage_pct": 79.69,
+        "mae_q50": 0.338,
+        "forecast_q10": 0.9416,
+        "forecast_q50": 1.1751,
+        "forecast_q90": 2.8672,
+        "last_actual": 0.7638,
+        "momentum_4w": 1.9363,
         "tritch_score": -1.0,
         "tritch_phase": 0,
         "signal": "BUY"
@@ -594,55 +403,55 @@
     ],
     "top_winners": [
       {
+        "fund_id": "1509085",
+        "ppm_code": "290833",
+        "name": "DNB SMB S",
+        "tags": "Aktiefond, Norge",
+        "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/1509085",
+        "hitrate_q50": 82.35,
+        "coverage_pct": 88.24,
+        "mae_q50": 0.5788,
+        "forecast_q10": 0.1228,
+        "forecast_q50": 1.775,
+        "forecast_q90": 1.9068,
+        "last_actual": 2.2039,
+        "momentum_4w": 1.83,
+        "tritch_score": -1.0,
+        "tritch_phase": 0,
+        "signal": "BUY"
+      },
+      {
+        "fund_id": "1506920",
+        "ppm_code": "255001",
+        "name": "DNB Health Care S",
+        "tags": "Aktiefond, Branschfond, Läkemedel",
+        "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/1506920",
+        "hitrate_q50": 86.89,
+        "coverage_pct": 90.16,
+        "mae_q50": 0.3424,
+        "forecast_q10": 0.3545,
+        "forecast_q50": 1.305,
+        "forecast_q90": 2.3694,
+        "last_actual": -0.1906,
+        "momentum_4w": 0.8495,
+        "tritch_score": -1.0,
+        "tritch_phase": 0,
+        "signal": "BUY"
+      },
+      {
         "fund_id": "70371",
         "ppm_code": "170894",
         "name": "Franklin India A(acc)USD",
         "tags": "Aktiefond, Indien",
         "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/70371",
-        "hitrate_q50": 60.42,
-        "coverage_pct": 58.85,
-        "mae_q50": 0.5606,
-        "forecast_q10": 0.5859,
-        "forecast_q50": 2.2254,
-        "forecast_q90": 3.4419,
-        "last_actual": 0.6309,
-        "momentum_4w": 1.9031,
-        "tritch_score": -1.0,
-        "tritch_phase": 0,
-        "signal": "BUY"
-      },
-      {
-        "fund_id": "43947",
-        "ppm_code": "469692",
-        "name": "Nordea Indienfond",
-        "tags": "Aktiefond, Indien",
-        "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/43947",
-        "hitrate_q50": 73.16,
-        "coverage_pct": 58.42,
-        "mae_q50": 0.5243,
-        "forecast_q10": 0.8497,
-        "forecast_q50": 1.8939,
-        "forecast_q90": 3.2602,
-        "last_actual": 0.9953,
-        "momentum_4w": 1.3606,
-        "tritch_score": -1.0,
-        "tritch_phase": 0,
-        "signal": "BUY"
-      },
-      {
-        "fund_id": "56067",
-        "ppm_code": "768499",
-        "name": "BGF India A2",
-        "tags": "Aktiefond, Indien",
-        "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/56067",
-        "hitrate_q50": 66.67,
-        "coverage_pct": 53.65,
-        "mae_q50": 0.5311,
-        "forecast_q10": 0.2809,
-        "forecast_q50": 1.6093,
-        "forecast_q90": 2.6998,
-        "last_actual": 0.1758,
-        "momentum_4w": 1.6268,
+        "hitrate_q50": 85.42,
+        "coverage_pct": 79.69,
+        "mae_q50": 0.338,
+        "forecast_q10": 0.9416,
+        "forecast_q50": 1.1751,
+        "forecast_q90": 2.8672,
+        "last_actual": 0.7638,
+        "momentum_4w": 1.9363,
         "tritch_score": -1.0,
         "tritch_phase": 0,
         "signal": "BUY"
@@ -650,55 +459,55 @@
     ],
     "top_overall": [
       {
-        "fund_id": "70371",
-        "ppm_code": "170894",
-        "name": "Franklin India A(acc)USD",
-        "tags": "Aktiefond, Indien",
-        "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/70371",
-        "hitrate_q50": 60.42,
-        "coverage_pct": 58.85,
-        "mae_q50": 0.5606,
-        "forecast_q10": 0.5859,
-        "forecast_q50": 2.2254,
-        "forecast_q90": 3.4419,
-        "last_actual": 0.6309,
-        "momentum_4w": 1.9031,
+        "fund_id": "1509085",
+        "ppm_code": "290833",
+        "name": "DNB SMB S",
+        "tags": "Aktiefond, Norge",
+        "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/1509085",
+        "hitrate_q50": 82.35,
+        "coverage_pct": 88.24,
+        "mae_q50": 0.5788,
+        "forecast_q10": 0.1228,
+        "forecast_q50": 1.775,
+        "forecast_q90": 1.9068,
+        "last_actual": 2.2039,
+        "momentum_4w": 1.83,
         "tritch_score": -1.0,
         "tritch_phase": 0,
         "signal": "BUY"
       },
       {
-        "fund_id": "43947",
-        "ppm_code": "469692",
-        "name": "Nordea Indienfond",
-        "tags": "Aktiefond, Indien",
-        "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/43947",
-        "hitrate_q50": 73.16,
-        "coverage_pct": 58.42,
-        "mae_q50": 0.5243,
-        "forecast_q10": 0.8497,
-        "forecast_q50": 1.8939,
-        "forecast_q90": 3.2602,
-        "last_actual": 0.9953,
-        "momentum_4w": 1.3606,
+        "fund_id": "1506920",
+        "ppm_code": "255001",
+        "name": "DNB Health Care S",
+        "tags": "Aktiefond, Branschfond, Läkemedel",
+        "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/1506920",
+        "hitrate_q50": 86.89,
+        "coverage_pct": 90.16,
+        "mae_q50": 0.3424,
+        "forecast_q10": 0.3545,
+        "forecast_q50": 1.305,
+        "forecast_q90": 2.3694,
+        "last_actual": -0.1906,
+        "momentum_4w": 0.8495,
         "tritch_score": -1.0,
         "tritch_phase": 0,
         "signal": "BUY"
       },
       {
-        "fund_id": "56067",
-        "ppm_code": "768499",
-        "name": "BGF India A2",
-        "tags": "Aktiefond, Indien",
-        "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/56067",
-        "hitrate_q50": 66.67,
-        "coverage_pct": 53.65,
-        "mae_q50": 0.5311,
-        "forecast_q10": 0.2809,
-        "forecast_q50": 1.6093,
-        "forecast_q90": 2.6998,
-        "last_actual": 0.1758,
-        "momentum_4w": 1.6268,
+        "fund_id": "166",
+        "ppm_code": "914945",
+        "name": "SEB Asienfond ex Japan A",
+        "tags": "Aktiefond, Asien ex Japan",
+        "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/166",
+        "hitrate_q50": 84.9,
+        "coverage_pct": 80.21,
+        "mae_q50": 0.3643,
+        "forecast_q10": -0.2557,
+        "forecast_q50": 1.2926,
+        "forecast_q90": 2.013,
+        "last_actual": -0.2383,
+        "momentum_4w": 0.4046,
         "tritch_score": -1.0,
         "tritch_phase": 0,
         "signal": "BUY"
@@ -711,53 +520,53 @@
         "name": "Franklin India A(acc)USD",
         "tags": "Aktiefond, Indien",
         "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/70371",
-        "hitrate_q50": 60.42,
-        "coverage_pct": 58.85,
-        "mae_q50": 0.5606,
-        "forecast_q10": 0.5859,
-        "forecast_q50": 2.2254,
-        "forecast_q90": 3.4419,
-        "last_actual": 0.6309,
-        "momentum_4w": 1.9031,
+        "hitrate_q50": 85.42,
+        "coverage_pct": 79.69,
+        "mae_q50": 0.338,
+        "forecast_q10": 0.9416,
+        "forecast_q50": 1.1751,
+        "forecast_q90": 2.8672,
+        "last_actual": 0.7638,
+        "momentum_4w": 1.9363,
         "tritch_score": -1.0,
         "tritch_phase": 0,
         "signal": "BUY"
       },
       {
-        "fund_id": "43947",
-        "ppm_code": "469692",
-        "name": "Nordea Indienfond",
-        "tags": "Aktiefond, Indien",
-        "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/43947",
-        "hitrate_q50": 73.16,
-        "coverage_pct": 58.42,
-        "mae_q50": 0.5243,
-        "forecast_q10": 0.8497,
-        "forecast_q50": 1.8939,
-        "forecast_q90": 3.2602,
-        "last_actual": 0.9953,
-        "momentum_4w": 1.3606,
+        "fund_id": "2802",
+        "ppm_code": "305185",
+        "name": "AMF Räntefond Kort",
+        "tags": "Räntefond, SEK, Obligationer, Korta",
+        "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/2802",
+        "hitrate_q50": 98.96,
+        "coverage_pct": 98.44,
+        "mae_q50": 0.0099,
+        "forecast_q10": -0.0572,
+        "forecast_q50": 0.0714,
+        "forecast_q90": 0.2807,
+        "last_actual": 0.0239,
+        "momentum_4w": 0.0398,
         "tritch_score": -1.0,
         "tritch_phase": 0,
-        "signal": "BUY"
+        "signal": "HOLD"
       },
       {
-        "fund_id": "56067",
-        "ppm_code": "768499",
-        "name": "BGF India A2",
-        "tags": "Aktiefond, Indien",
-        "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/56067",
-        "hitrate_q50": 66.67,
-        "coverage_pct": 53.65,
-        "mae_q50": 0.5311,
-        "forecast_q10": 0.2809,
-        "forecast_q50": 1.6093,
-        "forecast_q90": 2.6998,
-        "last_actual": 0.1758,
-        "momentum_4w": 1.6268,
+        "fund_id": "2052",
+        "ppm_code": "294918",
+        "name": "Lannebo Kort Ränta A",
+        "tags": "Räntefond, SEK, Obligationer, Korta",
+        "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/2052",
+        "hitrate_q50": 100.0,
+        "coverage_pct": 96.88,
+        "mae_q50": 0.0115,
+        "forecast_q10": -0.0876,
+        "forecast_q50": 0.057,
+        "forecast_q90": 0.4448,
+        "last_actual": 0.0095,
+        "momentum_4w": 0.038,
         "tritch_score": -1.0,
         "tritch_phase": 0,
-        "signal": "BUY"
+        "signal": "HOLD"
       }
     ]
   }
