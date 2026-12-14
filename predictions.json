@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-11",
+  "generated": "2026-12-14",
   "target_mode": "quantile",
   "scaler_mode": "robust",
   "active_models": [
@@ -14,73 +14,20 @@
   "horizons": {
     "1w": [
       {
-        "fund_id": "70371",
-        "ppm_code": "170894",
-        "name": "Franklin India A(acc)USD",
-        "tags": "Aktiefond, Indien",
-        "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/70371",
-        "score": 117.329,
-        "hitrate_q50": 85.42,
-        "coverage_pct": 79.69,
-        "mae_q50": 0.338,
-        "signal": "HOLD",
-        "forecast": {
-          "q10": 0.3313,
-          "q50": 0.861,
-          "q90": 2.4267
-        },
-        "seasonal": null,
-        "consensus": {
-          "n_agree": 3,
-          "n_models": 3,
-          "n_up": 3,
-          "n_down": 0,
-          "models": [
-            "gru",
-            "lstm",
-            "tcn",
-            "xgboost"
-          ]
-        },
-        "warnings": [
-          {
-            "reason": "overheat_reversal",
-            "detail": "4w return +7.9% is 11.1pp off its +19.0% peak in the last 8 weeks"
-          }
-        ],
-        "backtest": {
-          "weeks": 12,
-          "hit_rate_pct": 66.7,
-          "mae": 1.9935,
-          "last_pred_q50": 1.1751,
-          "last_actual": 0.7638,
-          "last_error": 0.4113,
-          "last_direction_ok": true,
-          "date_from": "2026-09-14",
-          "date_to": "2026-12-07"
-        },
-        "rationale": "85% hit-rate; 0.338pp MAE; 3/3 models agree (bullish); 67% hit-rate over last 12 weeks; cycle phase PANIC/CRISIS (bias -1.0, favors bonds, money-market, gold).",
-        "charts": {
-          "ensemble": "top-2026-12-11/70371/h1w_ensemble.png",
-          "individual": "top-2026-12-11/70371/h1w_individual.png"
-        },
-        "sticky": true
-      },
-      {
         "fund_id": "1509085",
         "ppm_code": "290833",
         "name": "DNB SMB S",
         "tags": "Aktiefond, Norge",
         "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/1509085",
-        "score": 209.948,
+        "score": 208.951,
         "hitrate_q50": 82.35,
         "coverage_pct": 88.24,
         "mae_q50": 0.5788,
         "signal": "BUY",
         "forecast": {
-          "q10": 0.423,
-          "q50": 2.727,
-          "q90": 4.0013
+          "q10": 0.4277,
+          "q50": 2.7072,
+          "q90": 4.0313
         },
         "seasonal": null,
         "consensus": {
@@ -114,9 +61,10 @@
         },
         "rationale": "82% hit-rate; 0.579pp MAE; 3/3 models agree (bullish); 58% hit-rate over last 12 weeks; cycle phase PANIC/CRISIS (bias -1.0, favors bonds, money-market, gold).",
         "charts": {
-          "ensemble": "top-2026-12-11/1509085/h1w_ensemble.png",
-          "individual": "top-2026-12-11/1509085/h1w_individual.png"
-        }
+          "ensemble": "top-2026-12-14/1509085/h1w_ensemble.png",
+          "individual": "top-2026-12-14/1509085/h1w_individual.png"
+        },
+        "sticky": false
       },
       {
         "fund_id": "1506920",
@@ -124,15 +72,15 @@
         "name": "DNB Health Care S",
         "tags": "Aktiefond, Branschfond, Läkemedel",
         "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/1506920",
-        "score": 193.817,
+        "score": 194.178,
         "hitrate_q50": 86.89,
         "coverage_pct": 90.16,
         "mae_q50": 0.3424,
         "signal": "BUY",
         "forecast": {
-          "q10": 0.0353,
-          "q50": 1.4096,
-          "q90": 2.4318
+          "q10": 0.0523,
+          "q50": 1.414,
+          "q90": 2.4642
         },
         "seasonal": null,
         "consensus": {
@@ -170,8 +118,64 @@
         },
         "rationale": "87% hit-rate; 0.342pp MAE; 3/3 models agree (bullish); 75% hit-rate over last 12 weeks; cycle phase PANIC/CRISIS (bias -1.0, favors bonds, money-market, gold).",
         "charts": {
-          "ensemble": "top-2026-12-11/1506920/h1w_ensemble.png",
-          "individual": "top-2026-12-11/1506920/h1w_individual.png"
+          "ensemble": "top-2026-12-14/1506920/h1w_ensemble.png",
+          "individual": "top-2026-12-14/1506920/h1w_individual.png"
+        }
+      },
+      {
+        "fund_id": "1607583",
+        "ppm_code": "571399",
+        "name": "Danske Invest SICAV - Europe Small Cap A",
+        "tags": "",
+        "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/1607583",
+        "score": 138.569,
+        "hitrate_q50": 82.69,
+        "coverage_pct": 78.85,
+        "mae_q50": 0.6078,
+        "signal": "BUY",
+        "forecast": {
+          "q10": 0.044,
+          "q50": 1.695,
+          "q90": 2.4538
+        },
+        "seasonal": null,
+        "consensus": {
+          "n_agree": 3,
+          "n_models": 3,
+          "n_up": 3,
+          "n_down": 0,
+          "models": [
+            "gru",
+            "lstm",
+            "tcn",
+            "xgboost"
+          ]
+        },
+        "warnings": [
+          {
+            "reason": "anomaly",
+            "detail": "fc=+1.70% = 3.1× mean_pred (limit 3.0×)"
+          },
+          {
+            "reason": "backtest",
+            "detail": "backtest 41.7% < 60%"
+          }
+        ],
+        "backtest": {
+          "weeks": 12,
+          "hit_rate_pct": 41.7,
+          "mae": 1.3189,
+          "last_pred_q50": 1.6165,
+          "last_actual": 0.531,
+          "last_error": 1.0855,
+          "last_direction_ok": true,
+          "date_from": "2026-09-14",
+          "date_to": "2026-12-07"
+        },
+        "rationale": "83% hit-rate; 0.608pp MAE; 3/3 models agree (bullish); 42% hit-rate over last 12 weeks; cycle phase PANIC/CRISIS (bias -1.0, favors bonds, money-market, gold).",
+        "charts": {
+          "ensemble": "top-2026-12-14/1607583/h1w_ensemble.png",
+          "individual": "top-2026-12-14/1607583/h1w_individual.png"
         }
       }
     ]
@@ -197,6 +201,24 @@
         "signal": "BUY"
       },
       {
+        "fund_id": "1607583",
+        "ppm_code": "571399",
+        "name": "Danske Invest SICAV - Europe Small Cap A",
+        "tags": "",
+        "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/1607583",
+        "hitrate_q50": 82.69,
+        "coverage_pct": 78.85,
+        "mae_q50": 0.6078,
+        "forecast_q10": -0.1137,
+        "forecast_q50": 1.4528,
+        "forecast_q90": 1.4528,
+        "last_actual": 0.531,
+        "momentum_4w": 0.6179,
+        "tritch_score": -1.0,
+        "tritch_phase": 0,
+        "signal": "BUY"
+      },
+      {
         "fund_id": "1506920",
         "ppm_code": "255001",
         "name": "DNB Health Care S",
@@ -210,24 +232,6 @@
         "forecast_q90": 2.3694,
         "last_actual": -0.1906,
         "momentum_4w": 0.8495,
-        "tritch_score": -1.0,
-        "tritch_phase": 0,
-        "signal": "BUY"
-      },
-      {
-        "fund_id": "166",
-        "ppm_code": "914945",
-        "name": "SEB Asienfond ex Japan A",
-        "tags": "Aktiefond, Asien ex Japan",
-        "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/166",
-        "hitrate_q50": 84.9,
-        "coverage_pct": 80.21,
-        "mae_q50": 0.3643,
-        "forecast_q10": -0.2557,
-        "forecast_q50": 1.2926,
-        "forecast_q90": 2.013,
-        "last_actual": -0.2383,
-        "momentum_4w": 0.4046,
         "tritch_score": -1.0,
         "tritch_phase": 0,
         "signal": "BUY"
@@ -309,6 +313,24 @@
         "signal": "BUY"
       },
       {
+        "fund_id": "1607583",
+        "ppm_code": "571399",
+        "name": "Danske Invest SICAV - Europe Small Cap A",
+        "tags": "",
+        "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/1607583",
+        "hitrate_q50": 82.69,
+        "coverage_pct": 78.85,
+        "mae_q50": 0.6078,
+        "forecast_q10": -0.1137,
+        "forecast_q50": 1.4528,
+        "forecast_q90": 1.4528,
+        "last_actual": 0.531,
+        "momentum_4w": 0.6179,
+        "tritch_score": -1.0,
+        "tritch_phase": 0,
+        "signal": "BUY"
+      },
+      {
         "fund_id": "1506920",
         "ppm_code": "255001",
         "name": "DNB Health Care S",
@@ -322,24 +344,6 @@
         "forecast_q90": 2.3694,
         "last_actual": -0.1906,
         "momentum_4w": 0.8495,
-        "tritch_score": -1.0,
-        "tritch_phase": 0,
-        "signal": "BUY"
-      },
-      {
-        "fund_id": "166",
-        "ppm_code": "914945",
-        "name": "SEB Asienfond ex Japan A",
-        "tags": "Aktiefond, Asien ex Japan",
-        "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/166",
-        "hitrate_q50": 84.9,
-        "coverage_pct": 80.21,
-        "mae_q50": 0.3643,
-        "forecast_q10": -0.2557,
-        "forecast_q50": 1.2926,
-        "forecast_q90": 2.013,
-        "last_actual": -0.2383,
-        "momentum_4w": 0.4046,
         "tritch_score": -1.0,
         "tritch_phase": 0,
         "signal": "BUY"
@@ -365,6 +369,24 @@
         "signal": "BUY"
       },
       {
+        "fund_id": "1607583",
+        "ppm_code": "571399",
+        "name": "Danske Invest SICAV - Europe Small Cap A",
+        "tags": "",
+        "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/1607583",
+        "hitrate_q50": 82.69,
+        "coverage_pct": 78.85,
+        "mae_q50": 0.6078,
+        "forecast_q10": -0.1137,
+        "forecast_q50": 1.4528,
+        "forecast_q90": 1.4528,
+        "last_actual": 0.531,
+        "momentum_4w": 0.6179,
+        "tritch_score": -1.0,
+        "tritch_phase": 0,
+        "signal": "BUY"
+      },
+      {
         "fund_id": "58850",
         "ppm_code": "968891",
         "name": "Pictet-Security R USD",
@@ -378,24 +400,6 @@
         "forecast_q90": 3.9506,
         "last_actual": 0.971,
         "momentum_4w": 2.6991,
-        "tritch_score": -1.0,
-        "tritch_phase": 0,
-        "signal": "BUY"
-      },
-      {
-        "fund_id": "70371",
-        "ppm_code": "170894",
-        "name": "Franklin India A(acc)USD",
-        "tags": "Aktiefond, Indien",
-        "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/70371",
-        "hitrate_q50": 85.42,
-        "coverage_pct": 79.69,
-        "mae_q50": 0.338,
-        "forecast_q10": 0.9416,
-        "forecast_q50": 1.1751,
-        "forecast_q90": 2.8672,
-        "last_actual": 0.7638,
-        "momentum_4w": 1.9363,
         "tritch_score": -1.0,
         "tritch_phase": 0,
         "signal": "BUY"
@@ -421,6 +425,24 @@
         "signal": "BUY"
       },
       {
+        "fund_id": "1607583",
+        "ppm_code": "571399",
+        "name": "Danske Invest SICAV - Europe Small Cap A",
+        "tags": "",
+        "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/1607583",
+        "hitrate_q50": 82.69,
+        "coverage_pct": 78.85,
+        "mae_q50": 0.6078,
+        "forecast_q10": -0.1137,
+        "forecast_q50": 1.4528,
+        "forecast_q90": 1.4528,
+        "last_actual": 0.531,
+        "momentum_4w": 0.6179,
+        "tritch_score": -1.0,
+        "tritch_phase": 0,
+        "signal": "BUY"
+      },
+      {
         "fund_id": "1506920",
         "ppm_code": "255001",
         "name": "DNB Health Care S",
@@ -437,27 +459,65 @@
         "tritch_score": -1.0,
         "tritch_phase": 0,
         "signal": "BUY"
+      }
+    ],
+    "top_overall": [
+      {
+        "fund_id": "1509085",
+        "ppm_code": "290833",
+        "name": "DNB SMB S",
+        "tags": "Aktiefond, Norge",
+        "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/1509085",
+        "hitrate_q50": 82.35,
+        "coverage_pct": 88.24,
+        "mae_q50": 0.5788,
+        "forecast_q10": 0.1228,
+        "forecast_q50": 1.775,
+        "forecast_q90": 1.9068,
+        "last_actual": 2.2039,
+        "momentum_4w": 1.83,
+        "tritch_score": -1.0,
+        "tritch_phase": 0,
+        "signal": "BUY"
       },
       {
-        "fund_id": "70371",
-        "ppm_code": "170894",
-        "name": "Franklin India A(acc)USD",
-        "tags": "Aktiefond, Indien",
-        "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/70371",
-        "hitrate_q50": 85.42,
-        "coverage_pct": 79.69,
-        "mae_q50": 0.338,
-        "forecast_q10": 0.9416,
-        "forecast_q50": 1.1751,
-        "forecast_q90": 2.8672,
-        "last_actual": 0.7638,
-        "momentum_4w": 1.9363,
+        "fund_id": "1607583",
+        "ppm_code": "571399",
+        "name": "Danske Invest SICAV - Europe Small Cap A",
+        "tags": "",
+        "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/1607583",
+        "hitrate_q50": 82.69,
+        "coverage_pct": 78.85,
+        "mae_q50": 0.6078,
+        "forecast_q10": -0.1137,
+        "forecast_q50": 1.4528,
+        "forecast_q90": 1.4528,
+        "last_actual": 0.531,
+        "momentum_4w": 0.6179,
+        "tritch_score": -1.0,
+        "tritch_phase": 0,
+        "signal": "BUY"
+      },
+      {
+        "fund_id": "1506920",
+        "ppm_code": "255001",
+        "name": "DNB Health Care S",
+        "tags": "Aktiefond, Branschfond, Läkemedel",
+        "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/1506920",
+        "hitrate_q50": 86.89,
+        "coverage_pct": 90.16,
+        "mae_q50": 0.3424,
+        "forecast_q10": 0.3545,
+        "forecast_q50": 1.305,
+        "forecast_q90": 2.3694,
+        "last_actual": -0.1906,
+        "momentum_4w": 0.8495,
         "tritch_score": -1.0,
         "tritch_phase": 0,
         "signal": "BUY"
       }
     ],
-    "top_overall": [
+    "top_streak": [
       {
         "fund_id": "1509085",
         "ppm_code": "290833",
@@ -495,78 +555,22 @@
         "signal": "BUY"
       },
       {
-        "fund_id": "166",
-        "ppm_code": "914945",
-        "name": "SEB Asienfond ex Japan A",
-        "tags": "Aktiefond, Asien ex Japan",
-        "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/166",
-        "hitrate_q50": 84.9,
-        "coverage_pct": 80.21,
-        "mae_q50": 0.3643,
-        "forecast_q10": -0.2557,
-        "forecast_q50": 1.2926,
-        "forecast_q90": 2.013,
-        "last_actual": -0.2383,
-        "momentum_4w": 0.4046,
+        "fund_id": "58850",
+        "ppm_code": "968891",
+        "name": "Pictet-Security R USD",
+        "tags": "Aktiefond, Global, Flexibel storlek bolag",
+        "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/58850",
+        "hitrate_q50": 85.95,
+        "coverage_pct": 72.43,
+        "mae_q50": 0.4704,
+        "forecast_q10": 0.026,
+        "forecast_q50": 1.7076,
+        "forecast_q90": 3.9506,
+        "last_actual": 0.971,
+        "momentum_4w": 2.6991,
         "tritch_score": -1.0,
         "tritch_phase": 0,
         "signal": "BUY"
-      }
-    ],
-    "top_streak": [
-      {
-        "fund_id": "70371",
-        "ppm_code": "170894",
-        "name": "Franklin India A(acc)USD",
-        "tags": "Aktiefond, Indien",
-        "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/70371",
-        "hitrate_q50": 85.42,
-        "coverage_pct": 79.69,
-        "mae_q50": 0.338,
-        "forecast_q10": 0.9416,
-        "forecast_q50": 1.1751,
-        "forecast_q90": 2.8672,
-        "last_actual": 0.7638,
-        "momentum_4w": 1.9363,
-        "tritch_score": -1.0,
-        "tritch_phase": 0,
-        "signal": "BUY"
-      },
-      {
-        "fund_id": "2802",
-        "ppm_code": "305185",
-        "name": "AMF Räntefond Kort",
-        "tags": "Räntefond, SEK, Obligationer, Korta",
-        "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/2802",
-        "hitrate_q50": 98.96,
-        "coverage_pct": 98.44,
-        "mae_q50": 0.0099,
-        "forecast_q10": -0.0572,
-        "forecast_q50": 0.0714,
-        "forecast_q90": 0.2807,
-        "last_actual": 0.0239,
-        "momentum_4w": 0.0398,
-        "tritch_score": -1.0,
-        "tritch_phase": 0,
-        "signal": "HOLD"
-      },
-      {
-        "fund_id": "2052",
-        "ppm_code": "294918",
-        "name": "Lannebo Kort Ränta A",
-        "tags": "Räntefond, SEK, Obligationer, Korta",
-        "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/2052",
-        "hitrate_q50": 100.0,
-        "coverage_pct": 96.88,
-        "mae_q50": 0.0115,
-        "forecast_q10": -0.0876,
-        "forecast_q50": 0.057,
-        "forecast_q90": 0.4448,
-        "last_actual": 0.0095,
-        "momentum_4w": 0.038,
-        "tritch_score": -1.0,
-        "tritch_phase": 0,
-        "signal": "HOLD"
       }
     ]
   }
