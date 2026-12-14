@@ -10,7 +10,104 @@
   ],
   "top_n_funds": 3,
   "winner_funds": 3,
-  "seasonal_month": null,
+  "seasonal_month": {
+    "month": 12,
+    "month_name": "december",
+    "strongest": [
+      {
+        "category": "Norge",
+        "avg_return": 0.452,
+        "win_rate": 65.2,
+        "n_weeks": 394
+      },
+      {
+        "category": "Fastighetsbolag",
+        "avg_return": 0.3824,
+        "win_rate": 62.7,
+        "n_weeks": 252
+      },
+      {
+        "category": "Små-/medelstora bolag",
+        "avg_return": 0.3411,
+        "win_rate": 64.2,
+        "n_weeks": 1127
+      }
+    ],
+    "weakest": [
+      {
+        "category": "Euro",
+        "avg_return": -0.0222,
+        "win_rate": 49.0,
+        "n_weeks": 416
+      },
+      {
+        "category": "USA",
+        "avg_return": -0.0133,
+        "win_rate": 49.3,
+        "n_weeks": 1279
+      },
+      {
+        "category": "Reala",
+        "avg_return": -0.012,
+        "win_rate": 48.9,
+        "n_weeks": 282
+      }
+    ],
+    "n_categories": 36,
+    "n_negative": 3,
+    "median_return": 0.0877,
+    "breadth": "mixed",
+    "remaining": {
+      "favours": [
+        {
+          "category": "Norge",
+          "avg_return": 0.6986,
+          "win_rate": 69.3,
+          "n_weeks": 218
+        },
+        {
+          "category": "Råvaror",
+          "avg_return": 0.5997,
+          "win_rate": 67.8,
+          "n_weeks": 183
+        },
+        {
+          "category": "Fastighetsbolag",
+          "avg_return": 0.4438,
+          "win_rate": 69.1,
+          "n_weeks": 139
+        }
+      ],
+      "n_categories": 36
+    },
+    "top_funds": [
+      {
+        "fund_id": "2011",
+        "name": "ISIN SE0000837239",
+        "avg_return": 0.8615,
+        "win_rate": 75.6,
+        "n_weeks": 78,
+        "n_years": 18
+      },
+      {
+        "fund_id": "221608",
+        "name": "ISIN LU0424682077",
+        "avg_return": 0.715,
+        "win_rate": 70.3,
+        "n_weeks": 64,
+        "n_years": 15
+      },
+      {
+        "fund_id": "209089",
+        "name": "ISIN SE0002229658",
+        "avg_return": 0.7034,
+        "win_rate": 66.7,
+        "n_weeks": 63,
+        "n_years": 15
+      }
+    ],
+    "n_excluded": 4
+  },
   "horizons": {
     "1w": [
       {
@@ -19,17 +116,39 @@
         "name": "DNB SMB S",
         "tags": "Aktiefond, Norge",
         "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/1509085",
-        "score": 208.951,
+        "score": 167.201,
         "hitrate_q50": 82.35,
         "coverage_pct": 88.24,
         "mae_q50": 0.5788,
         "signal": "BUY",
         "forecast": {
-          "q10": 0.4277,
-          "q50": 2.7072,
-          "q90": 4.0313
+          "q10": -0.0218,
+          "q50": 1.9043,
+          "q90": 2.039
         },
-        "seasonal": null,
+        "seasonal": {
+          "month": 12,
+          "month_name": "december",
+          "verdict": "strong",
+          "lead": "Norge",
+          "categories": [
+            {
+              "category": "Norge",
+              "avg_return": 0.452,
+              "win_rate": 65.2,
+              "n_weeks": 394,
+              "month_percentile": 98.6
+            },
+            {
+              "category": "Aktiefond",
+              "avg_return": 0.1422,
+              "win_rate": 54.9,
+              "n_weeks": 12670,
+              "month_percentile": 73.6
+            }
+          ],
+          "summary": "Norge historiskt i december: +0.45%/vecka, 65% positiva veckor, percentil 99 (394 veckor)"
+        },
         "consensus": {
           "n_agree": 3,
           "n_models": 3,
@@ -51,10 +170,10 @@
         "backtest": {
           "weeks": 12,
           "hit_rate_pct": 58.3,
-          "mae": 1.7373,
-          "last_pred_q50": 1.775,
+          "mae": 1.7699,
+          "last_pred_q50": 0.9624,
           "last_actual": 2.2039,
-          "last_error": -0.4289,
+          "last_error": -1.2415,
           "last_direction_ok": true,
           "date_from": "2026-09-14",
           "date_to": "2026-12-07"
@@ -64,7 +183,7 @@
           "ensemble": "top-2026-12-14/1509085/h1w_ensemble.png",
           "individual": "top-2026-12-14/1509085/h1w_individual.png"
         },
-        "sticky": false
+        "sticky": true
       },
       {
         "fund_id": "1506920",
@@ -72,17 +191,46 @@
         "name": "DNB Health Care S",
         "tags": "Aktiefond, Branschfond, Läkemedel",
         "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/1506920",
-        "score": 194.178,
+        "score": 230.261,
         "hitrate_q50": 86.89,
         "coverage_pct": 90.16,
         "mae_q50": 0.3424,
         "signal": "BUY",
         "forecast": {
-          "q10": 0.0523,
-          "q50": 1.414,
-          "q90": 2.4642
+          "q10": 0.7207,
+          "q50": 1.6289,
+          "q90": 2.2506
         },
-        "seasonal": null,
+        "seasonal": {
+          "month": 12,
+          "month_name": "december",
+          "verdict": "weak",
+          "lead": "Läkemedel",
+          "categories": [
+            {
+              "category": "Läkemedel",
+              "avg_return": 0.0217,
+              "win_rate": 50.0,
+              "n_weeks": 506,
+              "month_percentile": 26.4
+            },
+            {
+              "category": "Aktiefond",
+              "avg_return": 0.1422,
+              "win_rate": 54.9,
+              "n_weeks": 12670,
+              "month_percentile": 73.6
+            },
+            {
+              "category": "Branschfond",
+              "avg_return": 0.1071,
+              "win_rate": 54.0,
+              "n_weeks": 2710,
+              "month_percentile": 65.3
+            }
+          ],
+          "summary": "Läkemedel hör historiskt till de svagaste i december: +0.02%/vecka, 50% positiva veckor (506 veckor)"
+        },
         "consensus": {
           "n_agree": 3,
           "n_models": 3,
@@ -97,21 +245,25 @@
         },
         "warnings": [
           {
+            "reason": "seasonal_weak",
+            "detail": "Läkemedel hör historiskt till de svagaste i december: +0.02%/vecka, 50% positiva veckor (506 veckor)"
+          },
+          {
             "reason": "overheat_reversal",
             "detail": "4w return +3.4% is 7.3pp off its +10.7% peak in the last 8 weeks"
           },
           {
             "reason": "anomaly",
-            "detail": "fc=+1.41% = 3.7× mean_pred (limit 3.0×)"
+            "detail": "fc=+1.63% = 4.3× mean_pred (limit 3.0×)"
           }
         ],
         "backtest": {
           "weeks": 12,
           "hit_rate_pct": 75.0,
-          "mae": 1.4886,
-          "last_pred_q50": 1.305,
+          "mae": 1.2659,
+          "last_pred_q50": 1.5962,
           "last_actual": -0.1906,
-          "last_error": 1.4955,
+          "last_error": 1.7868,
           "last_direction_ok": false,
           "date_from": "2026-09-14",
           "date_to": "2026-12-07"
@@ -128,22 +280,22 @@
         "name": "Danske Invest SICAV - Europe Small Cap A",
         "tags": "",
         "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/1607583",
-        "score": 138.569,
+        "score": 88.433,
         "hitrate_q50": 82.69,
         "coverage_pct": 78.85,
         "mae_q50": 0.6078,
         "signal": "BUY",
         "forecast": {
-          "q10": 0.044,
-          "q50": 1.695,
-          "q90": 2.4538
+          "q10": -0.0968,
+          "q50": 0.4278,
+          "q90": 1.7427
         },
         "seasonal": null,
         "consensus": {
-          "n_agree": 3,
+          "n_agree": 2,
           "n_models": 3,
-          "n_up": 3,
-          "n_down": 0,
+          "n_up": 2,
+          "n_down": 1,
           "models": [
             "gru",
             "lstm",
@@ -153,26 +305,26 @@
         },
         "warnings": [
           {
-            "reason": "anomaly",
-            "detail": "fc=+1.70% = 3.1× mean_pred (limit 3.0×)"
+            "reason": "consensus",
+            "detail": "2↑ 1↓ of 3 models"
           },
           {
             "reason": "backtest",
-            "detail": "backtest 41.7% < 60%"
+            "detail": "backtest 50.0% < 60%"
           }
         ],
         "backtest": {
           "weeks": 12,
-          "hit_rate_pct": 41.7,
-          "mae": 1.3189,
-          "last_pred_q50": 1.6165,
+          "hit_rate_pct": 50.0,
+          "mae": 1.2335,
+          "last_pred_q50": 0.3231,
           "last_actual": 0.531,
-          "last_error": 1.0855,
+          "last_error": -0.2079,
           "last_direction_ok": true,
           "date_from": "2026-09-14",
           "date_to": "2026-12-07"
         },
-        "rationale": "83% hit-rate; 0.608pp MAE; 3/3 models agree (bullish); 42% hit-rate over last 12 weeks; cycle phase PANIC/CRISIS (bias -1.0, favors bonds, money-market, gold).",
+        "rationale": "83% hit-rate; 0.608pp MAE; 2/3 models agree (bullish); 50% hit-rate over last 12 weeks; cycle phase PANIC/CRISIS (bias -1.0, favors bonds, money-market, gold).",
         "charts": {
           "ensemble": "top-2026-12-14/1607583/h1w_ensemble.png",
           "individual": "top-2026-12-14/1607583/h1w_individual.png"
@@ -537,6 +689,24 @@
         "signal": "BUY"
       },
       {
+        "fund_id": "1607583",
+        "ppm_code": "571399",
+        "name": "Danske Invest SICAV - Europe Small Cap A",
+        "tags": "",
+        "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/1607583",
+        "hitrate_q50": 82.69,
+        "coverage_pct": 78.85,
+        "mae_q50": 0.6078,
+        "forecast_q10": -0.1137,
+        "forecast_q50": 1.4528,
+        "forecast_q90": 1.4528,
+        "last_actual": 0.531,
+        "momentum_4w": 0.6179,
+        "tritch_score": -1.0,
+        "tritch_phase": 0,
+        "signal": "BUY"
+      },
+      {
         "fund_id": "1506920",
         "ppm_code": "255001",
         "name": "DNB Health Care S",
@@ -550,24 +720,6 @@
         "forecast_q90": 2.3694,
         "last_actual": -0.1906,
         "momentum_4w": 0.8495,
-        "tritch_score": -1.0,
-        "tritch_phase": 0,
-        "signal": "BUY"
-      },
-      {
-        "fund_id": "58850",
-        "ppm_code": "968891",
-        "name": "Pictet-Security R USD",
-        "tags": "Aktiefond, Global, Flexibel storlek bolag",
-        "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/58850",
-        "hitrate_q50": 85.95,
-        "coverage_pct": 72.43,
-        "mae_q50": 0.4704,
-        "forecast_q10": 0.026,
-        "forecast_q50": 1.7076,
-        "forecast_q90": 3.9506,
-        "last_actual": 0.971,
-        "momentum_4w": 2.6991,
         "tritch_score": -1.0,
         "tritch_phase": 0,
         "signal": "BUY"
