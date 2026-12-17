@@ -1,37 +1,15 @@
 {
-  "generated": "2026-12-16",
+  "generated": "2026-12-17",
   "week_from": "2026-12-14",
   "min_coverage_pct": 60.0,
   "seasonal_month": 12,
   "trend_band": 0.5,
   "counts": {
-    "total": 237,
+    "total": 230,
     "recommended": 3,
-    "low_coverage": 198
+    "low_coverage": 194
   },
   "funds": [
-    {
-      "fund_id": "70371",
-      "ppm_code": "170894",
-      "name": "Franklin India A(acc)USD",
-      "tags": "Aktiefond, Indien",
-      "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/70371",
-      "change_pct": 3.575,
-      "direction": "up",
-      "streak": 1,
-      "streak_dir": "up",
-      "momentum_4w": 2.639,
-      "trend": "up",
-      "hitrate_q50": 53.65,
-      "coverage_pct": 67.71,
-      "recommended": true,
-      "low_coverage": false,
-      "seasonal": {
-        "verdict": "neutral",
-        "lead": "Indien",
-        "pct": 37.5
-      }
-    },
     {
       "fund_id": "1509085",
       "ppm_code": "290833",
@@ -45,14 +23,10 @@
       "momentum_4w": 1.6,
       "trend": "up",
       "hitrate_q50": 82.35,
-      "coverage_pct": 64.71,
+      "coverage_pct": 52.94,
       "recommended": true,
-      "low_coverage": false,
-      "seasonal": {
-        "verdict": "strong",
-        "lead": "Norge",
-        "pct": 98.6
-      }
+      "low_coverage": true,
+      "seasonal": null
     },
     {
       "fund_id": "455",
@@ -60,83 +34,35 @@
       "name": "Franklin Biotechnology Discovery Fund",
       "tags": "",
       "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/455",
-      "change_pct": -2.299,
+      "change_pct": -0.106,
       "direction": "down",
-      "streak": 1,
+      "streak": 2,
       "streak_dir": "down",
-      "momentum_4w": 2.649,
+      "momentum_4w": 2.204,
       "trend": "up",
-      "hitrate_q50": 80.35,
-      "coverage_pct": 24.86,
+      "hitrate_q50": 80.46,
+      "coverage_pct": 24.71,
       "recommended": true,
       "low_coverage": true,
       "seasonal": null
     },
     {
-      "fund_id": "86287",
-      "ppm_code": "887497",
-      "name": "Pictet-Clean Energy Transition R USD",
-      "tags": "Aktiefond, Branschfond, Ny energi",
-      "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/86287",
-      "change_pct": 3.708,
-      "direction": "up",
-      "streak": 1,
-      "streak_dir": "up",
-      "momentum_4w": 0.979,
-      "trend": "up",
-      "hitrate_q50": 46.93,
-      "coverage_pct": 21.23,
-      "recommended": false,
-      "low_coverage": true,
-      "seasonal": {
-        "verdict": "neutral",
-        "lead": "Ny energi",
-        "pct": 65.3
-      }
-    },
-    {
-      "fund_id": "43947",
-      "ppm_code": "469692",
-      "name": "Nordea Indienfond",
+      "fund_id": "70371",
+      "ppm_code": "170894",
+      "name": "Franklin India A(acc)USD",
       "tags": "Aktiefond, Indien",
-      "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/43947",
-      "change_pct": 3.43,
-      "direction": "up",
+      "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/70371",
+      "change_pct": -0.451,
+      "direction": "down",
       "streak": 1,
-      "streak_dir": "up",
-      "momentum_4w": 1.969,
+      "streak_dir": "down",
+      "momentum_4w": 1.488,
       "trend": "up",
-      "hitrate_q50": 57.89,
-      "coverage_pct": 75.79,
-      "recommended": false,
+      "hitrate_q50": 57.29,
+      "coverage_pct": 68.75,
+      "recommended": true,
       "low_coverage": false,
-      "seasonal": {
-        "verdict": "neutral",
-        "lead": "Indien",
-        "pct": 37.5
-      }
-    },
-    {
-      "fund_id": "73",
-      "ppm_code": "233585",
-      "name": "JPM China A (dist) USD",
-      "tags": "Aktiefond, Kina",
-      "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/73",
-      "change_pct": 3.417,
-      "direction": "up",
-      "streak": 1,
-      "streak_dir": "up",
-      "momentum_4w": 0.629,
-      "trend": "up",
-      "hitrate_q50": 55.21,
-      "coverage_pct": 33.85,
-      "recommended": false,
-      "low_coverage": true,
-      "seasonal": {
-        "verdict": "neutral",
-        "lead": "Kina",
-        "pct": 62.5
-      }
+      "seasonal": null
     },
     {
       "fund_id": "350",
@@ -151,58 +77,10 @@
       "momentum_4w": 2.135,
       "trend": "up",
       "hitrate_q50": 46.35,
-      "coverage_pct": 32.29,
+      "coverage_pct": 31.25,
       "recommended": false,
       "low_coverage": true,
-      "seasonal": {
-        "verdict": "strong",
-        "lead": "Fastighetsbolag",
-        "pct": 95.8
-      }
-    },
-    {
-      "fund_id": "26767",
-      "ppm_code": "653097",
-      "name": "Nordea Kinafond",
-      "tags": "Aktiefond, Kina",
-      "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/26767",
-      "change_pct": 2.808,
-      "direction": "up",
-      "streak": 1,
-      "streak_dir": "up",
-      "momentum_4w": -0.011,
-      "trend": "flat",
-      "hitrate_q50": 55.73,
-      "coverage_pct": 26.56,
-      "recommended": false,
-      "low_coverage": true,
-      "seasonal": {
-        "verdict": "neutral",
-        "lead": "Kina",
-        "pct": 62.5
-      }
-    },
-    {
-      "fund_id": "121",
-      "ppm_code": "874271",
-      "name": "Pictet-Indian Equities R USD",
-      "tags": "Aktiefond, Indien",
-      "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/121",
-      "change_pct": 2.786,
-      "direction": "up",
-      "streak": 1,
-      "streak_dir": "up",
-      "momentum_4w": 1.835,
-      "trend": "up",
-      "hitrate_q50": 53.65,
-      "coverage_pct": 75.0,
-      "recommended": false,
-      "low_coverage": false,
-      "seasonal": {
-        "verdict": "neutral",
-        "lead": "Indien",
-        "pct": 37.5
-      }
+      "seasonal": null
     },
     {
       "fund_id": "864973",
@@ -216,15 +94,11 @@
       "streak_dir": "up",
       "momentum_4w": 1.172,
       "trend": "up",
-      "hitrate_q50": 57.95,
-      "coverage_pct": 29.55,
+      "hitrate_q50": 56.82,
+      "coverage_pct": 27.27,
       "recommended": false,
       "low_coverage": true,
-      "seasonal": {
-        "verdict": "strong",
-        "lead": "Tillväxtmarknader",
-        "pct": 70.8
-      }
+      "seasonal": null
     },
     {
       "fund_id": "459035",
@@ -238,81 +112,29 @@
       "streak_dir": "up",
       "momentum_4w": 1.227,
       "trend": "up",
-      "hitrate_q50": 56.64,
+      "hitrate_q50": 55.75,
       "coverage_pct": 53.98,
       "recommended": false,
       "low_coverage": true,
-      "seasonal": {
-        "verdict": "strong",
-        "lead": "Aktiefond",
-        "pct": 68.1
-      }
+      "seasonal": null
     },
     {
-      "fund_id": "1011686",
-      "ppm_code": "933359",
-      "name": "Allianz China A Shares AT USD",
-      "tags": "Aktiefond, Kina, A-aktier",
-      "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/1011686",
-      "change_pct": 1.823,
+      "fund_id": "73884",
+      "ppm_code": "639633",
+      "name": "SEB Asset Selection C (H-SEK)",
+      "tags": "Alternativa, Hedgefond, Modellbaserad terminshandel, Övriga",
+      "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/73884",
+      "change_pct": 1.547,
       "direction": "up",
       "streak": 1,
       "streak_dir": "up",
-      "momentum_4w": 1.46,
-      "trend": "up",
-      "hitrate_q50": 51.57,
-      "coverage_pct": 25.79,
+      "momentum_4w": -0.923,
+      "trend": "down",
+      "hitrate_q50": 47.85,
+      "coverage_pct": 17.74,
       "recommended": false,
       "low_coverage": true,
-      "seasonal": {
-        "verdict": "neutral",
-        "lead": "Kina",
-        "pct": 62.5
-      }
-    },
-    {
-      "fund_id": "343415",
-      "ppm_code": "277491",
-      "name": "Fidelity Global High Yield A-Acc-USD",
-      "tags": "Räntefond, Globala, Obligationer, Högrisk",
-      "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/343415",
-      "change_pct": 1.679,
-      "direction": "up",
-      "streak": 2,
-      "streak_dir": "up",
-      "momentum_4w": 0.88,
-      "trend": "up",
-      "hitrate_q50": 76.74,
-      "coverage_pct": 70.54,
-      "recommended": false,
-      "low_coverage": false,
-      "seasonal": {
-        "verdict": "weak",
-        "lead": "Högrisk",
-        "pct": 15.3
-      }
-    },
-    {
-      "fund_id": "186308",
-      "ppm_code": "391896",
-      "name": "BGF China A2",
-      "tags": "Aktiefond, Kina",
-      "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/186308",
-      "change_pct": 1.61,
-      "direction": "up",
-      "streak": 1,
-      "streak_dir": "up",
-      "momentum_4w": -0.264,
-      "trend": "flat",
-      "hitrate_q50": 52.98,
-      "coverage_pct": 44.05,
-      "recommended": false,
-      "low_coverage": true,
-      "seasonal": {
-        "verdict": "neutral",
-        "lead": "Kina",
-        "pct": 62.5
-      }
+      "seasonal": null
     },
     {
       "fund_id": "347",
@@ -326,59 +148,11 @@
       "streak_dir": "up",
       "momentum_4w": 1.057,
       "trend": "up",
-      "hitrate_q50": 59.38,
-      "coverage_pct": 43.23,
+      "hitrate_q50": 58.85,
+      "coverage_pct": 44.27,
       "recommended": false,
       "low_coverage": true,
-      "seasonal": {
-        "verdict": "strong",
-        "lead": "Fastighetsbolag",
-        "pct": 95.8
-      }
-    },
-    {
-      "fund_id": "118",
-      "ppm_code": "882126",
-      "name": "Pictet-China Equities R USD",
-      "tags": "Aktiefond, Kina",
-      "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/118",
-      "change_pct": 1.536,
-      "direction": "up",
-      "streak": 1,
-      "streak_dir": "up",
-      "momentum_4w": 0.104,
-      "trend": "flat",
-      "hitrate_q50": 55.56,
-      "coverage_pct": 31.22,
-      "recommended": false,
-      "low_coverage": true,
-      "seasonal": {
-        "verdict": "neutral",
-        "lead": "Kina",
-        "pct": 62.5
-      }
-    },
-    {
-      "fund_id": "58850",
-      "ppm_code": "968891",
-      "name": "Pictet-Security R USD",
-      "tags": "Aktiefond, Global, Flexibel storlek bolag",
-      "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/58850",
-      "change_pct": 1.393,
-      "direction": "up",
-      "streak": 5,
-      "streak_dir": "up",
-      "momentum_4w": 2.804,
-      "trend": "up",
-      "hitrate_q50": 58.92,
-      "coverage_pct": 29.73,
-      "recommended": false,
-      "low_coverage": true,
-      "seasonal": {
-        "verdict": "weak",
-        "lead": "Global",
-        "pct": 26.4
-      }
+      "seasonal": null
     },
     {
       "fund_id": "476475",
@@ -392,37 +166,11 @@
       "streak_dir": "up",
       "momentum_4w": 0.285,
       "trend": "flat",
-      "hitrate_q50": 68.14,
-      "coverage_pct": 58.41,
+      "hitrate_q50": 67.26,
+      "coverage_pct": 57.52,
       "recommended": false,
       "low_coverage": true,
-      "seasonal": {
-        "verdict": "mixed",
-        "lead": "Tillväxtmarknader",
-        "pct": 70.8
-      }
-    },
-    {
-      "fund_id": "58",
-      "ppm_code": "608463",
-      "name": "BGF Asian Dragon A2",
-      "tags": "Aktiefond, Asien ex Japan",
-      "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/58",
-      "change_pct": 0.98,
-      "direction": "up",
-      "streak": 1,
-      "streak_dir": "up",
-      "momentum_4w": 0.326,
-      "trend": "flat",
-      "hitrate_q50": 56.77,
-      "coverage_pct": 14.06,
-      "recommended": false,
-      "low_coverage": true,
-      "seasonal": {
-        "verdict": "strong",
-        "lead": "Asien ex Japan",
-        "pct": 79.2
-      }
+      "seasonal": null
     },
     {
       "fund_id": "237975",
@@ -436,15 +184,11 @@
       "streak_dir": "up",
       "momentum_4w": 0.542,
       "trend": "up",
-      "hitrate_q50": 60.94,
+      "hitrate_q50": 55.73,
       "coverage_pct": 69.27,
       "recommended": false,
       "low_coverage": false,
-      "seasonal": {
-        "verdict": "weak",
-        "lead": "Euro",
-        "pct": 6.9
-      }
+      "seasonal": null
     },
     {
       "fund_id": "869",
@@ -458,103 +202,11 @@
       "streak_dir": "up",
       "momentum_4w": 0.559,
       "trend": "up",
-      "hitrate_q50": 58.85,
+      "hitrate_q50": 60.94,
       "coverage_pct": 69.27,
       "recommended": false,
       "low_coverage": false,
-      "seasonal": {
-        "verdict": "weak",
-        "lead": "Euro",
-        "pct": 6.9
-      }
-    },
-    {
-      "fund_id": "2075",
-      "ppm_code": "648964",
-      "name": "Nordea Obligationsfond icke-utd",
-      "tags": "Räntefond, SEK, Obligationer, Mix bolag",
-      "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/2075",
-      "change_pct": 0.796,
-      "direction": "up",
-      "streak": 1,
-      "streak_dir": "up",
-      "momentum_4w": 0.434,
-      "trend": "flat",
-      "hitrate_q50": 70.83,
-      "coverage_pct": 49.48,
-      "recommended": false,
-      "low_coverage": true,
-      "seasonal": {
-        "verdict": "weak",
-        "lead": "Obligationer",
-        "pct": 22.2
-      }
-    },
-    {
-      "fund_id": "70501",
-      "ppm_code": "900894",
-      "name": "abrdn-Euro High Yield Bond A Acc EUR",
-      "tags": "Räntefond, Euro, Obligationer, Högrisk",
-      "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/70501",
-      "change_pct": 0.795,
-      "direction": "up",
-      "streak": 7,
-      "streak_dir": "up",
-      "momentum_4w": 0.434,
-      "trend": "flat",
-      "hitrate_q50": 60.94,
-      "coverage_pct": 77.6,
-      "recommended": false,
-      "low_coverage": false,
-      "seasonal": {
-        "verdict": "weak",
-        "lead": "Euro",
-        "pct": 6.9
-      }
-    },
-    {
-      "fund_id": "1573",
-      "ppm_code": "804385",
-      "name": "BGF US Flexible Equity A2",
-      "tags": "Aktiefond, USA, Mix bolag",
-      "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/1573",
-      "change_pct": 0.734,
-      "direction": "up",
-      "streak": 1,
-      "streak_dir": "up",
-      "momentum_4w": 0.077,
-      "trend": "flat",
-      "hitrate_q50": 54.69,
-      "coverage_pct": 22.4,
-      "recommended": false,
-      "low_coverage": true,
-      "seasonal": {
-        "verdict": "weak",
-        "lead": "USA",
-        "pct": 1.4
-      }
-    },
-    {
-      "fund_id": "2439",
-      "ppm_code": "302760",
-      "name": "BGF Global Allocation A2",
-      "tags": "Blandfond, Dollar, Balanserad",
-      "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/2439",
-      "change_pct": 0.711,
-      "direction": "up",
-      "streak": 3,
-      "streak_dir": "up",
-      "momentum_4w": 0.576,
-      "trend": "up",
-      "hitrate_q50": 50.52,
-      "coverage_pct": 24.48,
-      "recommended": false,
-      "low_coverage": true,
-      "seasonal": {
-        "verdict": "neutral",
-        "lead": "Balanserad",
-        "pct": 48.6
-      }
+      "seasonal": null
     },
     {
       "fund_id": "3101",
@@ -568,37 +220,11 @@
       "streak_dir": "up",
       "momentum_4w": 1.481,
       "trend": "up",
-      "hitrate_q50": 54.17,
-      "coverage_pct": 70.31,
-      "recommended": false,
-      "low_coverage": false,
-      "seasonal": {
-        "verdict": "neutral",
-        "lead": "Indien",
-        "pct": 37.5
-      }
-    },
-    {
-      "fund_id": "73884",
-      "ppm_code": "639633",
-      "name": "SEB Asset Selection C (H-SEK)",
-      "tags": "Alternativa, Hedgefond, Modellbaserad terminshandel, Övriga",
-      "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/73884",
-      "change_pct": 0.671,
-      "direction": "up",
-      "streak": 1,
-      "streak_dir": "up",
-      "momentum_4w": -1.142,
-      "trend": "down",
-      "hitrate_q50": 47.31,
-      "coverage_pct": 26.88,
+      "hitrate_q50": 52.08,
+      "coverage_pct": 56.25,
       "recommended": false,
       "low_coverage": true,
-      "seasonal": {
-        "verdict": "strong",
-        "lead": "Övriga",
-        "pct": 73.6
-      }
+      "seasonal": null
     },
     {
       "fund_id": "2128",
@@ -612,15 +238,29 @@
       "streak_dir": "up",
       "momentum_4w": 0.361,
       "trend": "flat",
-      "hitrate_q50": 75.52,
-      "coverage_pct": 48.44,
+      "hitrate_q50": 76.04,
+      "coverage_pct": 48.96,
       "recommended": false,
       "low_coverage": true,
-      "seasonal": {
-        "verdict": "weak",
-        "lead": "Obligationer",
-        "pct": 22.2
-      }
+      "seasonal": null
+    },
+    {
+      "fund_id": "43947",
+      "ppm_code": "469692",
+      "name": "Nordea Indienfond",
+      "tags": "Aktiefond, Indien",
+      "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/43947",
+      "change_pct": 0.603,
+      "direction": "up",
+      "streak": 2,
+      "streak_dir": "up",
+      "momentum_4w": 1.683,
+      "trend": "up",
+      "hitrate_q50": 56.84,
+      "coverage_pct": 75.79,
+      "recommended": false,
+      "low_coverage": false,
+      "seasonal": null
     },
     {
       "fund_id": "2088",
@@ -634,15 +274,11 @@
       "streak_dir": "up",
       "momentum_4w": 0.323,
       "trend": "flat",
-      "hitrate_q50": 70.31,
+      "hitrate_q50": 70.83,
       "coverage_pct": 47.92,
       "recommended": false,
       "low_coverage": true,
-      "seasonal": {
-        "verdict": "weak",
-        "lead": "Obligationer",
-        "pct": 22.2
-      }
+      "seasonal": null
     },
     {
       "fund_id": "26827",
@@ -656,59 +292,11 @@
       "streak_dir": "up",
       "momentum_4w": 0.345,
       "trend": "flat",
-      "hitrate_q50": 67.71,
-      "coverage_pct": 47.4,
+      "hitrate_q50": 67.19,
+      "coverage_pct": 46.35,
       "recommended": false,
       "low_coverage": true,
-      "seasonal": {
-        "verdict": "weak",
-        "lead": "Reala",
-        "pct": 9.7
-      }
-    },
-    {
-      "fund_id": "2103",
-      "ppm_code": "496497",
-      "name": "SEB Realräntefond D SEK - Lux utd",
-      "tags": "Räntefond, SEK, Obligationer, Reala",
-      "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/2103",
-      "change_pct": 0.5,
-      "direction": "up",
-      "streak": 1,
-      "streak_dir": "up",
-      "momentum_4w": 0.36,
-      "trend": "flat",
-      "hitrate_q50": 66.15,
-      "coverage_pct": 51.56,
-      "recommended": false,
-      "low_coverage": true,
-      "seasonal": {
-        "verdict": "weak",
-        "lead": "Reala",
-        "pct": 9.7
-      }
-    },
-    {
-      "fund_id": "1512",
-      "ppm_code": "384107",
-      "name": "Franklin US Opportunities A(acc)USD",
-      "tags": "Aktiefond, USA, Tillväxtbolag",
-      "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/1512",
-      "change_pct": 0.485,
-      "direction": "up",
-      "streak": 1,
-      "streak_dir": "up",
-      "momentum_4w": 0.494,
-      "trend": "flat",
-      "hitrate_q50": 50.0,
-      "coverage_pct": 26.04,
-      "recommended": false,
-      "low_coverage": true,
-      "seasonal": {
-        "verdict": "weak",
-        "lead": "USA",
-        "pct": 1.4
-      }
+      "seasonal": null
     },
     {
       "fund_id": "686931",
@@ -722,59 +310,11 @@
       "streak_dir": "up",
       "momentum_4w": 0.265,
       "trend": "flat",
-      "hitrate_q50": 83.13,
-      "coverage_pct": 74.7,
-      "recommended": false,
-      "low_coverage": false,
-      "seasonal": {
-        "verdict": "weak",
-        "lead": "Obligationer",
-        "pct": 22.2
-      }
-    },
-    {
-      "fund_id": "1731",
-      "ppm_code": "677534",
-      "name": "Swedbank Robur Obligation A",
-      "tags": "Räntefond, SEK, Obligationer, Mix bolag",
-      "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/1731",
-      "change_pct": 0.428,
-      "direction": "up",
-      "streak": 1,
-      "streak_dir": "up",
-      "momentum_4w": 0.268,
-      "trend": "flat",
-      "hitrate_q50": 72.92,
-      "coverage_pct": 45.83,
+      "hitrate_q50": 84.34,
+      "coverage_pct": 27.71,
       "recommended": false,
       "low_coverage": true,
-      "seasonal": {
-        "verdict": "weak",
-        "lead": "Obligationer",
-        "pct": 22.2
-      }
-    },
-    {
-      "fund_id": "457577",
-      "ppm_code": "651679",
-      "name": "SEB Dynamisk Räntefond C SEK - Lux",
-      "tags": "Räntefond, Övriga, Obligationer",
-      "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/457577",
-      "change_pct": 0.373,
-      "direction": "up",
-      "streak": 1,
-      "streak_dir": "up",
-      "momentum_4w": 0.231,
-      "trend": "flat",
-      "hitrate_q50": 84.55,
-      "coverage_pct": 81.82,
-      "recommended": false,
-      "low_coverage": false,
-      "seasonal": {
-        "verdict": "mixed",
-        "lead": "Övriga",
-        "pct": 73.6
-      }
+      "seasonal": null
     },
     {
       "fund_id": "544596",
@@ -789,54 +329,10 @@
       "momentum_4w": 0.229,
       "trend": "flat",
       "hitrate_q50": 81.44,
-      "coverage_pct": 81.44,
+      "coverage_pct": 80.41,
       "recommended": false,
       "low_coverage": false,
-      "seasonal": {
-        "verdict": "weak",
-        "lead": "Obligationer",
-        "pct": 22.2
-      }
-    },
-    {
-      "fund_id": "397",
-      "ppm_code": "496729",
-      "name": "Franklin Technology Fund A",
-      "tags": "",
-      "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/397",
-      "change_pct": 0.343,
-      "direction": "up",
-      "streak": 1,
-      "streak_dir": "up",
-      "momentum_4w": 0.029,
-      "trend": "flat",
-      "hitrate_q50": 69.64,
-      "coverage_pct": 14.88,
-      "recommended": false,
-      "low_coverage": true,
       "seasonal": null
-    },
-    {
-      "fund_id": "187",
-      "ppm_code": "917955",
-      "name": "Pictet-Asian Equities Ex Japan R USD",
-      "tags": "Aktiefond, Asien ex Japan",
-      "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/187",
-      "change_pct": 0.343,
-      "direction": "up",
-      "streak": 1,
-      "streak_dir": "up",
-      "momentum_4w": 0.143,
-      "trend": "flat",
-      "hitrate_q50": 57.59,
-      "coverage_pct": 13.61,
-      "recommended": false,
-      "low_coverage": true,
-      "seasonal": {
-        "verdict": "strong",
-        "lead": "Asien ex Japan",
-        "pct": 79.2
-      }
     },
     {
       "fund_id": "862036",
@@ -850,37 +346,47 @@
       "streak_dir": "up",
       "momentum_4w": 0.183,
       "trend": "flat",
-      "hitrate_q50": 82.81,
-      "coverage_pct": 79.69,
+      "hitrate_q50": 81.25,
+      "coverage_pct": 73.44,
       "recommended": false,
       "low_coverage": false,
-      "seasonal": {
-        "verdict": "mixed",
-        "lead": "Övriga",
-        "pct": 73.6
-      }
+      "seasonal": null
     },
     {
-      "fund_id": "396",
-      "ppm_code": "296749",
-      "name": "Pictet-Digital R USD",
-      "tags": "Aktiefond, Branschfond, Ny teknik",
-      "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/396",
-      "change_pct": 0.292,
+      "fund_id": "56067",
+      "ppm_code": "768499",
+      "name": "BGF India A2",
+      "tags": "Aktiefond, Indien",
+      "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/56067",
+      "change_pct": 0.335,
       "direction": "up",
-      "streak": 3,
+      "streak": 2,
       "streak_dir": "up",
-      "momentum_4w": 0.582,
+      "momentum_4w": 1.108,
       "trend": "up",
-      "hitrate_q50": 43.23,
-      "coverage_pct": 29.17,
+      "hitrate_q50": 54.69,
+      "coverage_pct": 65.62,
+      "recommended": false,
+      "low_coverage": false,
+      "seasonal": null
+    },
+    {
+      "fund_id": "1011686",
+      "ppm_code": "933359",
+      "name": "Allianz China A Shares AT USD",
+      "tags": "Aktiefond, Kina, A-aktier",
+      "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/1011686",
+      "change_pct": 0.299,
+      "direction": "up",
+      "streak": 2,
+      "streak_dir": "up",
+      "momentum_4w": 1.219,
+      "trend": "up",
+      "hitrate_q50": 51.57,
+      "coverage_pct": 25.79,
       "recommended": false,
       "low_coverage": true,
-      "seasonal": {
-        "verdict": "neutral",
-        "lead": "Ny teknik",
-        "pct": 45.8
-      }
+      "seasonal": null
     },
     {
       "fund_id": "512559",
@@ -894,15 +400,11 @@
       "streak_dir": "up",
       "momentum_4w": 0.399,
       "trend": "flat",
-      "hitrate_q50": 61.17,
-      "coverage_pct": 42.72,
+      "hitrate_q50": 53.4,
+      "coverage_pct": 39.81,
       "recommended": false,
       "low_coverage": true,
-      "seasonal": {
-        "verdict": "neutral",
-        "lead": "Ny energi",
-        "pct": 65.3
-      }
+      "seasonal": null
     },
     {
       "fund_id": "1833",
@@ -916,37 +418,11 @@
       "streak_dir": "up",
       "momentum_4w": 0.185,
       "trend": "flat",
-      "hitrate_q50": 75.52,
-      "coverage_pct": 51.04,
+      "hitrate_q50": 77.6,
+      "coverage_pct": 52.08,
       "recommended": false,
       "low_coverage": true,
-      "seasonal": {
-        "verdict": "weak",
-        "lead": "Obligationer",
-        "pct": 22.2
-      }
-    },
-    {
-      "fund_id": "2003",
-      "ppm_code": "694539",
-      "name": "Lannebo Small Cap Opportunities A",
-      "tags": "Aktiefond, Sverige, Små-/medelstora bolag",
-      "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/2003",
-      "change_pct": 0.237,
-      "direction": "up",
-      "streak": 3,
-      "streak_dir": "up",
-      "momentum_4w": 0.925,
-      "trend": "up",
-      "hitrate_q50": 73.96,
-      "coverage_pct": 28.65,
-      "recommended": false,
-      "low_coverage": true,
-      "seasonal": {
-        "verdict": "strong",
-        "lead": "Små-/medelstora bolag",
-        "pct": 93.1
-      }
+      "seasonal": null
     },
     {
       "fund_id": "663195",
@@ -961,14 +437,10 @@
       "momentum_4w": 0.202,
       "trend": "flat",
       "hitrate_q50": 50.59,
-      "coverage_pct": 18.82,
+      "coverage_pct": 17.65,
       "recommended": false,
       "low_coverage": true,
-      "seasonal": {
-        "verdict": "strong",
-        "lead": "Tillväxtmarknader",
-        "pct": 70.8
-      }
+      "seasonal": null
     },
     {
       "fund_id": "180708",
@@ -986,33 +458,7 @@
       "coverage_pct": 38.54,
       "recommended": false,
       "low_coverage": true,
-      "seasonal": {
-        "verdict": "weak",
-        "lead": "Obligationer",
-        "pct": 22.2
-      }
-    },
-    {
-      "fund_id": "56067",
-      "ppm_code": "768499",
-      "name": "BGF India A2",
-      "tags": "Aktiefond, Indien",
-      "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/56067",
-      "change_pct": 0.208,
-      "direction": "up",
-      "streak": 2,
-      "streak_dir": "up",
-      "momentum_4w": 1.076,
-      "trend": "up",
-      "hitrate_q50": 56.25,
-      "coverage_pct": 67.71,
-      "recommended": false,
-      "low_coverage": false,
-      "seasonal": {
-        "verdict": "neutral",
-        "lead": "Indien",
-        "pct": 37.5
-      }
+      "seasonal": null
     },
     {
       "fund_id": "476836",
@@ -1027,14 +473,10 @@
       "momentum_4w": 0.184,
       "trend": "flat",
       "hitrate_q50": 85.05,
-      "coverage_pct": 72.9,
+      "coverage_pct": 70.09,
       "recommended": false,
       "low_coverage": false,
-      "seasonal": {
-        "verdict": "mixed",
-        "lead": "Övriga",
-        "pct": 73.6
-      }
+      "seasonal": null
     },
     {
       "fund_id": "404075",
@@ -1048,37 +490,11 @@
       "streak_dir": "up",
       "momentum_4w": 0.48,
       "trend": "flat",
-      "hitrate_q50": 69.49,
-      "coverage_pct": 75.42,
+      "hitrate_q50": 87.29,
+      "coverage_pct": 83.9,
       "recommended": false,
       "low_coverage": false,
-      "seasonal": {
-        "verdict": "strong",
-        "lead": "Tillväxtmarknader",
-        "pct": 70.8
-      }
-    },
-    {
-      "fund_id": "2145",
-      "ppm_code": "231100",
-      "name": "BGF Emerging Markets A2",
-      "tags": "Aktiefond, Tillväxtmarknader",
-      "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/2145",
-      "change_pct": 0.157,
-      "direction": "up",
-      "streak": 1,
-      "streak_dir": "up",
-      "momentum_4w": 0.592,
-      "trend": "up",
-      "hitrate_q50": 59.38,
-      "coverage_pct": 20.31,
-      "recommended": false,
-      "low_coverage": true,
-      "seasonal": {
-        "verdict": "strong",
-        "lead": "Tillväxtmarknader",
-        "pct": 70.8
-      }
+      "seasonal": null
     },
     {
       "fund_id": "2010",
@@ -1092,59 +508,65 @@
       "streak_dir": "up",
       "momentum_4w": 1.058,
       "trend": "up",
-      "hitrate_q50": 73.96,
-      "coverage_pct": 38.02,
+      "hitrate_q50": 66.67,
+      "coverage_pct": 35.42,
       "recommended": false,
       "low_coverage": true,
-      "seasonal": {
-        "verdict": "strong",
-        "lead": "Små-/medelstora bolag",
-        "pct": 93.1
-      }
+      "seasonal": null
     },
     {
-      "fund_id": "133428",
-      "ppm_code": "994095",
-      "name": "Fidelity Asia Pacific Opps A-Acc-EUR",
-      "tags": "Aktiefond, Asien & Australien ex Japan",
-      "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/133428",
-      "change_pct": 0.134,
+      "fund_id": "70501",
+      "ppm_code": "900894",
+      "name": "abrdn-Euro High Yield Bond A Acc EUR",
+      "tags": "Räntefond, Euro, Obligationer, Högrisk",
+      "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/70501",
+      "change_pct": 0.14,
       "direction": "up",
-      "streak": 1,
+      "streak": 8,
       "streak_dir": "up",
-      "momentum_4w": -0.553,
-      "trend": "down",
-      "hitrate_q50": 56.73,
-      "coverage_pct": 41.52,
-      "recommended": false,
-      "low_coverage": true,
-      "seasonal": {
-        "verdict": "strong",
-        "lead": "Aktiefond",
-        "pct": 68.1
-      }
-    },
-    {
-      "fund_id": "2186",
-      "ppm_code": "404236",
-      "name": "Pictet-Emerging Markets R USD",
-      "tags": "Aktiefond, Tillväxtmarknader",
-      "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/2186",
-      "change_pct": 0.115,
-      "direction": "up",
-      "streak": 1,
-      "streak_dir": "up",
-      "momentum_4w": 0.114,
+      "momentum_4w": 0.417,
       "trend": "flat",
-      "hitrate_q50": 55.73,
-      "coverage_pct": 17.71,
+      "hitrate_q50": 61.46,
+      "coverage_pct": 79.17,
+      "recommended": false,
+      "low_coverage": false,
+      "seasonal": null
+    },
+    {
+      "fund_id": "286898",
+      "ppm_code": "717900",
+      "name": "Allianz Euro High Yield Bond A EUR",
+      "tags": "Räntefond, Euro, Obligationer, Högrisk",
+      "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/286898",
+      "change_pct": 0.135,
+      "direction": "up",
+      "streak": 7,
+      "streak_dir": "up",
+      "momentum_4w": 0.348,
+      "trend": "flat",
+      "hitrate_q50": 78.81,
+      "coverage_pct": 77.48,
+      "recommended": false,
+      "low_coverage": false,
+      "seasonal": null
+    },
+    {
+      "fund_id": "1607583",
+      "ppm_code": "571399",
+      "name": "Danske Invest SICAV - Europe Small Cap A",
+      "tags": "",
+      "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/1607583",
+      "change_pct": 0.132,
+      "direction": "up",
+      "streak": 1,
+      "streak_dir": "up",
+      "momentum_4w": 1.098,
+      "trend": "up",
+      "hitrate_q50": 65.38,
+      "coverage_pct": 36.54,
       "recommended": false,
       "low_coverage": true,
-      "seasonal": {
-        "verdict": "strong",
-        "lead": "Tillväxtmarknader",
-        "pct": 70.8
-      }
+      "seasonal": null
     },
     {
       "fund_id": "333557",
@@ -1159,14 +581,10 @@
       "momentum_4w": 0.219,
       "trend": "flat",
       "hitrate_q50": 83.97,
-      "coverage_pct": 70.99,
+      "coverage_pct": 67.94,
       "recommended": false,
       "low_coverage": false,
-      "seasonal": {
-        "verdict": "mixed",
-        "lead": "Övriga",
-        "pct": 73.6
-      }
+      "seasonal": null
     },
     {
       "fund_id": "355599",
@@ -1181,14 +599,10 @@
       "momentum_4w": 0.14,
       "trend": "flat",
       "hitrate_q50": 87.4,
-      "coverage_pct": 62.99,
+      "coverage_pct": 62.2,
       "recommended": false,
       "low_coverage": false,
-      "seasonal": {
-        "verdict": "weak",
-        "lead": "Obligationer",
-        "pct": 22.2
-      }
+      "seasonal": null
     },
     {
       "fund_id": "2131",
@@ -1202,15 +616,47 @@
       "streak_dir": "up",
       "momentum_4w": 0.091,
       "trend": "flat",
-      "hitrate_q50": 90.62,
-      "coverage_pct": 36.46,
+      "hitrate_q50": 92.19,
+      "coverage_pct": 34.9,
       "recommended": false,
       "low_coverage": true,
-      "seasonal": {
-        "verdict": "weak",
-        "lead": "Obligationer",
-        "pct": 22.2
-      }
+      "seasonal": null
+    },
+    {
+      "fund_id": "492",
+      "ppm_code": "338590",
+      "name": "BGF World Gold A2 USD",
+      "tags": "Aktiefond, Branschfond, Ädelmetaller",
+      "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/492",
+      "change_pct": 0.083,
+      "direction": "up",
+      "streak": 1,
+      "streak_dir": "up",
+      "momentum_4w": 2.309,
+      "trend": "up",
+      "hitrate_q50": 47.4,
+      "coverage_pct": 22.4,
+      "recommended": false,
+      "low_coverage": true,
+      "seasonal": null
+    },
+    {
+      "fund_id": "1731",
+      "ppm_code": "677534",
+      "name": "Swedbank Robur Obligation A",
+      "tags": "Räntefond, SEK, Obligationer, Mix bolag",
+      "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/1731",
+      "change_pct": 0.071,
+      "direction": "up",
+      "streak": 2,
+      "streak_dir": "up",
+      "momentum_4w": 0.143,
+      "trend": "flat",
+      "hitrate_q50": 74.48,
+      "coverage_pct": 45.83,
+      "recommended": false,
+      "low_coverage": true,
+      "seasonal": null
     },
     {
       "fund_id": "2034",
@@ -1224,15 +670,29 @@
       "streak_dir": "up",
       "momentum_4w": 0.062,
       "trend": "flat",
-      "hitrate_q50": 84.9,
-      "coverage_pct": 39.06,
+      "hitrate_q50": 85.94,
+      "coverage_pct": 39.58,
       "recommended": false,
       "low_coverage": true,
-      "seasonal": {
-        "verdict": "weak",
-        "lead": "Obligationer",
-        "pct": 22.2
-      }
+      "seasonal": null
+    },
+    {
+      "fund_id": "2084",
+      "ppm_code": "420646",
+      "name": "Länsförsäkringar Kort räntefond",
+      "tags": "Räntefond, SEK, Obligationer, Korta",
+      "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/2084",
+      "change_pct": 0.062,
+      "direction": "up",
+      "streak": 7,
+      "streak_dir": "up",
+      "momentum_4w": 0.05,
+      "trend": "flat",
+      "hitrate_q50": 80.21,
+      "coverage_pct": 36.46,
+      "recommended": false,
+      "low_coverage": true,
+      "seasonal": null
     },
     {
       "fund_id": "2026",
@@ -1247,58 +707,28 @@
       "momentum_4w": 0.053,
       "trend": "flat",
       "hitrate_q50": 80.21,
-      "coverage_pct": 29.69,
+      "coverage_pct": 29.17,
       "recommended": false,
       "low_coverage": true,
-      "seasonal": {
-        "verdict": "weak",
-        "lead": "Korta",
-        "pct": 18.1
-      }
+      "seasonal": null
     },
     {
-      "fund_id": "2084",
-      "ppm_code": "420646",
-      "name": "Länsförsäkringar Kort räntefond",
-      "tags": "Räntefond, SEK, Obligationer, Korta",
-      "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/2084",
+      "fund_id": "121",
+      "ppm_code": "874271",
+      "name": "Pictet-Indian Equities R USD",
+      "tags": "Aktiefond, Indien",
+      "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/121",
       "change_pct": 0.062,
       "direction": "up",
-      "streak": 7,
+      "streak": 2,
       "streak_dir": "up",
-      "momentum_4w": 0.05,
-      "trend": "flat",
-      "hitrate_q50": 79.69,
-      "coverage_pct": 34.38,
+      "momentum_4w": 1.435,
+      "trend": "up",
+      "hitrate_q50": 53.65,
+      "coverage_pct": 75.52,
       "recommended": false,
-      "low_coverage": true,
-      "seasonal": {
-        "verdict": "weak",
-        "lead": "Korta",
-        "pct": 18.1
-      }
-    },
-    {
-      "fund_id": "2066",
-      "ppm_code": "134593",
-      "name": "Pareto Räntefond A",
-      "tags": "Räntefond, SEK, Obligationer, Företag",
-      "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/2066",
-      "change_pct": 0.061,
-      "direction": "up",
-      "streak": 7,
-      "streak_dir": "up",
-      "momentum_4w": 0.072,
-      "trend": "flat",
-      "hitrate_q50": 91.15,
-      "coverage_pct": 40.1,
-      "recommended": false,
-      "low_coverage": true,
-      "seasonal": {
-        "verdict": "weak",
-        "lead": "Obligationer",
-        "pct": 22.2
-      }
+      "low_coverage": false,
+      "seasonal": null
     },
     {
       "fund_id": "92827",
@@ -1313,14 +743,10 @@
       "momentum_4w": 0.054,
       "trend": "flat",
       "hitrate_q50": 73.96,
-      "coverage_pct": 40.62,
+      "coverage_pct": 39.06,
       "recommended": false,
       "low_coverage": true,
-      "seasonal": {
-        "verdict": "weak",
-        "lead": "Korta",
-        "pct": 18.1
-      }
+      "seasonal": null
     },
     {
       "fund_id": "377809",
@@ -1335,14 +761,10 @@
       "momentum_4w": 0.063,
       "trend": "flat",
       "hitrate_q50": 86.89,
-      "coverage_pct": 53.28,
+      "coverage_pct": 54.1,
       "recommended": false,
       "low_coverage": true,
-      "seasonal": {
-        "verdict": "weak",
-        "lead": "Obligationer",
-        "pct": 22.2
-      }
+      "seasonal": null
     },
     {
       "fund_id": "2052",
@@ -1357,14 +779,10 @@
       "momentum_4w": 0.05,
       "trend": "flat",
       "hitrate_q50": 78.65,
-      "coverage_pct": 19.27,
+      "coverage_pct": 21.35,
       "recommended": false,
       "low_coverage": true,
-      "seasonal": {
-        "verdict": "weak",
-        "lead": "Korta",
-        "pct": 18.1
-      }
+      "seasonal": null
     },
     {
       "fund_id": "416235",
@@ -1378,15 +796,11 @@
       "streak_dir": "up",
       "momentum_4w": 0.054,
       "trend": "flat",
-      "hitrate_q50": 75.21,
-      "coverage_pct": 57.26,
+      "hitrate_q50": 74.36,
+      "coverage_pct": 60.68,
       "recommended": false,
-      "low_coverage": true,
-      "seasonal": {
-        "verdict": "mixed",
-        "lead": "Övriga",
-        "pct": 73.6
-      }
+      "low_coverage": false,
+      "seasonal": null
     },
     {
       "fund_id": "266309",
@@ -1404,11 +818,25 @@
       "coverage_pct": 13.29,
       "recommended": false,
       "low_coverage": true,
-      "seasonal": {
-        "verdict": "strong",
-        "lead": "Tillväxtmarknader",
-        "pct": 70.8
-      }
+      "seasonal": null
+    },
+    {
+      "fund_id": "457577",
+      "ppm_code": "651679",
+      "name": "SEB Dynamisk Räntefond C SEK - Lux",
+      "tags": "Räntefond, Övriga, Obligationer",
+      "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/457577",
+      "change_pct": 0.035,
+      "direction": "up",
+      "streak": 2,
+      "streak_dir": "up",
+      "momentum_4w": 0.119,
+      "trend": "flat",
+      "hitrate_q50": 84.55,
+      "coverage_pct": 82.73,
+      "recommended": false,
+      "low_coverage": false,
+      "seasonal": null
     },
     {
       "fund_id": "2111",
@@ -1422,15 +850,11 @@
       "streak_dir": "up",
       "momentum_4w": 0.143,
       "trend": "flat",
-      "hitrate_q50": 75.0,
-      "coverage_pct": 47.92,
+      "hitrate_q50": 73.44,
+      "coverage_pct": 51.04,
       "recommended": false,
       "low_coverage": true,
-      "seasonal": {
-        "verdict": "weak",
-        "lead": "Obligationer",
-        "pct": 22.2
-      }
+      "seasonal": null
     },
     {
       "fund_id": "389820",
@@ -1444,15 +868,11 @@
       "streak_dir": "up",
       "momentum_4w": 0.073,
       "trend": "flat",
-      "hitrate_q50": 90.91,
-      "coverage_pct": 54.55,
+      "hitrate_q50": 89.26,
+      "coverage_pct": 53.72,
       "recommended": false,
       "low_coverage": true,
-      "seasonal": {
-        "verdict": "weak",
-        "lead": "Högrisk",
-        "pct": 15.3
-      }
+      "seasonal": null
     },
     {
       "fund_id": "2109",
@@ -1467,14 +887,10 @@
       "momentum_4w": 0.13,
       "trend": "flat",
       "hitrate_q50": 73.96,
-      "coverage_pct": 47.4,
+      "coverage_pct": 53.12,
       "recommended": false,
       "low_coverage": true,
-      "seasonal": {
-        "verdict": "weak",
-        "lead": "Obligationer",
-        "pct": 22.2
-      }
+      "seasonal": null
     },
     {
       "fund_id": "388595",
@@ -1488,15 +904,29 @@
       "streak_dir": "up",
       "momentum_4w": 0.053,
       "trend": "flat",
-      "hitrate_q50": 90.98,
-      "coverage_pct": 58.2,
+      "hitrate_q50": 91.8,
+      "coverage_pct": 56.56,
       "recommended": false,
       "low_coverage": true,
-      "seasonal": {
-        "verdict": "weak",
-        "lead": "Obligationer",
-        "pct": 22.2
-      }
+      "seasonal": null
+    },
+    {
+      "fund_id": "471796",
+      "ppm_code": "560599",
+      "name": "Spiltan Högräntefond",
+      "tags": "Räntefond, SEK, Obligationer, Flexibel storlek bolag, Högrisk",
+      "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/471796",
+      "change_pct": 0.014,
+      "direction": "up",
+      "streak": 4,
+      "streak_dir": "up",
+      "momentum_4w": 0.099,
+      "trend": "flat",
+      "hitrate_q50": 71.3,
+      "coverage_pct": 80.56,
+      "recommended": false,
+      "low_coverage": false,
+      "seasonal": null
     },
     {
       "fund_id": "342255",
@@ -1510,15 +940,47 @@
       "streak_dir": "up",
       "momentum_4w": 0.064,
       "trend": "flat",
-      "hitrate_q50": 84.5,
-      "coverage_pct": 55.81,
+      "hitrate_q50": 89.15,
+      "coverage_pct": 70.54,
+      "recommended": false,
+      "low_coverage": false,
+      "seasonal": null
+    },
+    {
+      "fund_id": "94867",
+      "ppm_code": "972497",
+      "name": "Spiltan Räntefond Sverige",
+      "tags": "Räntefond, SEK, Obligationer, Företag",
+      "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/94867",
+      "change_pct": 0.013,
+      "direction": "up",
+      "streak": 1,
+      "streak_dir": "up",
+      "momentum_4w": 0.033,
+      "trend": "flat",
+      "hitrate_q50": 87.43,
+      "coverage_pct": 56.0,
       "recommended": false,
       "low_coverage": true,
-      "seasonal": {
-        "verdict": "weak",
-        "lead": "Högrisk",
-        "pct": 15.3
-      }
+      "seasonal": null
+    },
+    {
+      "fund_id": "343415",
+      "ppm_code": "277491",
+      "name": "Fidelity Global High Yield A-Acc-USD",
+      "tags": "Räntefond, Globala, Obligationer, Högrisk",
+      "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/343415",
+      "change_pct": 0.013,
+      "direction": "up",
+      "streak": 3,
+      "streak_dir": "up",
+      "momentum_4w": 0.54,
+      "trend": "up",
+      "hitrate_q50": 79.84,
+      "coverage_pct": 70.54,
+      "recommended": false,
+      "low_coverage": false,
+      "seasonal": null
     },
     {
       "fund_id": "901673",
@@ -1533,36 +995,10 @@
       "momentum_4w": 0.047,
       "trend": "flat",
       "hitrate_q50": 75.0,
-      "coverage_pct": 70.0,
+      "coverage_pct": 65.0,
       "recommended": false,
       "low_coverage": false,
-      "seasonal": {
-        "verdict": "weak",
-        "lead": "Korta",
-        "pct": 18.1
-      }
-    },
-    {
-      "fund_id": "346775",
-      "ppm_code": "447086",
-      "name": "Naventi Defensiv Flex",
-      "tags": "Blandfond, SEK, Försiktig",
-      "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/346775",
-      "change_pct": 0.012,
-      "direction": "up",
-      "streak": 1,
-      "streak_dir": "up",
-      "momentum_4w": -0.047,
-      "trend": "flat",
-      "hitrate_q50": 69.53,
-      "coverage_pct": 56.25,
-      "recommended": false,
-      "low_coverage": true,
-      "seasonal": {
-        "verdict": "neutral",
-        "lead": "SEK",
-        "pct": 34.7
-      }
+      "seasonal": null
     },
     {
       "fund_id": "2079",
@@ -1576,15 +1012,11 @@
       "streak_dir": "up",
       "momentum_4w": 0.185,
       "trend": "flat",
-      "hitrate_q50": 72.4,
-      "coverage_pct": 50.52,
+      "hitrate_q50": 73.44,
+      "coverage_pct": 56.77,
       "recommended": false,
       "low_coverage": true,
-      "seasonal": {
-        "verdict": "weak",
-        "lead": "Obligationer",
-        "pct": 22.2
-      }
+      "seasonal": null
     },
     {
       "fund_id": "2802",
@@ -1598,15 +1030,11 @@
       "streak_dir": "up",
       "momentum_4w": 0.04,
       "trend": "flat",
-      "hitrate_q50": 81.25,
-      "coverage_pct": 33.33,
+      "hitrate_q50": 82.29,
+      "coverage_pct": 34.38,
       "recommended": false,
       "low_coverage": true,
-      "seasonal": {
-        "verdict": "weak",
-        "lead": "Korta",
-        "pct": 18.1
-      }
+      "seasonal": null
     },
     {
       "fund_id": "56127",
@@ -1620,37 +1048,29 @@
       "streak_dir": "up",
       "momentum_4w": 0.04,
       "trend": "flat",
-      "hitrate_q50": 79.46,
-      "coverage_pct": 39.46,
+      "hitrate_q50": 78.38,
+      "coverage_pct": 41.62,
       "recommended": false,
       "low_coverage": true,
-      "seasonal": {
-        "verdict": "weak",
-        "lead": "Korta",
-        "pct": 18.1
-      }
+      "seasonal": null
     },
     {
-      "fund_id": "471796",
-      "ppm_code": "560599",
-      "name": "Spiltan Högräntefond",
-      "tags": "Räntefond, SEK, Obligationer, Flexibel storlek bolag, Högrisk",
-      "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/471796",
+      "fund_id": "2066",
+      "ppm_code": "134593",
+      "name": "Pareto Räntefond A",
+      "tags": "Räntefond, SEK, Obligationer, Företag",
+      "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/2066",
       "change_pct": 0.007,
       "direction": "up",
-      "streak": 3,
+      "streak": 8,
       "streak_dir": "up",
-      "momentum_4w": 0.095,
+      "momentum_4w": 0.049,
       "trend": "flat",
-      "hitrate_q50": 71.3,
-      "coverage_pct": 83.33,
+      "hitrate_q50": 91.67,
+      "coverage_pct": 36.98,
       "recommended": false,
-      "low_coverage": false,
-      "seasonal": {
-        "verdict": "weak",
-        "lead": "Högrisk",
-        "pct": 15.3
-      }
+      "low_coverage": true,
+      "seasonal": null
     },
     {
       "fund_id": "2032",
@@ -1665,36 +1085,10 @@
       "momentum_4w": 0.035,
       "trend": "flat",
       "hitrate_q50": 72.92,
-      "coverage_pct": 34.9,
+      "coverage_pct": 38.02,
       "recommended": false,
       "low_coverage": true,
-      "seasonal": {
-        "verdict": "weak",
-        "lead": "Korta",
-        "pct": 18.1
-      }
-    },
-    {
-      "fund_id": "94867",
-      "ppm_code": "972497",
-      "name": "Spiltan Räntefond Sverige",
-      "tags": "Räntefond, SEK, Obligationer, Företag",
-      "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/94867",
-      "change_pct": 0.0,
-      "direction": "flat",
-      "streak": 0,
-      "streak_dir": "flat",
-      "momentum_4w": 0.044,
-      "trend": "flat",
-      "hitrate_q50": 87.43,
-      "coverage_pct": 56.0,
-      "recommended": false,
-      "low_coverage": true,
-      "seasonal": {
-        "verdict": "weak",
-        "lead": "Obligationer",
-        "pct": 22.2
-      }
+      "seasonal": null
     },
     {
       "fund_id": "2058",
@@ -1708,15 +1102,29 @@
       "streak_dir": "flat",
       "momentum_4w": 0.041,
       "trend": "flat",
-      "hitrate_q50": 76.56,
-      "coverage_pct": 44.27,
+      "hitrate_q50": 77.6,
+      "coverage_pct": 51.04,
       "recommended": false,
       "low_coverage": true,
-      "seasonal": {
-        "verdict": "weak",
-        "lead": "Korta",
-        "pct": 18.1
-      }
+      "seasonal": null
+    },
+    {
+      "fund_id": "2103",
+      "ppm_code": "496497",
+      "name": "SEB Realräntefond D SEK - Lux utd",
+      "tags": "Räntefond, SEK, Obligationer, Reala",
+      "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/2103",
+      "change_pct": 0.0,
+      "direction": "flat",
+      "streak": 0,
+      "streak_dir": "flat",
+      "momentum_4w": 0.121,
+      "trend": "flat",
+      "hitrate_q50": 67.71,
+      "coverage_pct": 52.08,
+      "recommended": false,
+      "low_coverage": true,
+      "seasonal": null
     },
     {
       "fund_id": "355598",
@@ -1731,14 +1139,10 @@
       "momentum_4w": -0.05,
       "trend": "flat",
       "hitrate_q50": 85.83,
-      "coverage_pct": 74.8,
+      "coverage_pct": 74.02,
       "recommended": false,
       "low_coverage": false,
-      "seasonal": {
-        "verdict": "weak",
-        "lead": "Högrisk",
-        "pct": 15.3
-      }
+      "seasonal": null
     },
     {
       "fund_id": "2098",
@@ -1752,15 +1156,11 @@
       "streak_dir": "down",
       "momentum_4w": 0.171,
       "trend": "flat",
-      "hitrate_q50": 70.31,
-      "coverage_pct": 49.48,
+      "hitrate_q50": 70.83,
+      "coverage_pct": 52.6,
       "recommended": false,
       "low_coverage": true,
-      "seasonal": {
-        "verdict": "weak",
-        "lead": "Obligationer",
-        "pct": 22.2
-      }
+      "seasonal": null
     },
     {
       "fund_id": "2108",
@@ -1775,14 +1175,10 @@
       "momentum_4w": 0.145,
       "trend": "flat",
       "hitrate_q50": 67.71,
-      "coverage_pct": 51.04,
+      "coverage_pct": 54.17,
       "recommended": false,
       "low_coverage": true,
-      "seasonal": {
-        "verdict": "weak",
-        "lead": "Reala",
-        "pct": 9.7
-      }
+      "seasonal": null
     },
     {
       "fund_id": "596635",
@@ -1797,14 +1193,28 @@
       "momentum_4w": 0.256,
       "trend": "flat",
       "hitrate_q50": 56.52,
-      "coverage_pct": 28.26,
+      "coverage_pct": 27.17,
       "recommended": false,
       "low_coverage": true,
-      "seasonal": {
-        "verdict": "strong",
-        "lead": "Asien ex Japan",
-        "pct": 79.2
-      }
+      "seasonal": null
+    },
+    {
+      "fund_id": "2075",
+      "ppm_code": "648964",
+      "name": "Nordea Obligationsfond icke-utd",
+      "tags": "Räntefond, SEK, Obligationer, Mix bolag",
+      "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/2075",
+      "change_pct": -0.016,
+      "direction": "down",
+      "streak": 1,
+      "streak_dir": "down",
+      "momentum_4w": 0.196,
+      "trend": "flat",
+      "hitrate_q50": 70.83,
+      "coverage_pct": 48.44,
+      "recommended": false,
+      "low_coverage": true,
+      "seasonal": null
     },
     {
       "fund_id": "490477",
@@ -1814,63 +1224,33 @@
       "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/490477",
       "change_pct": -0.024,
       "direction": "down",
+      "streak": 2,
+      "streak_dir": "down",
+      "momentum_4w": 0.059,
+      "trend": "flat",
+      "hitrate_q50": 49.06,
+      "coverage_pct": 17.92,
+      "recommended": false,
+      "low_coverage": true,
+      "seasonal": null
+    },
+    {
+      "fund_id": "397",
+      "ppm_code": "496729",
+      "name": "Franklin Technology Fund A",
+      "tags": "",
+      "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/397",
+      "change_pct": -0.031,
+      "direction": "down",
       "streak": 1,
       "streak_dir": "down",
-      "momentum_4w": 0.026,
+      "momentum_4w": 0.001,
       "trend": "flat",
-      "hitrate_q50": 45.28,
-      "coverage_pct": 16.04,
+      "hitrate_q50": 70.83,
+      "coverage_pct": 14.29,
       "recommended": false,
       "low_coverage": true,
-      "seasonal": {
-        "verdict": "weak",
-        "lead": "Högrisk",
-        "pct": 15.3
-      }
-    },
-    {
-      "fund_id": "331222",
-      "ppm_code": "615310",
-      "name": "Naventi Balanserad Flex",
-      "tags": "Blandfond, SEK, Balanserad",
-      "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/331222",
-      "change_pct": -0.034,
-      "direction": "down",
-      "streak": 2,
-      "streak_dir": "down",
-      "momentum_4w": -0.165,
-      "trend": "flat",
-      "hitrate_q50": 60.31,
-      "coverage_pct": 38.93,
-      "recommended": false,
-      "low_coverage": true,
-      "seasonal": {
-        "verdict": "neutral",
-        "lead": "Balanserad",
-        "pct": 48.6
-      }
-    },
-    {
-      "fund_id": "411236",
-      "ppm_code": "256362",
-      "name": "Skandia Nordamerika Exponering",
-      "tags": "Aktiefond, USA, Mix bolag, Index",
-      "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/411236",
-      "change_pct": -0.038,
-      "direction": "down",
-      "streak": 2,
-      "streak_dir": "down",
-      "momentum_4w": -0.224,
-      "trend": "flat",
-      "hitrate_q50": 66.95,
-      "coverage_pct": 38.14,
-      "recommended": false,
-      "low_coverage": true,
-      "seasonal": {
-        "verdict": "weak",
-        "lead": "USA",
-        "pct": 1.4
-      }
+      "seasonal": null
     },
     {
       "fund_id": "363",
@@ -1885,36 +1265,10 @@
       "momentum_4w": -0.561,
       "trend": "down",
       "hitrate_q50": 47.92,
-      "coverage_pct": 19.79,
+      "coverage_pct": 18.75,
       "recommended": false,
       "low_coverage": true,
-      "seasonal": {
-        "verdict": "neutral",
-        "lead": "Ny teknik",
-        "pct": 45.8
-      }
-    },
-    {
-      "fund_id": "492",
-      "ppm_code": "338590",
-      "name": "BGF World Gold A2 USD",
-      "tags": "Aktiefond, Branschfond, Ädelmetaller",
-      "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/492",
-      "change_pct": -0.044,
-      "direction": "down",
-      "streak": 2,
-      "streak_dir": "down",
-      "momentum_4w": 2.277,
-      "trend": "up",
-      "hitrate_q50": 47.92,
-      "coverage_pct": 19.27,
-      "recommended": false,
-      "low_coverage": true,
-      "seasonal": {
-        "verdict": "strong",
-        "lead": "Aktiefond",
-        "pct": 68.1
-      }
+      "seasonal": null
     },
     {
       "fund_id": "1040",
@@ -1928,15 +1282,11 @@
       "streak_dir": "down",
       "momentum_4w": 0.102,
       "trend": "flat",
-      "hitrate_q50": 76.04,
-      "coverage_pct": 41.67,
+      "hitrate_q50": 76.56,
+      "coverage_pct": 36.98,
       "recommended": false,
       "low_coverage": true,
-      "seasonal": {
-        "verdict": "neutral",
-        "lead": "Blandfond",
-        "pct": 51.4
-      }
+      "seasonal": null
     },
     {
       "fund_id": "164908",
@@ -1954,138 +1304,60 @@
       "coverage_pct": 63.98,
       "recommended": false,
       "low_coverage": false,
-      "seasonal": {
-        "verdict": "mixed",
-        "lead": "Övriga",
-        "pct": 73.6
-      }
+      "seasonal": null
     },
     {
-      "fund_id": "286898",
-      "ppm_code": "717900",
-      "name": "Allianz Euro High Yield Bond A EUR",
-      "tags": "Räntefond, Euro, Obligationer, Högrisk",
-      "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/286898",
-      "change_pct": -0.07,
+      "fund_id": "1674",
+      "ppm_code": "570044",
+      "name": "Evli Finland Select B",
+      "tags": "Aktiefond, Finland",
+      "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/1674",
+      "change_pct": -0.056,
       "direction": "down",
       "streak": 1,
       "streak_dir": "down",
-      "momentum_4w": 0.297,
+      "momentum_4w": -0.267,
       "trend": "flat",
-      "hitrate_q50": 67.55,
-      "coverage_pct": 71.52,
-      "recommended": false,
-      "low_coverage": false,
-      "seasonal": {
-        "verdict": "weak",
-        "lead": "Euro",
-        "pct": 6.9
-      }
-    },
-    {
-      "fund_id": "910094",
-      "ppm_code": "785907",
-      "name": "Handelsbanken Global Index (A1 SEK)",
-      "tags": "Aktiefond, Global, Mix bolag, Index",
-      "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/910094",
-      "change_pct": -0.071,
-      "direction": "down",
-      "streak": 2,
-      "streak_dir": "down",
-      "momentum_4w": -0.157,
-      "trend": "flat",
-      "hitrate_q50": 76.27,
-      "coverage_pct": 57.63,
+      "hitrate_q50": 59.38,
+      "coverage_pct": 26.04,
       "recommended": false,
       "low_coverage": true,
-      "seasonal": {
-        "verdict": "weak",
-        "lead": "Global",
-        "pct": 26.4
-      }
+      "seasonal": null
     },
     {
-      "fund_id": "1173921",
-      "ppm_code": "273839",
-      "name": "Allianz Global Equity Growth AT USD",
-      "tags": "Aktiefond, Global, Tillväxtbolag",
-      "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/1173921",
-      "change_pct": -0.093,
+      "fund_id": "1512",
+      "ppm_code": "384107",
+      "name": "Franklin US Opportunities A(acc)USD",
+      "tags": "Aktiefond, USA, Tillväxtbolag",
+      "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/1512",
+      "change_pct": -0.18,
       "direction": "down",
       "streak": 1,
       "streak_dir": "down",
-      "momentum_4w": -0.031,
+      "momentum_4w": 0.274,
       "trend": "flat",
-      "hitrate_q50": 80.95,
-      "coverage_pct": 54.76,
+      "hitrate_q50": 50.0,
+      "coverage_pct": 26.04,
       "recommended": false,
       "low_coverage": true,
-      "seasonal": {
-        "verdict": "weak",
-        "lead": "Global",
-        "pct": 26.4
-      }
+      "seasonal": null
     },
     {
-      "fund_id": "1023",
-      "ppm_code": "427310",
-      "name": "SPP Generation 50-tal",
-      "tags": "Blandfond, Generation 2021-2025",
-      "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/1023",
-      "change_pct": -0.131,
+      "fund_id": "212549",
+      "ppm_code": "460899",
+      "name": "Templeton Global Bond A(acc)SEK-H1",
+      "tags": "Räntefond, Övriga, Obligationer",
+      "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/212549",
+      "change_pct": -0.202,
       "direction": "down",
-      "streak": 2,
+      "streak": 3,
       "streak_dir": "down",
-      "momentum_4w": 0.077,
+      "momentum_4w": -0.048,
       "trend": "flat",
-      "hitrate_q50": 76.56,
-      "coverage_pct": 38.54,
+      "hitrate_q50": 61.84,
+      "coverage_pct": 38.82,
       "recommended": false,
       "low_coverage": true,
-      "seasonal": {
-        "verdict": "neutral",
-        "lead": "Blandfond",
-        "pct": 51.4
-      }
-    },
-    {
-      "fund_id": "331224",
-      "ppm_code": "727057",
-      "name": "Naventi Offensiv Flex",
-      "tags": "Blandfond, SEK, Aggressiv",
-      "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/331224",
-      "change_pct": -0.132,
-      "direction": "down",
-      "streak": 2,
-      "streak_dir": "down",
-      "momentum_4w": -0.357,
-      "trend": "flat",
-      "hitrate_q50": 60.31,
-      "coverage_pct": 32.06,
-      "recommended": false,
-      "low_coverage": true,
-      "seasonal": {
-        "verdict": "neutral",
-        "lead": "SEK",
-        "pct": 34.7
-      }
-    },
-    {
-      "fund_id": "685395",
-      "ppm_code": "",
-      "name": "ISIN SE0008092290",
-      "tags": "",
-      "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/685395",
-      "change_pct": -0.157,
-      "direction": "down",
-      "streak": 1,
-      "streak_dir": "down",
-      "momentum_4w": -0.119,
-      "trend": "flat",
-      "hitrate_q50": 88.75,
-      "coverage_pct": 60.0,
-      "recommended": false,
-      "low_coverage": false,
       "seasonal": null
     },
     {
@@ -2100,37 +1372,29 @@
       "streak_dir": "down",
       "momentum_4w": 0.508,
       "trend": "up",
-      "hitrate_q50": 66.67,
-      "coverage_pct": 32.29,
+      "hitrate_q50": 67.19,
+      "coverage_pct": 30.73,
       "recommended": false,
       "low_coverage": true,
-      "seasonal": {
-        "verdict": "strong",
-        "lead": "Små-/medelstora bolag",
-        "pct": 93.1
-      }
+      "seasonal": null
     },
     {
-      "fund_id": "2240",
-      "ppm_code": "123679",
-      "name": "Handelsbanken Global Tema (A1 SEK)",
-      "tags": "Aktiefond, Global, Tillväxtbolag",
-      "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/2240",
-      "change_pct": -0.21,
+      "fund_id": "26767",
+      "ppm_code": "653097",
+      "name": "Nordea Kinafond",
+      "tags": "Aktiefond, Kina",
+      "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/26767",
+      "change_pct": -0.234,
       "direction": "down",
-      "streak": 2,
+      "streak": 1,
       "streak_dir": "down",
-      "momentum_4w": -0.329,
-      "trend": "flat",
-      "hitrate_q50": 56.77,
-      "coverage_pct": 33.33,
+      "momentum_4w": 0.934,
+      "trend": "up",
+      "hitrate_q50": 56.25,
+      "coverage_pct": 27.08,
       "recommended": false,
       "low_coverage": true,
-      "seasonal": {
-        "verdict": "weak",
-        "lead": "Global",
-        "pct": 26.4
-      }
+      "seasonal": null
     },
     {
       "fund_id": "487076",
@@ -2148,11 +1412,7 @@
       "coverage_pct": 30.19,
       "recommended": false,
       "low_coverage": true,
-      "seasonal": {
-        "verdict": "strong",
-        "lead": "Tillväxtmarknader",
-        "pct": 70.8
-      }
+      "seasonal": null
     },
     {
       "fund_id": "364",
@@ -2167,14 +1427,10 @@
       "momentum_4w": -0.259,
       "trend": "flat",
       "hitrate_q50": 51.04,
-      "coverage_pct": 20.31,
+      "coverage_pct": 19.79,
       "recommended": false,
       "low_coverage": true,
-      "seasonal": {
-        "verdict": "neutral",
-        "lead": "Ny teknik",
-        "pct": 45.8
-      }
+      "seasonal": null
     },
     {
       "fund_id": "209089",
@@ -2188,8 +1444,26 @@
       "streak_dir": "down",
       "momentum_4w": 0.289,
       "trend": "flat",
-      "hitrate_q50": 71.51,
-      "coverage_pct": 28.49,
+      "hitrate_q50": 73.26,
+      "coverage_pct": 26.74,
+      "recommended": false,
+      "low_coverage": true,
+      "seasonal": null
+    },
+    {
+      "fund_id": "288001",
+      "ppm_code": "",
+      "name": "ISIN LU0293315296",
+      "tags": "",
+      "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/288001",
+      "change_pct": -0.301,
+      "direction": "down",
+      "streak": 2,
+      "streak_dir": "down",
+      "momentum_4w": 0.774,
+      "trend": "up",
+      "hitrate_q50": 60.0,
+      "coverage_pct": 35.79,
       "recommended": false,
       "low_coverage": true,
       "seasonal": null
@@ -2206,52 +1480,26 @@
       "streak_dir": "down",
       "momentum_4w": -0.215,
       "trend": "flat",
-      "hitrate_q50": 51.04,
+      "hitrate_q50": 50.0,
       "coverage_pct": 23.96,
       "recommended": false,
       "low_coverage": true,
-      "seasonal": {
-        "verdict": "neutral",
-        "lead": "Ny teknik",
-        "pct": 45.8
-      }
+      "seasonal": null
     },
     {
-      "fund_id": "212549",
-      "ppm_code": "460899",
-      "name": "Templeton Global Bond A(acc)SEK-H1",
-      "tags": "Räntefond, Övriga, Obligationer",
-      "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/212549",
-      "change_pct": -0.302,
+      "fund_id": "1023",
+      "ppm_code": "427310",
+      "name": "SPP Generation 50-tal",
+      "tags": "Blandfond, Generation 2021-2025",
+      "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/1023",
+      "change_pct": -0.311,
       "direction": "down",
-      "streak": 2,
+      "streak": 3,
       "streak_dir": "down",
-      "momentum_4w": -0.198,
+      "momentum_4w": 0.023,
       "trend": "flat",
-      "hitrate_q50": 60.93,
-      "coverage_pct": 40.4,
-      "recommended": false,
-      "low_coverage": true,
-      "seasonal": {
-        "verdict": "mixed",
-        "lead": "Övriga",
-        "pct": 73.6
-      }
-    },
-    {
-      "fund_id": "1607583",
-      "ppm_code": "571399",
-      "name": "Danske Invest SICAV - Europe Small Cap A",
-      "tags": "",
-      "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/1607583",
-      "change_pct": -0.305,
-      "direction": "down",
-      "streak": 1,
-      "streak_dir": "down",
-      "momentum_4w": 0.409,
-      "trend": "flat",
-      "hitrate_q50": 65.38,
-      "coverage_pct": 36.54,
+      "hitrate_q50": 76.56,
+      "coverage_pct": 38.54,
       "recommended": false,
       "low_coverage": true,
       "seasonal": null
@@ -2268,15 +1516,29 @@
       "streak_dir": "down",
       "momentum_4w": 0.134,
       "trend": "flat",
-      "hitrate_q50": 82.18,
-      "coverage_pct": 58.42,
+      "hitrate_q50": 89.11,
+      "coverage_pct": 68.32,
+      "recommended": false,
+      "low_coverage": false,
+      "seasonal": null
+    },
+    {
+      "fund_id": "73",
+      "ppm_code": "233585",
+      "name": "JPM China A (dist) USD",
+      "tags": "Aktiefond, Kina",
+      "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/73",
+      "change_pct": -0.331,
+      "direction": "down",
+      "streak": 1,
+      "streak_dir": "down",
+      "momentum_4w": 1.282,
+      "trend": "up",
+      "hitrate_q50": 54.69,
+      "coverage_pct": 33.33,
       "recommended": false,
       "low_coverage": true,
-      "seasonal": {
-        "verdict": "strong",
-        "lead": "Tillväxtmarknader",
-        "pct": 70.8
-      }
+      "seasonal": null
     },
     {
       "fund_id": "1681",
@@ -2291,14 +1553,10 @@
       "momentum_4w": 0.154,
       "trend": "flat",
       "hitrate_q50": 67.19,
-      "coverage_pct": 22.92,
+      "coverage_pct": 23.44,
       "recommended": false,
       "low_coverage": true,
-      "seasonal": {
-        "verdict": "strong",
-        "lead": "Små-/medelstora bolag",
-        "pct": 93.1
-      }
+      "seasonal": null
     },
     {
       "fund_id": "192",
@@ -2312,15 +1570,29 @@
       "streak_dir": "down",
       "momentum_4w": 0.192,
       "trend": "flat",
-      "hitrate_q50": 75.52,
-      "coverage_pct": 38.02,
+      "hitrate_q50": 82.29,
+      "coverage_pct": 71.88,
+      "recommended": false,
+      "low_coverage": false,
+      "seasonal": null
+    },
+    {
+      "fund_id": "346775",
+      "ppm_code": "447086",
+      "name": "Naventi Defensiv Flex",
+      "tags": "Blandfond, SEK, Försiktig",
+      "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/346775",
+      "change_pct": -0.352,
+      "direction": "down",
+      "streak": 1,
+      "streak_dir": "down",
+      "momentum_4w": 0.043,
+      "trend": "flat",
+      "hitrate_q50": 66.67,
+      "coverage_pct": 56.59,
       "recommended": false,
       "low_coverage": true,
-      "seasonal": {
-        "verdict": "neutral",
-        "lead": "SEK",
-        "pct": 34.7
-      }
+      "seasonal": null
     },
     {
       "fund_id": "2338",
@@ -2334,59 +1606,29 @@
       "streak_dir": "down",
       "momentum_4w": -0.698,
       "trend": "down",
-      "hitrate_q50": 56.77,
-      "coverage_pct": 31.77,
+      "hitrate_q50": 52.08,
+      "coverage_pct": 28.12,
       "recommended": false,
       "low_coverage": true,
-      "seasonal": {
-        "verdict": "neutral",
-        "lead": "Ny teknik",
-        "pct": 45.8
-      }
+      "seasonal": null
     },
     {
-      "fund_id": "429935",
-      "ppm_code": "545426",
-      "name": "Skandia Global Exponering A",
-      "tags": "Aktiefond, Global, Mix bolag, Index",
-      "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/429935",
-      "change_pct": -0.364,
-      "direction": "down",
-      "streak": 2,
-      "streak_dir": "down",
-      "momentum_4w": -0.244,
-      "trend": "flat",
-      "hitrate_q50": 49.12,
-      "coverage_pct": 34.21,
-      "recommended": false,
-      "low_coverage": true,
-      "seasonal": {
-        "verdict": "weak",
-        "lead": "Global",
-        "pct": 26.4
-      }
-    },
-    {
-      "fund_id": "1996",
-      "ppm_code": "152181",
-      "name": "Spiltan Småbolagsfond",
-      "tags": "Aktiefond, Sverige, Små-/medelstora bolag",
-      "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/1996",
-      "change_pct": -0.371,
+      "fund_id": "1339",
+      "ppm_code": "159442",
+      "name": "BGF Japan Small & MidCap Opps A2",
+      "tags": "Aktiefond, Japan, Små-/medelstora bolag",
+      "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/1339",
+      "change_pct": -0.359,
       "direction": "down",
       "streak": 1,
       "streak_dir": "down",
-      "momentum_4w": 0.076,
-      "trend": "flat",
-      "hitrate_q50": 66.15,
-      "coverage_pct": 29.69,
+      "momentum_4w": 0.836,
+      "trend": "up",
+      "hitrate_q50": 57.59,
+      "coverage_pct": 26.7,
       "recommended": false,
       "low_coverage": true,
-      "seasonal": {
-        "verdict": "strong",
-        "lead": "Små-/medelstora bolag",
-        "pct": 93.1
-      }
+      "seasonal": null
     },
     {
       "fund_id": "291",
@@ -2400,37 +1642,11 @@
       "streak_dir": "down",
       "momentum_4w": 0.095,
       "trend": "flat",
-      "hitrate_q50": 72.4,
-      "coverage_pct": 46.35,
+      "hitrate_q50": 73.44,
+      "coverage_pct": 45.31,
       "recommended": false,
       "low_coverage": true,
-      "seasonal": {
-        "verdict": "neutral",
-        "lead": "Flexibel storlek bolag",
-        "pct": 54.2
-      }
-    },
-    {
-      "fund_id": "415690",
-      "ppm_code": "861104",
-      "name": "Lannebo Mixfond Offensiv",
-      "tags": "Blandfond, SEK, Flexibel storlek bolag",
-      "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/415690",
-      "change_pct": -0.401,
-      "direction": "down",
-      "streak": 1,
-      "streak_dir": "down",
-      "momentum_4w": 0.057,
-      "trend": "flat",
-      "hitrate_q50": 83.5,
-      "coverage_pct": 70.87,
-      "recommended": false,
-      "low_coverage": false,
-      "seasonal": {
-        "verdict": "neutral",
-        "lead": "Flexibel storlek bolag",
-        "pct": 54.2
-      }
+      "seasonal": null
     },
     {
       "fund_id": "936",
@@ -2444,30 +1660,8 @@
       "streak_dir": "down",
       "momentum_4w": 0.137,
       "trend": "flat",
-      "hitrate_q50": 73.96,
-      "coverage_pct": 50.0,
-      "recommended": false,
-      "low_coverage": true,
-      "seasonal": {
-        "verdict": "strong",
-        "lead": "Europa",
-        "pct": 81.9
-      }
-    },
-    {
-      "fund_id": "2011",
-      "ppm_code": "",
-      "name": "ISIN SE0000837239",
-      "tags": "",
-      "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/2011",
-      "change_pct": -0.436,
-      "direction": "down",
-      "streak": 1,
-      "streak_dir": "down",
-      "momentum_4w": 0.439,
-      "trend": "flat",
-      "hitrate_q50": 66.14,
-      "coverage_pct": 30.69,
+      "hitrate_q50": 71.88,
+      "coverage_pct": 48.44,
       "recommended": false,
       "low_coverage": true,
       "seasonal": null
@@ -2484,15 +1678,11 @@
       "streak_dir": "down",
       "momentum_4w": 0.421,
       "trend": "flat",
-      "hitrate_q50": 76.12,
-      "coverage_pct": 44.78,
+      "hitrate_q50": 62.69,
+      "coverage_pct": 51.49,
       "recommended": false,
       "low_coverage": true,
-      "seasonal": {
-        "verdict": "weak",
-        "lead": "Global",
-        "pct": 26.4
-      }
+      "seasonal": null
     },
     {
       "fund_id": "375216",
@@ -2506,187 +1696,29 @@
       "streak_dir": "down",
       "momentum_4w": 0.373,
       "trend": "flat",
-      "hitrate_q50": 76.42,
-      "coverage_pct": 43.09,
-      "recommended": false,
-      "low_coverage": true,
-      "seasonal": {
-        "verdict": "weak",
-        "lead": "Global",
-        "pct": 26.4
-      }
-    },
-    {
-      "fund_id": "2254",
-      "ppm_code": "698952",
-      "name": "SEB Global Aktiefond A",
-      "tags": "Aktiefond, Global, Mix bolag",
-      "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/2254",
-      "change_pct": -0.463,
-      "direction": "down",
-      "streak": 1,
-      "streak_dir": "down",
-      "momentum_4w": -0.104,
-      "trend": "flat",
-      "hitrate_q50": 57.29,
-      "coverage_pct": 32.29,
-      "recommended": false,
-      "low_coverage": true,
-      "seasonal": {
-        "verdict": "weak",
-        "lead": "Global",
-        "pct": 26.4
-      }
-    },
-    {
-      "fund_id": "1339",
-      "ppm_code": "159442",
-      "name": "BGF Japan Small & MidCap Opps A2",
-      "tags": "Aktiefond, Japan, Små-/medelstora bolag",
-      "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/1339",
-      "change_pct": -0.485,
-      "direction": "down",
-      "streak": 1,
-      "streak_dir": "down",
-      "momentum_4w": 0.805,
-      "trend": "up",
-      "hitrate_q50": 57.59,
-      "coverage_pct": 24.61,
-      "recommended": false,
-      "low_coverage": true,
-      "seasonal": {
-        "verdict": "strong",
-        "lead": "Små-/medelstora bolag",
-        "pct": 93.1
-      }
-    },
-    {
-      "fund_id": "288001",
-      "ppm_code": "",
-      "name": "ISIN LU0293315296",
-      "tags": "",
-      "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/288001",
-      "change_pct": -0.505,
-      "direction": "down",
-      "streak": 2,
-      "streak_dir": "down",
-      "momentum_4w": 0.723,
-      "trend": "up",
-      "hitrate_q50": 56.32,
-      "coverage_pct": 36.32,
+      "hitrate_q50": 74.8,
+      "coverage_pct": 43.9,
       "recommended": false,
       "low_coverage": true,
       "seasonal": null
     },
     {
-      "fund_id": "2187",
-      "ppm_code": "425067",
-      "name": "Templeton Emerging Markets A(acc)USD",
-      "tags": "Aktiefond, Tillväxtmarknader",
-      "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/2187",
-      "change_pct": -0.549,
+      "fund_id": "1376",
+      "ppm_code": "661066",
+      "name": "BGF Latin American A2",
+      "tags": "Aktiefond, Latinamerika",
+      "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/1376",
+      "change_pct": -0.484,
       "direction": "down",
-      "streak": 2,
+      "streak": 3,
       "streak_dir": "down",
-      "momentum_4w": 0.463,
-      "trend": "flat",
-      "hitrate_q50": 57.29,
-      "coverage_pct": 14.06,
+      "momentum_4w": 0.529,
+      "trend": "up",
+      "hitrate_q50": 58.85,
+      "coverage_pct": 22.92,
       "recommended": false,
       "low_coverage": true,
-      "seasonal": {
-        "verdict": "strong",
-        "lead": "Tillväxtmarknader",
-        "pct": 70.8
-      }
-    },
-    {
-      "fund_id": "1886",
-      "ppm_code": "301580",
-      "name": "SEB Aktiesparfond",
-      "tags": "Aktiefond, Global & Sverige",
-      "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/1886",
-      "change_pct": -0.552,
-      "direction": "down",
-      "streak": 1,
-      "streak_dir": "down",
-      "momentum_4w": -0.072,
-      "trend": "flat",
-      "hitrate_q50": 54.69,
-      "coverage_pct": 26.04,
-      "recommended": false,
-      "low_coverage": true,
-      "seasonal": {
-        "verdict": "strong",
-        "lead": "Global & Sverige",
-        "pct": 76.4
-      }
-    },
-    {
-      "fund_id": "236",
-      "ppm_code": "599795",
-      "name": "Länsförsäkringar Mix Vision A",
-      "tags": "Blandfond, SEK, Balanserad",
-      "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/236",
-      "change_pct": -0.578,
-      "direction": "down",
-      "streak": 2,
-      "streak_dir": "down",
-      "momentum_4w": 0.022,
-      "trend": "flat",
-      "hitrate_q50": 56.25,
-      "coverage_pct": 30.21,
-      "recommended": false,
-      "low_coverage": true,
-      "seasonal": {
-        "verdict": "neutral",
-        "lead": "Balanserad",
-        "pct": 48.6
-      }
-    },
-    {
-      "fund_id": "1022",
-      "ppm_code": "463141",
-      "name": "SPP Generation 60-tal",
-      "tags": "Blandfond, Generation 2031-2035",
-      "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/1022",
-      "change_pct": -0.607,
-      "direction": "down",
-      "streak": 2,
-      "streak_dir": "down",
-      "momentum_4w": -0.069,
-      "trend": "flat",
-      "hitrate_q50": 56.77,
-      "coverage_pct": 28.12,
-      "recommended": false,
-      "low_coverage": true,
-      "seasonal": {
-        "verdict": "neutral",
-        "lead": "Blandfond",
-        "pct": 51.4
-      }
-    },
-    {
-      "fund_id": "1651",
-      "ppm_code": "484923",
-      "name": "SEB Nordenfond",
-      "tags": "Aktiefond, Norden",
-      "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/1651",
-      "change_pct": -0.622,
-      "direction": "down",
-      "streak": 1,
-      "streak_dir": "down",
-      "momentum_4w": -0.229,
-      "trend": "flat",
-      "hitrate_q50": 75.52,
-      "coverage_pct": 53.65,
-      "recommended": false,
-      "low_coverage": true,
-      "seasonal": {
-        "verdict": "strong",
-        "lead": "Norden",
-        "pct": 87.5
-      }
+      "seasonal": null
     },
     {
       "fund_id": "547",
@@ -2694,43 +1726,17 @@
       "name": "BGF Sustainable Energy A2",
       "tags": "Aktiefond, Branschfond, Ny energi",
       "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/547",
-      "change_pct": -0.633,
+      "change_pct": -0.507,
       "direction": "down",
       "streak": 2,
       "streak_dir": "down",
-      "momentum_4w": -0.042,
+      "momentum_4w": -0.011,
       "trend": "flat",
-      "hitrate_q50": 52.08,
-      "coverage_pct": 52.6,
+      "hitrate_q50": 70.83,
+      "coverage_pct": 54.69,
       "recommended": false,
       "low_coverage": true,
-      "seasonal": {
-        "verdict": "neutral",
-        "lead": "Ny energi",
-        "pct": 65.3
-      }
-    },
-    {
-      "fund_id": "1324",
-      "ppm_code": "910109",
-      "name": "Pictet-Japanese Equity Opps R JPY",
-      "tags": "Aktiefond, Japan, Mix bolag",
-      "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/1324",
-      "change_pct": -0.635,
-      "direction": "down",
-      "streak": 3,
-      "streak_dir": "down",
-      "momentum_4w": 1.149,
-      "trend": "up",
-      "hitrate_q50": 56.25,
-      "coverage_pct": 21.35,
-      "recommended": false,
-      "low_coverage": true,
-      "seasonal": {
-        "verdict": "weak",
-        "lead": "Mix bolag",
-        "pct": 31.9
-      }
+      "seasonal": null
     },
     {
       "fund_id": "2821",
@@ -2738,21 +1744,125 @@
       "name": "BGF World Mining A2",
       "tags": "Aktiefond, Branschfond, Råvaror",
       "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/2821",
-      "change_pct": -0.636,
+      "change_pct": -0.51,
       "direction": "down",
       "streak": 2,
       "streak_dir": "down",
-      "momentum_4w": 0.894,
+      "momentum_4w": 0.925,
       "trend": "up",
-      "hitrate_q50": 58.85,
-      "coverage_pct": 15.1,
+      "hitrate_q50": 58.33,
+      "coverage_pct": 13.54,
       "recommended": false,
       "low_coverage": true,
-      "seasonal": {
-        "verdict": "strong",
-        "lead": "Råvaror",
-        "pct": 84.7
-      }
+      "seasonal": null
+    },
+    {
+      "fund_id": "1324",
+      "ppm_code": "910109",
+      "name": "Pictet-Japanese Equity Opps R JPY",
+      "tags": "Aktiefond, Japan, Mix bolag",
+      "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/1324",
+      "change_pct": -0.534,
+      "direction": "down",
+      "streak": 3,
+      "streak_dir": "down",
+      "momentum_4w": 1.174,
+      "trend": "up",
+      "hitrate_q50": 55.73,
+      "coverage_pct": 39.58,
+      "recommended": false,
+      "low_coverage": true,
+      "seasonal": null
+    },
+    {
+      "fund_id": "286894",
+      "ppm_code": "753731",
+      "name": "Allianz China Equity A USD",
+      "tags": "Aktiefond, Kina",
+      "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/286894",
+      "change_pct": -0.558,
+      "direction": "down",
+      "streak": 1,
+      "streak_dir": "down",
+      "momentum_4w": 0.805,
+      "trend": "up",
+      "hitrate_q50": 64.24,
+      "coverage_pct": 43.64,
+      "recommended": false,
+      "low_coverage": true,
+      "seasonal": null
+    },
+    {
+      "fund_id": "473",
+      "ppm_code": "229922",
+      "name": "SEB Läkemedelsfond",
+      "tags": "Aktiefond, Branschfond, Läkemedel",
+      "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/473",
+      "change_pct": -0.57,
+      "direction": "down",
+      "streak": 2,
+      "streak_dir": "down",
+      "momentum_4w": 0.955,
+      "trend": "up",
+      "hitrate_q50": 61.46,
+      "coverage_pct": 47.92,
+      "recommended": false,
+      "low_coverage": true,
+      "seasonal": null
+    },
+    {
+      "fund_id": "909774",
+      "ppm_code": "878694",
+      "name": "Allianz Global Water AT EUR",
+      "tags": "Aktiefond, Branschfond, Vattenresurser",
+      "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/909774",
+      "change_pct": -0.604,
+      "direction": "down",
+      "streak": 2,
+      "streak_dir": "down",
+      "momentum_4w": 0.783,
+      "trend": "up",
+      "hitrate_q50": 70.0,
+      "coverage_pct": 53.33,
+      "recommended": false,
+      "low_coverage": true,
+      "seasonal": null
+    },
+    {
+      "fund_id": "118",
+      "ppm_code": "882126",
+      "name": "Pictet-China Equities R USD",
+      "tags": "Aktiefond, Kina",
+      "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/118",
+      "change_pct": -0.612,
+      "direction": "down",
+      "streak": 1,
+      "streak_dir": "down",
+      "momentum_4w": 0.498,
+      "trend": "flat",
+      "hitrate_q50": 53.44,
+      "coverage_pct": 35.45,
+      "recommended": false,
+      "low_coverage": true,
+      "seasonal": null
+    },
+    {
+      "fund_id": "2439",
+      "ppm_code": "302760",
+      "name": "BGF Global Allocation A2",
+      "tags": "Blandfond, Dollar, Balanserad",
+      "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/2439",
+      "change_pct": -0.638,
+      "direction": "down",
+      "streak": 1,
+      "streak_dir": "down",
+      "momentum_4w": 0.489,
+      "trend": "flat",
+      "hitrate_q50": 48.96,
+      "coverage_pct": 24.48,
+      "recommended": false,
+      "low_coverage": true,
+      "seasonal": null
     },
     {
       "fund_id": "1509086",
@@ -2767,14 +1877,10 @@
       "momentum_4w": -0.486,
       "trend": "flat",
       "hitrate_q50": 82.35,
-      "coverage_pct": 64.71,
+      "coverage_pct": 58.82,
       "recommended": false,
-      "low_coverage": false,
-      "seasonal": {
-        "verdict": "neutral",
-        "lead": "Ny teknik",
-        "pct": 45.8
-      }
+      "low_coverage": true,
+      "seasonal": null
     },
     {
       "fund_id": "464",
@@ -2789,36 +1895,28 @@
       "momentum_4w": 0.872,
       "trend": "up",
       "hitrate_q50": 53.12,
-      "coverage_pct": 38.54,
+      "coverage_pct": 39.58,
       "recommended": false,
       "low_coverage": true,
-      "seasonal": {
-        "verdict": "weak",
-        "lead": "Läkemedel",
-        "pct": 12.5
-      }
+      "seasonal": null
     },
     {
-      "fund_id": "286894",
-      "ppm_code": "753731",
-      "name": "Allianz China Equity A USD",
+      "fund_id": "186308",
+      "ppm_code": "391896",
+      "name": "BGF China A2",
       "tags": "Aktiefond, Kina",
-      "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/286894",
-      "change_pct": -0.684,
+      "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/186308",
+      "change_pct": -0.695,
       "direction": "down",
       "streak": 1,
       "streak_dir": "down",
-      "momentum_4w": 0.773,
-      "trend": "up",
-      "hitrate_q50": 72.12,
-      "coverage_pct": 40.0,
+      "momentum_4w": 0.039,
+      "trend": "flat",
+      "hitrate_q50": 54.17,
+      "coverage_pct": 44.64,
       "recommended": false,
       "low_coverage": true,
-      "seasonal": {
-        "verdict": "neutral",
-        "lead": "Kina",
-        "pct": 62.5
-      }
+      "seasonal": null
     },
     {
       "fund_id": "1263",
@@ -2832,15 +1930,11 @@
       "streak_dir": "down",
       "momentum_4w": 1.052,
       "trend": "up",
-      "hitrate_q50": 61.98,
-      "coverage_pct": 21.35,
+      "hitrate_q50": 62.5,
+      "coverage_pct": 33.85,
       "recommended": false,
       "low_coverage": true,
-      "seasonal": {
-        "verdict": "weak",
-        "lead": "Mix bolag",
-        "pct": 31.9
-      }
+      "seasonal": null
     },
     {
       "fund_id": "364655",
@@ -2854,15 +1948,11 @@
       "streak_dir": "down",
       "momentum_4w": -0.011,
       "trend": "flat",
-      "hitrate_q50": 57.14,
-      "coverage_pct": 25.4,
+      "hitrate_q50": 50.0,
+      "coverage_pct": 18.25,
       "recommended": false,
       "low_coverage": true,
-      "seasonal": {
-        "verdict": "strong",
-        "lead": "Tillväxtmarknader",
-        "pct": 70.8
-      }
+      "seasonal": null
     },
     {
       "fund_id": "74107",
@@ -2876,15 +1966,11 @@
       "streak_dir": "down",
       "momentum_4w": 0.071,
       "trend": "flat",
-      "hitrate_q50": 69.27,
-      "coverage_pct": 45.83,
+      "hitrate_q50": 69.79,
+      "coverage_pct": 43.23,
       "recommended": false,
       "low_coverage": true,
-      "seasonal": {
-        "verdict": "strong",
-        "lead": "Norge",
-        "pct": 98.6
-      }
+      "seasonal": null
     },
     {
       "fund_id": "210",
@@ -2898,37 +1984,47 @@
       "streak_dir": "down",
       "momentum_4w": 0.209,
       "trend": "flat",
-      "hitrate_q50": 55.73,
-      "coverage_pct": 36.46,
+      "hitrate_q50": 58.85,
+      "coverage_pct": 43.75,
       "recommended": false,
       "low_coverage": true,
-      "seasonal": {
-        "verdict": "neutral",
-        "lead": "Balanserad",
-        "pct": 48.6
-      }
+      "seasonal": null
     },
     {
-      "fund_id": "229",
-      "ppm_code": "357483",
-      "name": "Carnegie Strategifond A",
+      "fund_id": "331222",
+      "ppm_code": "615310",
+      "name": "Naventi Balanserad Flex",
       "tags": "Blandfond, SEK, Balanserad",
-      "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/229",
-      "change_pct": -0.726,
+      "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/331222",
+      "change_pct": -0.736,
+      "direction": "down",
+      "streak": 3,
+      "streak_dir": "down",
+      "momentum_4w": 0.006,
+      "trend": "flat",
+      "hitrate_q50": 59.54,
+      "coverage_pct": 39.69,
+      "recommended": false,
+      "low_coverage": true,
+      "seasonal": null
+    },
+    {
+      "fund_id": "2983",
+      "ppm_code": "688986",
+      "name": "Pictet-Longevity R USD",
+      "tags": "Aktiefond, Branschfond, Läkemedel",
+      "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/2983",
+      "change_pct": -0.756,
       "direction": "down",
       "streak": 2,
       "streak_dir": "down",
-      "momentum_4w": 0.209,
+      "momentum_4w": 0.378,
       "trend": "flat",
-      "hitrate_q50": 72.4,
-      "coverage_pct": 56.77,
+      "hitrate_q50": 67.19,
+      "coverage_pct": 81.25,
       "recommended": false,
-      "low_coverage": true,
-      "seasonal": {
-        "verdict": "neutral",
-        "lead": "Balanserad",
-        "pct": 48.6
-      }
+      "low_coverage": false,
+      "seasonal": null
     },
     {
       "fund_id": "247",
@@ -2942,15 +2038,47 @@
       "streak_dir": "down",
       "momentum_4w": -0.129,
       "trend": "flat",
-      "hitrate_q50": 49.48,
+      "hitrate_q50": 48.96,
       "coverage_pct": 23.44,
       "recommended": false,
       "low_coverage": true,
-      "seasonal": {
-        "verdict": "neutral",
-        "lead": "SEK",
-        "pct": 34.7
-      }
+      "seasonal": null
+    },
+    {
+      "fund_id": "799913",
+      "ppm_code": "549552",
+      "name": "Handelsbanken Global Småb Index (A1 SEK)",
+      "tags": "Aktiefond, Global, Små-/medelstora bolag, Index",
+      "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/799913",
+      "change_pct": -0.768,
+      "direction": "down",
+      "streak": 2,
+      "streak_dir": "down",
+      "momentum_4w": 0.744,
+      "trend": "up",
+      "hitrate_q50": 67.14,
+      "coverage_pct": 71.43,
+      "recommended": false,
+      "low_coverage": false,
+      "seasonal": null
+    },
+    {
+      "fund_id": "685395",
+      "ppm_code": "",
+      "name": "ISIN SE0008092290",
+      "tags": "",
+      "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/685395",
+      "change_pct": -0.785,
+      "direction": "down",
+      "streak": 2,
+      "streak_dir": "down",
+      "momentum_4w": 0.309,
+      "trend": "flat",
+      "hitrate_q50": 82.5,
+      "coverage_pct": 63.75,
+      "recommended": false,
+      "low_coverage": false,
+      "seasonal": null
     },
     {
       "fund_id": "1506920",
@@ -2968,11 +2096,7 @@
       "coverage_pct": 70.49,
       "recommended": false,
       "low_coverage": false,
-      "seasonal": {
-        "verdict": "weak",
-        "lead": "Läkemedel",
-        "pct": 12.5
-      }
+      "seasonal": null
     },
     {
       "fund_id": "2164",
@@ -2986,15 +2110,11 @@
       "streak_dir": "down",
       "momentum_4w": 0.274,
       "trend": "flat",
-      "hitrate_q50": 53.12,
+      "hitrate_q50": 35.94,
       "coverage_pct": 14.58,
       "recommended": false,
       "low_coverage": true,
-      "seasonal": {
-        "verdict": "strong",
-        "lead": "Tillväxtmarknader",
-        "pct": 70.8
-      }
+      "seasonal": null
     },
     {
       "fund_id": "476838",
@@ -3009,80 +2129,82 @@
       "momentum_4w": -0.207,
       "trend": "flat",
       "hitrate_q50": 60.75,
-      "coverage_pct": 65.42,
+      "coverage_pct": 62.62,
       "recommended": false,
       "low_coverage": false,
-      "seasonal": {
-        "verdict": "neutral",
-        "lead": "Balanserad",
-        "pct": 48.6
-      }
+      "seasonal": null
     },
     {
-      "fund_id": "1983",
-      "ppm_code": "495482",
-      "name": "SEB Sverigefond",
-      "tags": "Aktiefond, Sverige",
-      "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/1983",
-      "change_pct": -0.81,
+      "fund_id": "236",
+      "ppm_code": "599795",
+      "name": "Länsförsäkringar Mix Vision A",
+      "tags": "Blandfond, SEK, Balanserad",
+      "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/236",
+      "change_pct": -0.803,
       "direction": "down",
-      "streak": 1,
+      "streak": 3,
       "streak_dir": "down",
-      "momentum_4w": -0.14,
+      "momentum_4w": 0.015,
       "trend": "flat",
-      "hitrate_q50": 71.88,
-      "coverage_pct": 52.6,
+      "hitrate_q50": 55.21,
+      "coverage_pct": 29.69,
       "recommended": false,
       "low_coverage": true,
-      "seasonal": {
-        "verdict": "strong",
-        "lead": "Sverige",
-        "pct": 90.3
-      }
+      "seasonal": null
     },
     {
-      "fund_id": "909774",
-      "ppm_code": "878694",
-      "name": "Allianz Global Water AT EUR",
-      "tags": "Aktiefond, Branschfond, Vattenresurser",
-      "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/909774",
-      "change_pct": -0.827,
-      "direction": "down",
-      "streak": 1,
-      "streak_dir": "down",
-      "momentum_4w": 0.659,
-      "trend": "up",
-      "hitrate_q50": 70.0,
-      "coverage_pct": 51.67,
-      "recommended": false,
-      "low_coverage": true,
-      "seasonal": {
-        "verdict": "strong",
-        "lead": "Aktiefond",
-        "pct": 68.1
-      }
-    },
-    {
-      "fund_id": "166",
-      "ppm_code": "914945",
-      "name": "SEB Asienfond ex Japan A",
-      "tags": "Aktiefond, Asien ex Japan",
-      "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/166",
-      "change_pct": -0.855,
+      "fund_id": "415690",
+      "ppm_code": "861104",
+      "name": "Lannebo Mixfond Offensiv",
+      "tags": "Blandfond, SEK, Flexibel storlek bolag",
+      "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/415690",
+      "change_pct": -0.838,
       "direction": "down",
       "streak": 2,
       "streak_dir": "down",
-      "momentum_4w": 0.25,
+      "momentum_4w": 0.39,
       "trend": "flat",
-      "hitrate_q50": 57.29,
-      "coverage_pct": 20.83,
+      "hitrate_q50": 81.73,
+      "coverage_pct": 70.19,
+      "recommended": false,
+      "low_coverage": false,
+      "seasonal": null
+    },
+    {
+      "fund_id": "316507",
+      "ppm_code": "536806",
+      "name": "BGF Natural Resources A2",
+      "tags": "Aktiefond, Branschfond, Råvaror",
+      "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/316507",
+      "change_pct": -0.862,
+      "direction": "down",
+      "streak": 2,
+      "streak_dir": "down",
+      "momentum_4w": 0.447,
+      "trend": "flat",
+      "hitrate_q50": 65.47,
+      "coverage_pct": 38.85,
       "recommended": false,
       "low_coverage": true,
-      "seasonal": {
-        "verdict": "strong",
-        "lead": "Asien ex Japan",
-        "pct": 79.2
-      }
+      "seasonal": null
+    },
+    {
+      "fund_id": "2294",
+      "ppm_code": "202002",
+      "name": "Fondita Global Megatrends B",
+      "tags": "Aktiefond, Global, Flexibel storlek bolag",
+      "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/2294",
+      "change_pct": -0.863,
+      "direction": "down",
+      "streak": 1,
+      "streak_dir": "down",
+      "momentum_4w": -0.206,
+      "trend": "flat",
+      "hitrate_q50": 56.77,
+      "coverage_pct": 21.88,
+      "recommended": false,
+      "low_coverage": true,
+      "seasonal": null
     },
     {
       "fund_id": "137448",
@@ -3096,55 +2218,47 @@
       "streak_dir": "down",
       "momentum_4w": 0.693,
       "trend": "up",
-      "hitrate_q50": 67.07,
+      "hitrate_q50": 67.66,
       "coverage_pct": 32.34,
       "recommended": false,
       "low_coverage": true,
       "seasonal": null
     },
     {
-      "fund_id": "2294",
-      "ppm_code": "202002",
-      "name": "Fondita Global Megatrends B",
-      "tags": "Aktiefond, Global, Flexibel storlek bolag",
-      "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/2294",
-      "change_pct": -0.936,
+      "fund_id": "459",
+      "ppm_code": "260919",
+      "name": "Pictet-Biotech R USD",
+      "tags": "Aktiefond, Branschfond, Bioteknik",
+      "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/459",
+      "change_pct": -0.91,
       "direction": "down",
-      "streak": 1,
+      "streak": 2,
       "streak_dir": "down",
-      "momentum_4w": -0.224,
-      "trend": "flat",
-      "hitrate_q50": 56.77,
-      "coverage_pct": 22.92,
+      "momentum_4w": 2.675,
+      "trend": "up",
+      "hitrate_q50": 62.5,
+      "coverage_pct": 44.27,
       "recommended": false,
       "low_coverage": true,
-      "seasonal": {
-        "verdict": "weak",
-        "lead": "Global",
-        "pct": 26.4
-      }
+      "seasonal": null
     },
     {
-      "fund_id": "799913",
-      "ppm_code": "549552",
-      "name": "Handelsbanken Global Småb Index (A1 SEK)",
-      "tags": "Aktiefond, Global, Små-/medelstora bolag, Index",
-      "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/799913",
-      "change_pct": -0.947,
+      "fund_id": "1996",
+      "ppm_code": "152181",
+      "name": "Spiltan Småbolagsfond",
+      "tags": "Aktiefond, Sverige, Små-/medelstora bolag",
+      "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/1996",
+      "change_pct": -0.912,
       "direction": "down",
-      "streak": 1,
+      "streak": 2,
       "streak_dir": "down",
-      "momentum_4w": 0.265,
-      "trend": "flat",
-      "hitrate_q50": 62.86,
-      "coverage_pct": 70.0,
+      "momentum_4w": 0.563,
+      "trend": "up",
+      "hitrate_q50": 66.15,
+      "coverage_pct": 28.12,
       "recommended": false,
-      "low_coverage": false,
-      "seasonal": {
-        "verdict": "mixed",
-        "lead": "Små-/medelstora bolag",
-        "pct": 93.1
-      }
+      "low_coverage": true,
+      "seasonal": null
     },
     {
       "fund_id": "637",
@@ -3158,15 +2272,11 @@
       "streak_dir": "down",
       "momentum_4w": 0.272,
       "trend": "flat",
-      "hitrate_q50": 75.52,
-      "coverage_pct": 51.04,
+      "hitrate_q50": 74.48,
+      "coverage_pct": 44.27,
       "recommended": false,
       "low_coverage": true,
-      "seasonal": {
-        "verdict": "mixed",
-        "lead": "Europa",
-        "pct": 81.9
-      }
+      "seasonal": null
     },
     {
       "fund_id": "693994",
@@ -3181,14 +2291,28 @@
       "momentum_4w": -0.348,
       "trend": "flat",
       "hitrate_q50": 62.2,
-      "coverage_pct": 69.51,
+      "coverage_pct": 45.12,
       "recommended": false,
-      "low_coverage": false,
-      "seasonal": {
-        "verdict": "weak",
-        "lead": "Global",
-        "pct": 26.4
-      }
+      "low_coverage": true,
+      "seasonal": null
+    },
+    {
+      "fund_id": "68",
+      "ppm_code": "334409",
+      "name": "Barings Hong Kong China A USD Inc",
+      "tags": "Aktiefond, Kina",
+      "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/68",
+      "change_pct": -0.986,
+      "direction": "down",
+      "streak": 1,
+      "streak_dir": "down",
+      "momentum_4w": 0.74,
+      "trend": "up",
+      "hitrate_q50": 58.85,
+      "coverage_pct": 36.98,
+      "recommended": false,
+      "low_coverage": true,
+      "seasonal": null
     },
     {
       "fund_id": "1682",
@@ -3202,15 +2326,29 @@
       "streak_dir": "down",
       "momentum_4w": 0.655,
       "trend": "up",
-      "hitrate_q50": 70.83,
-      "coverage_pct": 45.31,
+      "hitrate_q50": 69.27,
+      "coverage_pct": 43.75,
       "recommended": false,
       "low_coverage": true,
-      "seasonal": {
-        "verdict": "strong",
-        "lead": "Små-/medelstora bolag",
-        "pct": 93.1
-      }
+      "seasonal": null
+    },
+    {
+      "fund_id": "1546",
+      "ppm_code": "768556",
+      "name": "BGF US Basic Value A2",
+      "tags": "Aktiefond, USA, Värdebolag",
+      "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/1546",
+      "change_pct": -1.001,
+      "direction": "down",
+      "streak": 3,
+      "streak_dir": "down",
+      "momentum_4w": -0.057,
+      "trend": "flat",
+      "hitrate_q50": 77.6,
+      "coverage_pct": 36.98,
+      "recommended": false,
+      "low_coverage": true,
+      "seasonal": null
     },
     {
       "fund_id": "2012",
@@ -3224,8 +2362,44 @@
       "streak_dir": "down",
       "momentum_4w": 1.356,
       "trend": "up",
-      "hitrate_q50": 63.68,
-      "coverage_pct": 32.63,
+      "hitrate_q50": 55.79,
+      "coverage_pct": 8.42,
+      "recommended": false,
+      "low_coverage": true,
+      "seasonal": null
+    },
+    {
+      "fund_id": "475",
+      "ppm_code": "374421",
+      "name": "BGF World Healthscience A2",
+      "tags": "Aktiefond, Branschfond, Läkemedel",
+      "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/475",
+      "change_pct": -1.006,
+      "direction": "down",
+      "streak": 2,
+      "streak_dir": "down",
+      "momentum_4w": 0.382,
+      "trend": "flat",
+      "hitrate_q50": 55.21,
+      "coverage_pct": 47.4,
+      "recommended": false,
+      "low_coverage": true,
+      "seasonal": null
+    },
+    {
+      "fund_id": "1024",
+      "ppm_code": "498972",
+      "name": "SPP Generation 70-tal",
+      "tags": "Blandfond, Generation 2041-2045",
+      "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/1024",
+      "change_pct": -1.028,
+      "direction": "down",
+      "streak": 3,
+      "streak_dir": "down",
+      "momentum_4w": -0.179,
+      "trend": "flat",
+      "hitrate_q50": 46.35,
+      "coverage_pct": 22.4,
       "recommended": false,
       "low_coverage": true,
       "seasonal": null
@@ -3242,37 +2416,11 @@
       "streak_dir": "down",
       "momentum_4w": 0.978,
       "trend": "up",
-      "hitrate_q50": 66.15,
-      "coverage_pct": 36.46,
+      "hitrate_q50": 65.62,
+      "coverage_pct": 35.42,
       "recommended": false,
       "low_coverage": true,
-      "seasonal": {
-        "verdict": "strong",
-        "lead": "Små-/medelstora bolag",
-        "pct": 93.1
-      }
-    },
-    {
-      "fund_id": "944976",
-      "ppm_code": "715955",
-      "name": "Avanza Emerging Markets",
-      "tags": "Aktiefond, Tillväxtmarknader, Index",
-      "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/944976",
-      "change_pct": -1.041,
-      "direction": "down",
-      "streak": 2,
-      "streak_dir": "down",
-      "momentum_4w": 0.215,
-      "trend": "flat",
-      "hitrate_q50": 52.73,
-      "coverage_pct": 14.55,
-      "recommended": false,
-      "low_coverage": true,
-      "seasonal": {
-        "verdict": "strong",
-        "lead": "Tillväxtmarknader",
-        "pct": 70.8
-      }
+      "seasonal": null
     },
     {
       "fund_id": "736",
@@ -3286,15 +2434,29 @@
       "streak_dir": "down",
       "momentum_4w": 0.158,
       "trend": "flat",
-      "hitrate_q50": 78.12,
-      "coverage_pct": 50.52,
+      "hitrate_q50": 77.6,
+      "coverage_pct": 48.44,
       "recommended": false,
       "low_coverage": true,
-      "seasonal": {
-        "verdict": "mixed",
-        "lead": "Europa",
-        "pct": 81.9
-      }
+      "seasonal": null
+    },
+    {
+      "fund_id": "217470",
+      "ppm_code": "303701",
+      "name": "Sensor Sverige Select A",
+      "tags": "Blandfond, SEK, Flexibel storlek bolag",
+      "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/217470",
+      "change_pct": -1.048,
+      "direction": "down",
+      "streak": 2,
+      "streak_dir": "down",
+      "momentum_4w": -0.121,
+      "trend": "flat",
+      "hitrate_q50": 63.16,
+      "coverage_pct": 70.39,
+      "recommended": false,
+      "low_coverage": false,
+      "seasonal": null
     },
     {
       "fund_id": "157699",
@@ -3308,59 +2470,29 @@
       "streak_dir": "down",
       "momentum_4w": 0.536,
       "trend": "up",
-      "hitrate_q50": 77.3,
-      "coverage_pct": 31.9,
+      "hitrate_q50": 77.91,
+      "coverage_pct": 34.97,
       "recommended": false,
       "low_coverage": true,
-      "seasonal": {
-        "verdict": "strong",
-        "lead": "Små-/medelstora bolag",
-        "pct": 93.1
-      }
+      "seasonal": null
     },
     {
-      "fund_id": "217470",
-      "ppm_code": "303701",
-      "name": "Sensor Sverige Select A",
-      "tags": "Blandfond, SEK, Flexibel storlek bolag",
-      "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/217470",
-      "change_pct": -1.065,
-      "direction": "down",
-      "streak": 1,
-      "streak_dir": "down",
-      "momentum_4w": -0.205,
-      "trend": "flat",
-      "hitrate_q50": 75.0,
-      "coverage_pct": 67.11,
-      "recommended": false,
-      "low_coverage": false,
-      "seasonal": {
-        "verdict": "neutral",
-        "lead": "Flexibel storlek bolag",
-        "pct": 54.2
-      }
-    },
-    {
-      "fund_id": "74108",
-      "ppm_code": "282632",
-      "name": "Holberg Global A",
-      "tags": "Aktiefond, Global, Tillväxtbolag",
-      "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/74108",
-      "change_pct": -1.067,
+      "fund_id": "436351",
+      "ppm_code": "912220",
+      "name": "Storebrand Global HighDiv Low Vol A SEK",
+      "tags": "Aktiefond, Global, Värdebolag",
+      "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/436351",
+      "change_pct": -1.074,
       "direction": "down",
       "streak": 2,
       "streak_dir": "down",
-      "momentum_4w": -0.399,
+      "momentum_4w": -0.251,
       "trend": "flat",
-      "hitrate_q50": 50.52,
-      "coverage_pct": 36.98,
+      "hitrate_q50": 74.34,
+      "coverage_pct": 61.06,
       "recommended": false,
-      "low_coverage": true,
-      "seasonal": {
-        "verdict": "weak",
-        "lead": "Global",
-        "pct": 26.4
-      }
+      "low_coverage": false,
+      "seasonal": null
     },
     {
       "fund_id": "281",
@@ -3374,15 +2506,47 @@
       "streak_dir": "down",
       "momentum_4w": 0.068,
       "trend": "flat",
-      "hitrate_q50": 64.58,
-      "coverage_pct": 43.23,
+      "hitrate_q50": 73.44,
+      "coverage_pct": 38.54,
       "recommended": false,
       "low_coverage": true,
-      "seasonal": {
-        "verdict": "neutral",
-        "lead": "Balanserad",
-        "pct": 48.6
-      }
+      "seasonal": null
+    },
+    {
+      "fund_id": "1029",
+      "ppm_code": "844522",
+      "name": "SPP Generation 80-tal",
+      "tags": "Blandfond, Generation 2046+",
+      "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/1029",
+      "change_pct": -1.097,
+      "direction": "down",
+      "streak": 3,
+      "streak_dir": "down",
+      "momentum_4w": -0.193,
+      "trend": "flat",
+      "hitrate_q50": 79.17,
+      "coverage_pct": 21.88,
+      "recommended": false,
+      "low_coverage": true,
+      "seasonal": null
+    },
+    {
+      "fund_id": "1506",
+      "ppm_code": "678128",
+      "name": "Lannebo Marknad USA A",
+      "tags": "Aktiefond, USA, Mix bolag, Index",
+      "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/1506",
+      "change_pct": -1.098,
+      "direction": "down",
+      "streak": 3,
+      "streak_dir": "down",
+      "momentum_4w": -0.589,
+      "trend": "down",
+      "hitrate_q50": 47.92,
+      "coverage_pct": 22.4,
+      "recommended": false,
+      "low_coverage": true,
+      "seasonal": null
     },
     {
       "fund_id": "581",
@@ -3396,15 +2560,29 @@
       "streak_dir": "down",
       "momentum_4w": 0.168,
       "trend": "flat",
-      "hitrate_q50": 80.21,
-      "coverage_pct": 50.0,
+      "hitrate_q50": 73.96,
+      "coverage_pct": 47.92,
       "recommended": false,
       "low_coverage": true,
-      "seasonal": {
-        "verdict": "mixed",
-        "lead": "Europa",
-        "pct": 81.9
-      }
+      "seasonal": null
+    },
+    {
+      "fund_id": "540",
+      "ppm_code": "517748",
+      "name": "BGF World Energy A2",
+      "tags": "Aktiefond, Branschfond, Energi",
+      "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/540",
+      "change_pct": -1.1,
+      "direction": "down",
+      "streak": 2,
+      "streak_dir": "down",
+      "momentum_4w": 0.117,
+      "trend": "flat",
+      "hitrate_q50": 55.73,
+      "coverage_pct": 57.81,
+      "recommended": false,
+      "low_coverage": true,
+      "seasonal": null
     },
     {
       "fund_id": "398157",
@@ -3418,15 +2596,29 @@
       "streak_dir": "down",
       "momentum_4w": -0.374,
       "trend": "flat",
-      "hitrate_q50": 55.83,
-      "coverage_pct": 37.5,
+      "hitrate_q50": 54.17,
+      "coverage_pct": 38.33,
       "recommended": false,
       "low_coverage": true,
-      "seasonal": {
-        "verdict": "neutral",
-        "lead": "Balanserad",
-        "pct": 48.6
-      }
+      "seasonal": null
+    },
+    {
+      "fund_id": "1340461",
+      "ppm_code": "147348",
+      "name": "Alfred Berg Aktiv R (NOK)",
+      "tags": "Aktiefond, Norge",
+      "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/1340461",
+      "change_pct": -1.109,
+      "direction": "down",
+      "streak": 2,
+      "streak_dir": "down",
+      "momentum_4w": 0.312,
+      "trend": "flat",
+      "hitrate_q50": 69.27,
+      "coverage_pct": 45.31,
+      "recommended": false,
+      "low_coverage": true,
+      "seasonal": null
     },
     {
       "fund_id": "592236",
@@ -3440,81 +2632,83 @@
       "streak_dir": "down",
       "momentum_4w": -0.269,
       "trend": "flat",
-      "hitrate_q50": 83.87,
-      "coverage_pct": 66.67,
+      "hitrate_q50": 84.95,
+      "coverage_pct": 67.74,
       "recommended": false,
       "low_coverage": false,
-      "seasonal": {
-        "verdict": "mixed",
-        "lead": "Europa",
-        "pct": 81.9
-      }
+      "seasonal": null
     },
     {
-      "fund_id": "68",
-      "ppm_code": "334409",
-      "name": "Barings Hong Kong China A USD Inc",
-      "tags": "Aktiefond, Kina",
-      "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/68",
-      "change_pct": -1.111,
+      "fund_id": "1599",
+      "ppm_code": "916354",
+      "name": "SEB Nordamerika Små och Medelstora Bolag",
+      "tags": "Aktiefond, USA, Medelstora bolag",
+      "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/1599",
+      "change_pct": -1.134,
+      "direction": "down",
+      "streak": 2,
+      "streak_dir": "down",
+      "momentum_4w": 0.497,
+      "trend": "flat",
+      "hitrate_q50": 79.17,
+      "coverage_pct": 28.12,
+      "recommended": false,
+      "low_coverage": true,
+      "seasonal": null
+    },
+    {
+      "fund_id": "39648",
+      "ppm_code": "717496",
+      "name": "Franklin Mutual Glbl DiscvA(acc)USD",
+      "tags": "Aktiefond, Global, Värdebolag",
+      "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/39648",
+      "change_pct": -1.134,
+      "direction": "down",
+      "streak": 2,
+      "streak_dir": "down",
+      "momentum_4w": -0.011,
+      "trend": "flat",
+      "hitrate_q50": 75.0,
+      "coverage_pct": 40.62,
+      "recommended": false,
+      "low_coverage": true,
+      "seasonal": null
+    },
+    {
+      "fund_id": "1173921",
+      "ppm_code": "273839",
+      "name": "Allianz Global Equity Growth AT USD",
+      "tags": "Aktiefond, Global, Tillväxtbolag",
+      "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/1173921",
+      "change_pct": -1.142,
+      "direction": "down",
+      "streak": 2,
+      "streak_dir": "down",
+      "momentum_4w": 1.142,
+      "trend": "up",
+      "hitrate_q50": 81.4,
+      "coverage_pct": 48.84,
+      "recommended": false,
+      "low_coverage": true,
+      "seasonal": null
+    },
+    {
+      "fund_id": "1573",
+      "ppm_code": "804385",
+      "name": "BGF US Flexible Equity A2",
+      "tags": "Aktiefond, USA, Mix bolag",
+      "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/1573",
+      "change_pct": -1.173,
       "direction": "down",
       "streak": 1,
       "streak_dir": "down",
-      "momentum_4w": 0.709,
-      "trend": "up",
-      "hitrate_q50": 57.81,
-      "coverage_pct": 33.85,
-      "recommended": false,
-      "low_coverage": true,
-      "seasonal": {
-        "verdict": "neutral",
-        "lead": "Kina",
-        "pct": 62.5
-      }
-    },
-    {
-      "fund_id": "475",
-      "ppm_code": "374421",
-      "name": "BGF World Healthscience A2",
-      "tags": "Aktiefond, Branschfond, Läkemedel",
-      "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/475",
-      "change_pct": -1.131,
-      "direction": "down",
-      "streak": 2,
-      "streak_dir": "down",
-      "momentum_4w": 0.351,
+      "momentum_4w": 0.129,
       "trend": "flat",
-      "hitrate_q50": 56.25,
-      "coverage_pct": 44.79,
+      "hitrate_q50": 52.6,
+      "coverage_pct": 22.4,
       "recommended": false,
       "low_coverage": true,
-      "seasonal": {
-        "verdict": "weak",
-        "lead": "Läkemedel",
-        "pct": 12.5
-      }
-    },
-    {
-      "fund_id": "1478",
-      "ppm_code": "511139",
-      "name": "Skandia USA",
-      "tags": "Aktiefond, USA, Mix bolag",
-      "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/1478",
-      "change_pct": -1.138,
-      "direction": "down",
-      "streak": 2,
-      "streak_dir": "down",
-      "momentum_4w": -0.319,
-      "trend": "flat",
-      "hitrate_q50": 85.94,
-      "coverage_pct": 36.98,
-      "recommended": false,
-      "low_coverage": true,
-      "seasonal": {
-        "verdict": "weak",
-        "lead": "USA",
-        "pct": 1.4
-      }
+      "seasonal": null
     },
     {
       "fund_id": "453",
@@ -3528,15 +2722,11 @@
       "streak_dir": "down",
       "momentum_4w": 0.189,
       "trend": "flat",
-      "hitrate_q50": 54.17,
-      "coverage_pct": 38.02,
+      "hitrate_q50": 53.65,
+      "coverage_pct": 39.06,
       "recommended": false,
       "low_coverage": true,
-      "seasonal": {
-        "verdict": "weak",
-        "lead": "Läkemedel",
-        "pct": 12.5
-      }
+      "seasonal": null
     },
     {
       "fund_id": "599",
@@ -3551,80 +2741,10 @@
       "momentum_4w": -0.315,
       "trend": "flat",
       "hitrate_q50": 78.65,
-      "coverage_pct": 44.79,
+      "coverage_pct": 43.75,
       "recommended": false,
       "low_coverage": true,
-      "seasonal": {
-        "verdict": "mixed",
-        "lead": "Europa",
-        "pct": 81.9
-      }
-    },
-    {
-      "fund_id": "508255",
-      "ppm_code": "459652",
-      "name": "Handelsbanken Sverige Selektiv",
-      "tags": "Aktiefond, Sverige",
-      "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/508255",
-      "change_pct": -1.218,
-      "direction": "down",
-      "streak": 1,
-      "streak_dir": "down",
-      "momentum_4w": -0.019,
-      "trend": "flat",
-      "hitrate_q50": 72.82,
-      "coverage_pct": 63.11,
-      "recommended": false,
-      "low_coverage": false,
-      "seasonal": {
-        "verdict": "strong",
-        "lead": "Sverige",
-        "pct": 90.3
-      }
-    },
-    {
-      "fund_id": "1674",
-      "ppm_code": "570044",
-      "name": "Evli Finland Select B",
-      "tags": "Aktiefond, Finland",
-      "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/1674",
-      "change_pct": -1.221,
-      "direction": "down",
-      "streak": 1,
-      "streak_dir": "down",
-      "momentum_4w": -0.558,
-      "trend": "down",
-      "hitrate_q50": 59.38,
-      "coverage_pct": 26.04,
-      "recommended": false,
-      "low_coverage": true,
-      "seasonal": {
-        "verdict": "strong",
-        "lead": "Aktiefond",
-        "pct": 68.1
-      }
-    },
-    {
-      "fund_id": "1506",
-      "ppm_code": "678128",
-      "name": "Lannebo Marknad USA A",
-      "tags": "Aktiefond, USA, Mix bolag, Index",
-      "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/1506",
-      "change_pct": -1.221,
-      "direction": "down",
-      "streak": 2,
-      "streak_dir": "down",
-      "momentum_4w": -0.421,
-      "trend": "flat",
-      "hitrate_q50": 47.4,
-      "coverage_pct": 22.4,
-      "recommended": false,
-      "low_coverage": true,
-      "seasonal": {
-        "verdict": "weak",
-        "lead": "USA",
-        "pct": 1.4
-      }
+      "seasonal": null
     },
     {
       "fund_id": "2253",
@@ -3638,15 +2758,11 @@
       "streak_dir": "down",
       "momentum_4w": -0.286,
       "trend": "flat",
-      "hitrate_q50": 48.96,
-      "coverage_pct": 23.96,
+      "hitrate_q50": 46.88,
+      "coverage_pct": 26.04,
       "recommended": false,
       "low_coverage": true,
-      "seasonal": {
-        "verdict": "weak",
-        "lead": "Global",
-        "pct": 26.4
-      }
+      "seasonal": null
     },
     {
       "fund_id": "2247",
@@ -3661,36 +2777,28 @@
       "momentum_4w": 0.431,
       "trend": "flat",
       "hitrate_q50": 77.6,
-      "coverage_pct": 56.25,
+      "coverage_pct": 62.5,
       "recommended": false,
-      "low_coverage": true,
-      "seasonal": {
-        "verdict": "weak",
-        "lead": "Global",
-        "pct": 26.4
-      }
+      "low_coverage": false,
+      "seasonal": null
     },
     {
-      "fund_id": "1024",
-      "ppm_code": "498972",
-      "name": "SPP Generation 70-tal",
-      "tags": "Blandfond, Generation 2041-2045",
-      "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/1024",
-      "change_pct": -1.245,
+      "fund_id": "1340460",
+      "ppm_code": "183178",
+      "name": "Alfred Berg Norge R (NOK)",
+      "tags": "Aktiefond, Norge",
+      "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/1340460",
+      "change_pct": -1.241,
       "direction": "down",
       "streak": 2,
       "streak_dir": "down",
-      "momentum_4w": -0.26,
+      "momentum_4w": 0.407,
       "trend": "flat",
-      "hitrate_q50": 46.35,
-      "coverage_pct": 22.4,
+      "hitrate_q50": 73.96,
+      "coverage_pct": 49.48,
       "recommended": false,
       "low_coverage": true,
-      "seasonal": {
-        "verdict": "neutral",
-        "lead": "Blandfond",
-        "pct": 51.4
-      }
+      "seasonal": null
     },
     {
       "fund_id": "181108",
@@ -3708,11 +2816,7 @@
       "coverage_pct": 35.44,
       "recommended": false,
       "low_coverage": true,
-      "seasonal": {
-        "verdict": "weak",
-        "lead": "USA",
-        "pct": 1.4
-      }
+      "seasonal": null
     },
     {
       "fund_id": "1288",
@@ -3726,15 +2830,11 @@
       "streak_dir": "down",
       "momentum_4w": 0.211,
       "trend": "flat",
-      "hitrate_q50": 63.02,
-      "coverage_pct": 22.92,
+      "hitrate_q50": 62.5,
+      "coverage_pct": 23.44,
       "recommended": false,
       "low_coverage": true,
-      "seasonal": {
-        "verdict": "weak",
-        "lead": "Mix bolag",
-        "pct": 31.9
-      }
+      "seasonal": null
     },
     {
       "fund_id": "1482",
@@ -3748,15 +2848,11 @@
       "streak_dir": "down",
       "momentum_4w": -0.417,
       "trend": "flat",
-      "hitrate_q50": 55.73,
-      "coverage_pct": 31.25,
+      "hitrate_q50": 55.21,
+      "coverage_pct": 30.21,
       "recommended": false,
       "low_coverage": true,
-      "seasonal": {
-        "verdict": "weak",
-        "lead": "USA",
-        "pct": 1.4
-      }
+      "seasonal": null
     },
     {
       "fund_id": "1892",
@@ -3770,15 +2866,11 @@
       "streak_dir": "down",
       "momentum_4w": 0.16,
       "trend": "flat",
-      "hitrate_q50": 71.35,
-      "coverage_pct": 43.75,
+      "hitrate_q50": 73.44,
+      "coverage_pct": 41.67,
       "recommended": false,
       "low_coverage": true,
-      "seasonal": {
-        "verdict": "strong",
-        "lead": "Sverige",
-        "pct": 90.3
-      }
+      "seasonal": null
     },
     {
       "fund_id": "202568",
@@ -3793,14 +2885,10 @@
       "momentum_4w": -0.071,
       "trend": "flat",
       "hitrate_q50": 69.79,
-      "coverage_pct": 38.54,
+      "coverage_pct": 39.06,
       "recommended": false,
       "low_coverage": true,
-      "seasonal": {
-        "verdict": "strong",
-        "lead": "Norge",
-        "pct": 98.6
-      }
+      "seasonal": null
     },
     {
       "fund_id": "574",
@@ -3818,11 +2906,43 @@
       "coverage_pct": 52.6,
       "recommended": false,
       "low_coverage": true,
-      "seasonal": {
-        "verdict": "strong",
-        "lead": "Europa",
-        "pct": 81.9
-      }
+      "seasonal": null
+    },
+    {
+      "fund_id": "910094",
+      "ppm_code": "785907",
+      "name": "Handelsbanken Global Index (A1 SEK)",
+      "tags": "Aktiefond, Global, Mix bolag, Index",
+      "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/910094",
+      "change_pct": -1.29,
+      "direction": "down",
+      "streak": 3,
+      "streak_dir": "down",
+      "momentum_4w": 0.118,
+      "trend": "flat",
+      "hitrate_q50": 76.27,
+      "coverage_pct": 57.63,
+      "recommended": false,
+      "low_coverage": true,
+      "seasonal": null
+    },
+    {
+      "fund_id": "429935",
+      "ppm_code": "545426",
+      "name": "Skandia Global Exponering A",
+      "tags": "Aktiefond, Global, Mix bolag, Index",
+      "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/429935",
+      "change_pct": -1.297,
+      "direction": "down",
+      "streak": 3,
+      "streak_dir": "down",
+      "momentum_4w": -0.039,
+      "trend": "flat",
+      "hitrate_q50": 48.25,
+      "coverage_pct": 35.09,
+      "recommended": false,
+      "low_coverage": true,
+      "seasonal": null
     },
     {
       "fund_id": "2014",
@@ -3836,15 +2956,47 @@
       "streak_dir": "down",
       "momentum_4w": 0.59,
       "trend": "up",
-      "hitrate_q50": 63.02,
-      "coverage_pct": 31.77,
+      "hitrate_q50": 64.58,
+      "coverage_pct": 39.58,
       "recommended": false,
       "low_coverage": true,
-      "seasonal": {
-        "verdict": "strong",
-        "lead": "Små-/medelstora bolag",
-        "pct": 93.1
-      }
+      "seasonal": null
+    },
+    {
+      "fund_id": "86287",
+      "ppm_code": "887497",
+      "name": "Pictet-Clean Energy Transition R USD",
+      "tags": "Aktiefond, Branschfond, Ny energi",
+      "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/86287",
+      "change_pct": -1.301,
+      "direction": "down",
+      "streak": 1,
+      "streak_dir": "down",
+      "momentum_4w": 1.216,
+      "trend": "up",
+      "hitrate_q50": 46.37,
+      "coverage_pct": 21.79,
+      "recommended": false,
+      "low_coverage": true,
+      "seasonal": null
+    },
+    {
+      "fund_id": "74108",
+      "ppm_code": "282632",
+      "name": "Holberg Global A",
+      "tags": "Aktiefond, Global, Tillväxtbolag",
+      "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/74108",
+      "change_pct": -1.313,
+      "direction": "down",
+      "streak": 3,
+      "streak_dir": "down",
+      "momentum_4w": -0.384,
+      "trend": "flat",
+      "hitrate_q50": 51.04,
+      "coverage_pct": 35.94,
+      "recommended": false,
+      "low_coverage": true,
+      "seasonal": null
     },
     {
       "fund_id": "334856",
@@ -3858,37 +3010,11 @@
       "streak_dir": "down",
       "momentum_4w": 0.369,
       "trend": "flat",
-      "hitrate_q50": 76.34,
-      "coverage_pct": 51.91,
+      "hitrate_q50": 80.15,
+      "coverage_pct": 41.98,
       "recommended": false,
       "low_coverage": true,
-      "seasonal": {
-        "verdict": "strong",
-        "lead": "Små-/medelstora bolag",
-        "pct": 93.1
-      }
-    },
-    {
-      "fund_id": "20949",
-      "ppm_code": "923383",
-      "name": "Pictet-Premium Brands R EUR",
-      "tags": "Aktiefond, Branschfond, Konsument",
-      "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/20949",
-      "change_pct": -1.317,
-      "direction": "down",
-      "streak": 1,
-      "streak_dir": "down",
-      "momentum_4w": -0.229,
-      "trend": "flat",
-      "hitrate_q50": 64.06,
-      "coverage_pct": 39.06,
-      "recommended": false,
-      "low_coverage": true,
-      "seasonal": {
-        "verdict": "strong",
-        "lead": "Aktiefond",
-        "pct": 68.1
-      }
+      "seasonal": null
     },
     {
       "fund_id": "2006",
@@ -3902,15 +3028,11 @@
       "streak_dir": "down",
       "momentum_4w": 0.797,
       "trend": "up",
-      "hitrate_q50": 67.19,
-      "coverage_pct": 32.29,
+      "hitrate_q50": 66.67,
+      "coverage_pct": 30.73,
       "recommended": false,
       "low_coverage": true,
-      "seasonal": {
-        "verdict": "strong",
-        "lead": "Små-/medelstora bolag",
-        "pct": 93.1
-      }
+      "seasonal": null
     },
     {
       "fund_id": "901093",
@@ -3925,14 +3047,10 @@
       "momentum_4w": -0.392,
       "trend": "flat",
       "hitrate_q50": 71.67,
-      "coverage_pct": 50.0,
+      "coverage_pct": 51.67,
       "recommended": false,
       "low_coverage": true,
-      "seasonal": {
-        "verdict": "weak",
-        "lead": "Global",
-        "pct": 26.4
-      }
+      "seasonal": null
     },
     {
       "fund_id": "523895",
@@ -3947,14 +3065,28 @@
       "momentum_4w": 0.166,
       "trend": "flat",
       "hitrate_q50": 86.14,
-      "coverage_pct": 69.31,
+      "coverage_pct": 72.28,
       "recommended": false,
       "low_coverage": false,
-      "seasonal": {
-        "verdict": "weak",
-        "lead": "Global",
-        "pct": 26.4
-      }
+      "seasonal": null
+    },
+    {
+      "fund_id": "1604",
+      "ppm_code": "625236",
+      "name": "BGF US Mid-Cap Value A2",
+      "tags": "Aktiefond, USA, Medelstora bolag",
+      "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/1604",
+      "change_pct": -1.333,
+      "direction": "down",
+      "streak": 2,
+      "streak_dir": "down",
+      "momentum_4w": 0.202,
+      "trend": "flat",
+      "hitrate_q50": 62.5,
+      "coverage_pct": 40.1,
+      "recommended": false,
+      "low_coverage": true,
+      "seasonal": null
     },
     {
       "fund_id": "600075",
@@ -3968,15 +3100,11 @@
       "streak_dir": "down",
       "momentum_4w": -0.303,
       "trend": "flat",
-      "hitrate_q50": 62.64,
-      "coverage_pct": 37.36,
+      "hitrate_q50": 61.54,
+      "coverage_pct": 35.16,
       "recommended": false,
       "low_coverage": true,
-      "seasonal": {
-        "verdict": "weak",
-        "lead": "Global",
-        "pct": 26.4
-      }
+      "seasonal": null
     },
     {
       "fund_id": "1505",
@@ -3991,14 +3119,10 @@
       "momentum_4w": -0.341,
       "trend": "flat",
       "hitrate_q50": 48.96,
-      "coverage_pct": 28.12,
+      "coverage_pct": 28.65,
       "recommended": false,
       "low_coverage": true,
-      "seasonal": {
-        "verdict": "weak",
-        "lead": "USA",
-        "pct": 1.4
-      }
+      "seasonal": null
     },
     {
       "fund_id": "324195",
@@ -4012,59 +3136,29 @@
       "streak_dir": "down",
       "momentum_4w": 2.628,
       "trend": "up",
-      "hitrate_q50": 43.18,
-      "coverage_pct": 40.15,
+      "hitrate_q50": 40.91,
+      "coverage_pct": 35.61,
       "recommended": false,
       "low_coverage": true,
-      "seasonal": {
-        "verdict": "strong",
-        "lead": "Fastighetsbolag",
-        "pct": 95.8
-      }
+      "seasonal": null
     },
     {
-      "fund_id": "2138",
-      "ppm_code": "191080",
-      "name": "Barings Global Emerging Mkts A Inc",
-      "tags": "Aktiefond, Tillväxtmarknader",
-      "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/2138",
-      "change_pct": -1.344,
+      "fund_id": "41567",
+      "ppm_code": "",
+      "name": "ISIN SE0001718388",
+      "tags": "",
+      "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/41567",
+      "change_pct": -1.35,
       "direction": "down",
       "streak": 2,
       "streak_dir": "down",
-      "momentum_4w": -0.035,
+      "momentum_4w": -0.102,
       "trend": "flat",
-      "hitrate_q50": 57.29,
-      "coverage_pct": 19.27,
+      "hitrate_q50": 70.9,
+      "coverage_pct": 19.58,
       "recommended": false,
       "low_coverage": true,
-      "seasonal": {
-        "verdict": "strong",
-        "lead": "Tillväxtmarknader",
-        "pct": 70.8
-      }
-    },
-    {
-      "fund_id": "1029",
-      "ppm_code": "844522",
-      "name": "SPP Generation 80-tal",
-      "tags": "Blandfond, Generation 2046+",
-      "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/1029",
-      "change_pct": -1.347,
-      "direction": "down",
-      "streak": 2,
-      "streak_dir": "down",
-      "momentum_4w": -0.289,
-      "trend": "flat",
-      "hitrate_q50": 45.83,
-      "coverage_pct": 22.4,
-      "recommended": false,
-      "low_coverage": true,
-      "seasonal": {
-        "verdict": "neutral",
-        "lead": "Blandfond",
-        "pct": 51.4
-      }
+      "seasonal": null
     },
     {
       "fund_id": "596636",
@@ -4082,77 +3176,79 @@
       "coverage_pct": 57.61,
       "recommended": false,
       "low_coverage": true,
-      "seasonal": {
-        "verdict": "weak",
-        "lead": "USA",
-        "pct": 1.4
-      }
+      "seasonal": null
     },
     {
-      "fund_id": "459",
-      "ppm_code": "260919",
-      "name": "Pictet-Biotech R USD",
-      "tags": "Aktiefond, Branschfond, Bioteknik",
-      "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/459",
-      "change_pct": -1.372,
+      "fund_id": "600081",
+      "ppm_code": "780411",
+      "name": "UB Infra A",
+      "tags": "Aktiefond, Branschfond, Infrastruktur",
+      "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/600081",
+      "change_pct": -1.361,
       "direction": "down",
       "streak": 1,
       "streak_dir": "down",
-      "momentum_4w": 2.972,
-      "trend": "up",
-      "hitrate_q50": 61.98,
-      "coverage_pct": 43.75,
+      "momentum_4w": 0.209,
+      "trend": "flat",
+      "hitrate_q50": 63.64,
+      "coverage_pct": 52.73,
       "recommended": false,
       "low_coverage": true,
-      "seasonal": {
-        "verdict": "strong",
-        "lead": "Aktiefond",
-        "pct": 68.1
-      }
+      "seasonal": null
     },
     {
-      "fund_id": "1599",
-      "ppm_code": "916354",
-      "name": "SEB Nordamerika Små och Medelstora Bolag",
-      "tags": "Aktiefond, USA, Medelstora bolag",
-      "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/1599",
-      "change_pct": -1.383,
+      "fund_id": "2254",
+      "ppm_code": "698952",
+      "name": "SEB Global Aktiefond A",
+      "tags": "Aktiefond, Global, Mix bolag",
+      "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/2254",
+      "change_pct": -1.38,
       "direction": "down",
-      "streak": 1,
+      "streak": 2,
       "streak_dir": "down",
-      "momentum_4w": 0.371,
+      "momentum_4w": 0.069,
       "trend": "flat",
-      "hitrate_q50": 79.17,
-      "coverage_pct": 25.52,
+      "hitrate_q50": 56.25,
+      "coverage_pct": 40.1,
       "recommended": false,
       "low_coverage": true,
-      "seasonal": {
-        "verdict": "weak",
-        "lead": "USA",
-        "pct": 1.4
-      }
+      "seasonal": null
     },
     {
-      "fund_id": "436351",
-      "ppm_code": "912220",
-      "name": "Storebrand Global HighDiv Low Vol A SEK",
-      "tags": "Aktiefond, Global, Värdebolag",
-      "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/436351",
-      "change_pct": -1.383,
+      "fund_id": "331224",
+      "ppm_code": "727057",
+      "name": "Naventi Offensiv Flex",
+      "tags": "Blandfond, SEK, Aggressiv",
+      "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/331224",
+      "change_pct": -1.382,
       "direction": "down",
-      "streak": 1,
+      "streak": 3,
       "streak_dir": "down",
-      "momentum_4w": -0.169,
+      "momentum_4w": -0.046,
       "trend": "flat",
-      "hitrate_q50": 75.22,
-      "coverage_pct": 61.06,
+      "hitrate_q50": 60.31,
+      "coverage_pct": 32.82,
       "recommended": false,
-      "low_coverage": false,
-      "seasonal": {
-        "verdict": "weak",
-        "lead": "Värdebolag",
-        "pct": 4.2
-      }
+      "low_coverage": true,
+      "seasonal": null
+    },
+    {
+      "fund_id": "112622",
+      "ppm_code": "532558",
+      "name": "Franklin Natural Resources A(acc)USD",
+      "tags": "Aktiefond, Branschfond, Energi",
+      "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/112622",
+      "change_pct": -1.384,
+      "direction": "down",
+      "streak": 2,
+      "streak_dir": "down",
+      "momentum_4w": -0.065,
+      "trend": "flat",
+      "hitrate_q50": 37.08,
+      "coverage_pct": 55.62,
+      "recommended": false,
+      "low_coverage": true,
+      "seasonal": null
     },
     {
       "fund_id": "181868",
@@ -4166,15 +3262,47 @@
       "streak_dir": "down",
       "momentum_4w": -0.263,
       "trend": "flat",
-      "hitrate_q50": 44.03,
-      "coverage_pct": 36.48,
+      "hitrate_q50": 42.77,
+      "coverage_pct": 35.85,
       "recommended": false,
       "low_coverage": true,
-      "seasonal": {
-        "verdict": "strong",
-        "lead": "Global & Sverige",
-        "pct": 76.4
-      }
+      "seasonal": null
+    },
+    {
+      "fund_id": "20949",
+      "ppm_code": "923383",
+      "name": "Pictet-Premium Brands R EUR",
+      "tags": "Aktiefond, Branschfond, Konsument",
+      "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/20949",
+      "change_pct": -1.393,
+      "direction": "down",
+      "streak": 2,
+      "streak_dir": "down",
+      "momentum_4w": 0.195,
+      "trend": "flat",
+      "hitrate_q50": 61.46,
+      "coverage_pct": 31.77,
+      "recommended": false,
+      "low_coverage": true,
+      "seasonal": null
+    },
+    {
+      "fund_id": "411236",
+      "ppm_code": "256362",
+      "name": "Skandia Nordamerika Exponering",
+      "tags": "Aktiefond, USA, Mix bolag, Index",
+      "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/411236",
+      "change_pct": -1.402,
+      "direction": "down",
+      "streak": 3,
+      "streak_dir": "down",
+      "momentum_4w": -0.139,
+      "trend": "flat",
+      "hitrate_q50": 64.41,
+      "coverage_pct": 38.14,
+      "recommended": false,
+      "low_coverage": true,
+      "seasonal": null
     },
     {
       "fund_id": "221608",
@@ -4188,33 +3316,11 @@
       "streak_dir": "down",
       "momentum_4w": 0.964,
       "trend": "up",
-      "hitrate_q50": 76.0,
-      "coverage_pct": 36.67,
+      "hitrate_q50": 68.67,
+      "coverage_pct": 31.33,
       "recommended": false,
       "low_coverage": true,
       "seasonal": null
-    },
-    {
-      "fund_id": "39648",
-      "ppm_code": "717496",
-      "name": "Franklin Mutual Glbl DiscvA(acc)USD",
-      "tags": "Aktiefond, Global, Värdebolag",
-      "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/39648",
-      "change_pct": -1.425,
-      "direction": "down",
-      "streak": 1,
-      "streak_dir": "down",
-      "momentum_4w": -0.408,
-      "trend": "flat",
-      "hitrate_q50": 76.04,
-      "coverage_pct": 39.58,
-      "recommended": false,
-      "low_coverage": true,
-      "seasonal": {
-        "verdict": "weak",
-        "lead": "Värdebolag",
-        "pct": 4.2
-      }
     },
     {
       "fund_id": "910093",
@@ -4228,15 +3334,11 @@
       "streak_dir": "down",
       "momentum_4w": 1.096,
       "trend": "up",
-      "hitrate_q50": 74.58,
-      "coverage_pct": 25.42,
+      "hitrate_q50": 76.27,
+      "coverage_pct": 28.81,
       "recommended": false,
       "low_coverage": true,
-      "seasonal": {
-        "verdict": "strong",
-        "lead": "Tillväxtmarknader",
-        "pct": 70.8
-      }
+      "seasonal": null
     },
     {
       "fund_id": "510",
@@ -4250,15 +3352,11 @@
       "streak_dir": "down",
       "momentum_4w": -0.311,
       "trend": "flat",
-      "hitrate_q50": 42.19,
-      "coverage_pct": 22.92,
+      "hitrate_q50": 47.4,
+      "coverage_pct": 25.0,
       "recommended": false,
       "low_coverage": true,
-      "seasonal": {
-        "verdict": "weak",
-        "lead": "Global",
-        "pct": 26.4
-      }
+      "seasonal": null
     },
     {
       "fund_id": "512557",
@@ -4272,15 +3370,11 @@
       "streak_dir": "down",
       "momentum_4w": 0.408,
       "trend": "flat",
-      "hitrate_q50": 85.44,
-      "coverage_pct": 64.08,
+      "hitrate_q50": 83.5,
+      "coverage_pct": 59.22,
       "recommended": false,
-      "low_coverage": false,
-      "seasonal": {
-        "verdict": "strong",
-        "lead": "Norden",
-        "pct": 87.5
-      }
+      "low_coverage": true,
+      "seasonal": null
     },
     {
       "fund_id": "315115",
@@ -4294,15 +3388,11 @@
       "streak_dir": "down",
       "momentum_4w": -0.2,
       "trend": "flat",
-      "hitrate_q50": 48.89,
-      "coverage_pct": 31.85,
+      "hitrate_q50": 45.19,
+      "coverage_pct": 41.48,
       "recommended": false,
       "low_coverage": true,
-      "seasonal": {
-        "verdict": "weak",
-        "lead": "USA",
-        "pct": 1.4
-      }
+      "seasonal": null
     },
     {
       "fund_id": "573156",
@@ -4316,15 +3406,11 @@
       "streak_dir": "down",
       "momentum_4w": -0.253,
       "trend": "flat",
-      "hitrate_q50": 77.78,
+      "hitrate_q50": 76.77,
       "coverage_pct": 55.56,
       "recommended": false,
       "low_coverage": true,
-      "seasonal": {
-        "verdict": "strong",
-        "lead": "Norden",
-        "pct": 87.5
-      }
+      "seasonal": null
     },
     {
       "fund_id": "1919",
@@ -4338,15 +3424,11 @@
       "streak_dir": "down",
       "momentum_4w": 0.172,
       "trend": "flat",
-      "hitrate_q50": 70.31,
-      "coverage_pct": 40.62,
+      "hitrate_q50": 71.88,
+      "coverage_pct": 31.77,
       "recommended": false,
       "low_coverage": true,
-      "seasonal": {
-        "verdict": "strong",
-        "lead": "Sverige",
-        "pct": 90.3
-      }
+      "seasonal": null
     },
     {
       "fund_id": "96927",
@@ -4360,15 +3442,11 @@
       "streak_dir": "down",
       "momentum_4w": -0.329,
       "trend": "flat",
-      "hitrate_q50": 60.57,
-      "coverage_pct": 29.14,
+      "hitrate_q50": 60.0,
+      "coverage_pct": 39.43,
       "recommended": false,
       "low_coverage": true,
-      "seasonal": {
-        "verdict": "weak",
-        "lead": "USA",
-        "pct": 1.4
-      }
+      "seasonal": null
     },
     {
       "fund_id": "1887",
@@ -4382,37 +3460,29 @@
       "streak_dir": "down",
       "momentum_4w": -0.277,
       "trend": "flat",
-      "hitrate_q50": 53.12,
-      "coverage_pct": 22.92,
+      "hitrate_q50": 45.83,
+      "coverage_pct": 28.12,
       "recommended": false,
       "low_coverage": true,
-      "seasonal": {
-        "verdict": "weak",
-        "lead": "Global",
-        "pct": 26.4
-      }
+      "seasonal": null
     },
     {
-      "fund_id": "1546",
-      "ppm_code": "768556",
-      "name": "BGF US Basic Value A2",
-      "tags": "Aktiefond, USA, Värdebolag",
-      "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/1546",
-      "change_pct": -1.522,
+      "fund_id": "1886",
+      "ppm_code": "301580",
+      "name": "SEB Aktiesparfond",
+      "tags": "Aktiefond, Global & Sverige",
+      "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/1886",
+      "change_pct": -1.525,
       "direction": "down",
       "streak": 2,
       "streak_dir": "down",
-      "momentum_4w": -0.381,
+      "momentum_4w": 0.065,
       "trend": "flat",
-      "hitrate_q50": 76.56,
-      "coverage_pct": 36.98,
+      "hitrate_q50": 54.69,
+      "coverage_pct": 26.56,
       "recommended": false,
       "low_coverage": true,
-      "seasonal": {
-        "verdict": "weak",
-        "lead": "USA",
-        "pct": 1.4
-      }
+      "seasonal": null
     },
     {
       "fund_id": "648075",
@@ -4426,15 +3496,11 @@
       "streak_dir": "down",
       "momentum_4w": -0.037,
       "trend": "flat",
-      "hitrate_q50": 74.44,
-      "coverage_pct": 66.67,
+      "hitrate_q50": 68.89,
+      "coverage_pct": 61.11,
       "recommended": false,
       "low_coverage": false,
-      "seasonal": {
-        "verdict": "strong",
-        "lead": "Sverige",
-        "pct": 90.3
-      }
+      "seasonal": null
     },
     {
       "fund_id": "20993",
@@ -4449,14 +3515,28 @@
       "momentum_4w": 0.106,
       "trend": "flat",
       "hitrate_q50": 72.92,
-      "coverage_pct": 43.75,
+      "coverage_pct": 32.29,
       "recommended": false,
       "low_coverage": true,
-      "seasonal": {
-        "verdict": "strong",
-        "lead": "Sverige",
-        "pct": 90.3
-      }
+      "seasonal": null
+    },
+    {
+      "fund_id": "1478",
+      "ppm_code": "511139",
+      "name": "Skandia USA",
+      "tags": "Aktiefond, USA, Mix bolag",
+      "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/1478",
+      "change_pct": -1.535,
+      "direction": "down",
+      "streak": 3,
+      "streak_dir": "down",
+      "momentum_4w": -0.3,
+      "trend": "flat",
+      "hitrate_q50": 85.94,
+      "coverage_pct": 38.54,
+      "recommended": false,
+      "low_coverage": true,
+      "seasonal": null
     },
     {
       "fund_id": "2300",
@@ -4470,15 +3550,11 @@
       "streak_dir": "down",
       "momentum_4w": -0.042,
       "trend": "flat",
-      "hitrate_q50": 57.81,
-      "coverage_pct": 35.94,
+      "hitrate_q50": 47.4,
+      "coverage_pct": 38.02,
       "recommended": false,
       "low_coverage": true,
-      "seasonal": {
-        "verdict": "strong",
-        "lead": "Global & Sverige",
-        "pct": 76.4
-      }
+      "seasonal": null
     },
     {
       "fund_id": "1464",
@@ -4492,15 +3568,11 @@
       "streak_dir": "down",
       "momentum_4w": -0.409,
       "trend": "flat",
-      "hitrate_q50": 59.9,
-      "coverage_pct": 23.96,
+      "hitrate_q50": 51.56,
+      "coverage_pct": 22.92,
       "recommended": false,
       "low_coverage": true,
-      "seasonal": {
-        "verdict": "weak",
-        "lead": "USA",
-        "pct": 1.4
-      }
+      "seasonal": null
     },
     {
       "fund_id": "592235",
@@ -4514,15 +3586,11 @@
       "streak_dir": "down",
       "momentum_4w": -0.17,
       "trend": "flat",
-      "hitrate_q50": 82.8,
-      "coverage_pct": 40.86,
+      "hitrate_q50": 80.65,
+      "coverage_pct": 43.01,
       "recommended": false,
       "low_coverage": true,
-      "seasonal": {
-        "verdict": "strong",
-        "lead": "Sverige",
-        "pct": 90.3
-      }
+      "seasonal": null
     },
     {
       "fund_id": "2384",
@@ -4537,14 +3605,10 @@
       "momentum_4w": -0.391,
       "trend": "flat",
       "hitrate_q50": 54.17,
-      "coverage_pct": 23.44,
+      "coverage_pct": 23.96,
       "recommended": false,
       "low_coverage": true,
-      "seasonal": {
-        "verdict": "weak",
-        "lead": "Global",
-        "pct": 26.4
-      }
+      "seasonal": null
     },
     {
       "fund_id": "143369",
@@ -4558,37 +3622,47 @@
       "streak_dir": "down",
       "momentum_4w": 0.584,
       "trend": "up",
-      "hitrate_q50": 63.86,
-      "coverage_pct": 32.53,
+      "hitrate_q50": 59.64,
+      "coverage_pct": 40.96,
       "recommended": false,
       "low_coverage": true,
-      "seasonal": {
-        "verdict": "strong",
-        "lead": "Aktiefond",
-        "pct": 68.1
-      }
+      "seasonal": null
     },
     {
-      "fund_id": "315116",
-      "ppm_code": "465914",
-      "name": "Handelsbanken Sverige 100 Index (A1 SEK)",
-      "tags": "Aktiefond, Sverige, Index",
-      "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/315116",
-      "change_pct": -1.571,
+      "fund_id": "1983",
+      "ppm_code": "495482",
+      "name": "SEB Sverigefond",
+      "tags": "Aktiefond, Sverige",
+      "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/1983",
+      "change_pct": -1.575,
       "direction": "down",
-      "streak": 1,
+      "streak": 2,
       "streak_dir": "down",
-      "momentum_4w": -0.306,
+      "momentum_4w": 0.131,
       "trend": "flat",
-      "hitrate_q50": 78.52,
-      "coverage_pct": 40.0,
+      "hitrate_q50": 72.4,
+      "coverage_pct": 53.12,
       "recommended": false,
       "low_coverage": true,
-      "seasonal": {
-        "verdict": "strong",
-        "lead": "Sverige",
-        "pct": 90.3
-      }
+      "seasonal": null
+    },
+    {
+      "fund_id": "166",
+      "ppm_code": "914945",
+      "name": "SEB Asienfond ex Japan A",
+      "tags": "Aktiefond, Asien ex Japan",
+      "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/166",
+      "change_pct": -1.575,
+      "direction": "down",
+      "streak": 3,
+      "streak_dir": "down",
+      "momentum_4w": 0.797,
+      "trend": "up",
+      "hitrate_q50": 57.81,
+      "coverage_pct": 21.35,
+      "recommended": false,
+      "low_coverage": true,
+      "seasonal": null
     },
     {
       "fund_id": "1268",
@@ -4602,15 +3676,11 @@
       "streak_dir": "down",
       "momentum_4w": 0.133,
       "trend": "flat",
-      "hitrate_q50": 61.98,
-      "coverage_pct": 22.4,
+      "hitrate_q50": 60.94,
+      "coverage_pct": 22.92,
       "recommended": false,
       "low_coverage": true,
-      "seasonal": {
-        "verdict": "weak",
-        "lead": "Mix bolag",
-        "pct": 31.9
-      }
+      "seasonal": null
     },
     {
       "fund_id": "1949",
@@ -4624,59 +3694,47 @@
       "streak_dir": "down",
       "momentum_4w": 0.264,
       "trend": "flat",
-      "hitrate_q50": 72.4,
-      "coverage_pct": 45.83,
+      "hitrate_q50": 73.44,
+      "coverage_pct": 39.06,
       "recommended": false,
       "low_coverage": true,
-      "seasonal": {
-        "verdict": "strong",
-        "lead": "Sverige",
-        "pct": 90.3
-      }
+      "seasonal": null
     },
     {
-      "fund_id": "2983",
-      "ppm_code": "688986",
-      "name": "Pictet-Longevity R USD",
-      "tags": "Aktiefond, Branschfond, Läkemedel",
-      "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/2983",
-      "change_pct": -1.602,
-      "direction": "down",
-      "streak": 1,
-      "streak_dir": "down",
-      "momentum_4w": -0.037,
-      "trend": "flat",
-      "hitrate_q50": 67.19,
-      "coverage_pct": 73.44,
-      "recommended": false,
-      "low_coverage": false,
-      "seasonal": {
-        "verdict": "weak",
-        "lead": "Läkemedel",
-        "pct": 12.5
-      }
-    },
-    {
-      "fund_id": "118857",
-      "ppm_code": "989491",
-      "name": "Ålandsbanken Global Aktie B",
-      "tags": "Aktiefond, Global, Mix bolag",
-      "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/118857",
-      "change_pct": -1.607,
+      "fund_id": "508255",
+      "ppm_code": "459652",
+      "name": "Handelsbanken Sverige Selektiv",
+      "tags": "Aktiefond, Sverige",
+      "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/508255",
+      "change_pct": -1.597,
       "direction": "down",
       "streak": 2,
       "streak_dir": "down",
-      "momentum_4w": -0.661,
-      "trend": "down",
-      "hitrate_q50": 59.43,
-      "coverage_pct": 42.29,
+      "momentum_4w": 0.212,
+      "trend": "flat",
+      "hitrate_q50": 71.84,
+      "coverage_pct": 56.31,
       "recommended": false,
       "low_coverage": true,
-      "seasonal": {
-        "verdict": "weak",
-        "lead": "Global",
-        "pct": 26.4
-      }
+      "seasonal": null
+    },
+    {
+      "fund_id": "1651",
+      "ppm_code": "484923",
+      "name": "SEB Nordenfond",
+      "tags": "Aktiefond, Norden",
+      "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/1651",
+      "change_pct": -1.601,
+      "direction": "down",
+      "streak": 2,
+      "streak_dir": "down",
+      "momentum_4w": 0.192,
+      "trend": "flat",
+      "hitrate_q50": 76.04,
+      "coverage_pct": 54.69,
+      "recommended": false,
+      "low_coverage": true,
+      "seasonal": null
     },
     {
       "fund_id": "2155",
@@ -4690,15 +3748,29 @@
       "streak_dir": "down",
       "momentum_4w": 0.779,
       "trend": "up",
-      "hitrate_q50": 47.4,
-      "coverage_pct": 25.52,
+      "hitrate_q50": 57.81,
+      "coverage_pct": 29.17,
       "recommended": false,
       "low_coverage": true,
-      "seasonal": {
-        "verdict": "strong",
-        "lead": "Tillväxtmarknader",
-        "pct": 70.8
-      }
+      "seasonal": null
+    },
+    {
+      "fund_id": "2240",
+      "ppm_code": "123679",
+      "name": "Handelsbanken Global Tema (A1 SEK)",
+      "tags": "Aktiefond, Global, Tillväxtbolag",
+      "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/2240",
+      "change_pct": -1.637,
+      "direction": "down",
+      "streak": 3,
+      "streak_dir": "down",
+      "momentum_4w": -0.157,
+      "trend": "flat",
+      "hitrate_q50": 55.73,
+      "coverage_pct": 33.85,
+      "recommended": false,
+      "low_coverage": true,
+      "seasonal": null
     },
     {
       "fund_id": "373",
@@ -4712,15 +3784,29 @@
       "streak_dir": "down",
       "momentum_4w": -0.252,
       "trend": "flat",
-      "hitrate_q50": 46.88,
-      "coverage_pct": 39.06,
+      "hitrate_q50": 45.31,
+      "coverage_pct": 29.17,
       "recommended": false,
       "low_coverage": true,
-      "seasonal": {
-        "verdict": "neutral",
-        "lead": "Ny teknik",
-        "pct": 45.8
-      }
+      "seasonal": null
+    },
+    {
+      "fund_id": "944976",
+      "ppm_code": "715955",
+      "name": "Avanza Emerging Markets",
+      "tags": "Aktiefond, Tillväxtmarknader, Index",
+      "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/944976",
+      "change_pct": -1.684,
+      "direction": "down",
+      "streak": 3,
+      "streak_dir": "down",
+      "momentum_4w": 0.665,
+      "trend": "up",
+      "hitrate_q50": 52.73,
+      "coverage_pct": 18.18,
+      "recommended": false,
+      "low_coverage": true,
+      "seasonal": null
     },
     {
       "fund_id": "1870",
@@ -4734,37 +3820,29 @@
       "streak_dir": "down",
       "momentum_4w": -0.268,
       "trend": "flat",
-      "hitrate_q50": 53.12,
-      "coverage_pct": 47.4,
+      "hitrate_q50": 52.08,
+      "coverage_pct": 46.35,
       "recommended": false,
       "low_coverage": true,
-      "seasonal": {
-        "verdict": "strong",
-        "lead": "Sverige",
-        "pct": 90.3
-      }
+      "seasonal": null
     },
     {
-      "fund_id": "600081",
-      "ppm_code": "780411",
-      "name": "UB Infra A",
-      "tags": "Aktiefond, Branschfond, Infrastruktur",
-      "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/600081",
-      "change_pct": -1.733,
+      "fund_id": "58",
+      "ppm_code": "608463",
+      "name": "BGF Asian Dragon A2",
+      "tags": "Aktiefond, Asien ex Japan",
+      "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/58",
+      "change_pct": -1.734,
       "direction": "down",
       "streak": 1,
       "streak_dir": "down",
-      "momentum_4w": 0.116,
+      "momentum_4w": -0.109,
       "trend": "flat",
-      "hitrate_q50": 65.45,
-      "coverage_pct": 60.91,
+      "hitrate_q50": 57.29,
+      "coverage_pct": 14.58,
       "recommended": false,
-      "low_coverage": false,
-      "seasonal": {
-        "verdict": "strong",
-        "lead": "Aktiefond",
-        "pct": 68.1
-      }
+      "low_coverage": true,
+      "seasonal": null
     },
     {
       "fund_id": "135",
@@ -4778,37 +3856,11 @@
       "streak_dir": "down",
       "momentum_4w": 0.83,
       "trend": "up",
-      "hitrate_q50": 57.29,
-      "coverage_pct": 13.02,
+      "hitrate_q50": 56.77,
+      "coverage_pct": 22.4,
       "recommended": false,
       "low_coverage": true,
-      "seasonal": {
-        "verdict": "strong",
-        "lead": "Asien ex Japan",
-        "pct": 79.2
-      }
-    },
-    {
-      "fund_id": "1340460",
-      "ppm_code": "183178",
-      "name": "Alfred Berg Norge R (NOK)",
-      "tags": "Aktiefond, Norge",
-      "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/1340460",
-      "change_pct": -1.777,
-      "direction": "down",
-      "streak": 1,
-      "streak_dir": "down",
-      "momentum_4w": 0.114,
-      "trend": "flat",
-      "hitrate_q50": 74.48,
-      "coverage_pct": 48.96,
-      "recommended": false,
-      "low_coverage": true,
-      "seasonal": {
-        "verdict": "strong",
-        "lead": "Norge",
-        "pct": 98.6
-      }
+      "seasonal": null
     },
     {
       "fund_id": "130487",
@@ -4822,74 +3874,26 @@
       "streak_dir": "down",
       "momentum_4w": 0.141,
       "trend": "flat",
-      "hitrate_q50": 57.14,
-      "coverage_pct": 35.12,
+      "hitrate_q50": 58.33,
+      "coverage_pct": 36.31,
       "recommended": false,
       "low_coverage": true,
-      "seasonal": {
-        "verdict": "strong",
-        "lead": "Aktiefond",
-        "pct": 68.1
-      }
+      "seasonal": null
     },
     {
-      "fund_id": "473",
-      "ppm_code": "229922",
-      "name": "SEB Läkemedelsfond",
-      "tags": "Aktiefond, Branschfond, Läkemedel",
-      "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/473",
-      "change_pct": -1.868,
+      "fund_id": "2187",
+      "ppm_code": "425067",
+      "name": "Templeton Emerging Markets A(acc)USD",
+      "tags": "Aktiefond, Tillväxtmarknader",
+      "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/2187",
+      "change_pct": -1.913,
       "direction": "down",
-      "streak": 1,
+      "streak": 3,
       "streak_dir": "down",
-      "momentum_4w": 0.278,
+      "momentum_4w": 0.03,
       "trend": "flat",
-      "hitrate_q50": 60.42,
-      "coverage_pct": 47.92,
-      "recommended": false,
-      "low_coverage": true,
-      "seasonal": {
-        "verdict": "weak",
-        "lead": "Läkemedel",
-        "pct": 12.5
-      }
-    },
-    {
-      "fund_id": "1340461",
-      "ppm_code": "147348",
-      "name": "Alfred Berg Aktiv R (NOK)",
-      "tags": "Aktiefond, Norge",
-      "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/1340461",
-      "change_pct": -1.928,
-      "direction": "down",
-      "streak": 1,
-      "streak_dir": "down",
-      "momentum_4w": 0.038,
-      "trend": "flat",
-      "hitrate_q50": 68.75,
-      "coverage_pct": 45.31,
-      "recommended": false,
-      "low_coverage": true,
-      "seasonal": {
-        "verdict": "strong",
-        "lead": "Norge",
-        "pct": 98.6
-      }
-    },
-    {
-      "fund_id": "41567",
-      "ppm_code": "",
-      "name": "ISIN SE0001718388",
-      "tags": "",
-      "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/41567",
-      "change_pct": -1.931,
-      "direction": "down",
-      "streak": 1,
-      "streak_dir": "down",
-      "momentum_4w": -0.349,
-      "trend": "flat",
-      "hitrate_q50": 71.81,
-      "coverage_pct": 19.68,
+      "hitrate_q50": 57.29,
+      "coverage_pct": 14.06,
       "recommended": false,
       "low_coverage": true,
       "seasonal": null
@@ -4906,15 +3910,29 @@
       "streak_dir": "down",
       "momentum_4w": -0.16,
       "trend": "flat",
-      "hitrate_q50": 63.23,
-      "coverage_pct": 48.39,
+      "hitrate_q50": 62.58,
+      "coverage_pct": 47.1,
       "recommended": false,
       "low_coverage": true,
-      "seasonal": {
-        "verdict": "strong",
-        "lead": "Aktiefond",
-        "pct": 68.1
-      }
+      "seasonal": null
+    },
+    {
+      "fund_id": "2138",
+      "ppm_code": "191080",
+      "name": "Barings Global Emerging Mkts A Inc",
+      "tags": "Aktiefond, Tillväxtmarknader",
+      "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/2138",
+      "change_pct": -2.021,
+      "direction": "down",
+      "streak": 3,
+      "streak_dir": "down",
+      "momentum_4w": 0.418,
+      "trend": "flat",
+      "hitrate_q50": 57.81,
+      "coverage_pct": 19.79,
+      "recommended": false,
+      "low_coverage": true,
+      "seasonal": null
     },
     {
       "fund_id": "142",
@@ -4922,21 +3940,17 @@
       "name": "Barings Asia Growth ClassA USD Inc",
       "tags": "Aktiefond, Asien ex Japan",
       "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/142",
-      "change_pct": -2.154,
+      "change_pct": -2.03,
       "direction": "down",
       "streak": 3,
       "streak_dir": "down",
-      "momentum_4w": 0.688,
+      "momentum_4w": 0.719,
       "trend": "up",
-      "hitrate_q50": 59.38,
-      "coverage_pct": 15.62,
+      "hitrate_q50": 58.85,
+      "coverage_pct": 23.96,
       "recommended": false,
       "low_coverage": true,
-      "seasonal": {
-        "verdict": "strong",
-        "lead": "Asien ex Japan",
-        "pct": 79.2
-      }
+      "seasonal": null
     },
     {
       "fund_id": "541",
@@ -4944,21 +3958,35 @@
       "name": "BGF World Financials A2",
       "tags": "Aktiefond, Branschfond, Finans",
       "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/541",
-      "change_pct": -2.168,
+      "change_pct": -2.044,
       "direction": "down",
       "streak": 3,
       "streak_dir": "down",
-      "momentum_4w": -0.821,
+      "momentum_4w": -0.79,
       "trend": "down",
-      "hitrate_q50": 46.88,
-      "coverage_pct": 35.94,
+      "hitrate_q50": 84.38,
+      "coverage_pct": 38.02,
       "recommended": false,
       "low_coverage": true,
-      "seasonal": {
-        "verdict": "strong",
-        "lead": "Aktiefond",
-        "pct": 68.1
-      }
+      "seasonal": null
+    },
+    {
+      "fund_id": "396",
+      "ppm_code": "296749",
+      "name": "Pictet-Digital R USD",
+      "tags": "Aktiefond, Branschfond, Ny teknik",
+      "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/396",
+      "change_pct": -2.211,
+      "direction": "down",
+      "streak": 1,
+      "streak_dir": "down",
+      "momentum_4w": 0.336,
+      "trend": "flat",
+      "hitrate_q50": 41.67,
+      "coverage_pct": 29.69,
+      "recommended": false,
+      "low_coverage": true,
+      "seasonal": null
     },
     {
       "fund_id": "1961",
@@ -4972,15 +4000,11 @@
       "streak_dir": "down",
       "momentum_4w": -0.564,
       "trend": "down",
-      "hitrate_q50": 73.96,
+      "hitrate_q50": 75.52,
       "coverage_pct": 27.08,
       "recommended": false,
       "low_coverage": true,
-      "seasonal": {
-        "verdict": "strong",
-        "lead": "Sverige",
-        "pct": 90.3
-      }
+      "seasonal": null
     },
     {
       "fund_id": "367456",
@@ -4994,37 +4018,29 @@
       "streak_dir": "down",
       "momentum_4w": -0.221,
       "trend": "flat",
-      "hitrate_q50": 55.24,
-      "coverage_pct": 22.38,
+      "hitrate_q50": 53.85,
+      "coverage_pct": 28.67,
       "recommended": false,
       "low_coverage": true,
-      "seasonal": {
-        "verdict": "strong",
-        "lead": "Tillväxtmarknader",
-        "pct": 70.8
-      }
+      "seasonal": null
     },
     {
-      "fund_id": "1604",
-      "ppm_code": "625236",
-      "name": "BGF US Mid-Cap Value A2",
-      "tags": "Aktiefond, USA, Medelstora bolag",
-      "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/1604",
-      "change_pct": -2.278,
+      "fund_id": "187",
+      "ppm_code": "917955",
+      "name": "Pictet-Asian Equities Ex Japan R USD",
+      "tags": "Aktiefond, Asien ex Japan",
+      "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/187",
+      "change_pct": -2.335,
       "direction": "down",
       "streak": 1,
       "streak_dir": "down",
-      "momentum_4w": -0.057,
+      "momentum_4w": 0.247,
       "trend": "flat",
-      "hitrate_q50": 63.02,
-      "coverage_pct": 39.06,
+      "hitrate_q50": 57.59,
+      "coverage_pct": 12.57,
       "recommended": false,
       "low_coverage": true,
-      "seasonal": {
-        "verdict": "weak",
-        "lead": "USA",
-        "pct": 1.4
-      }
+      "seasonal": null
     },
     {
       "fund_id": "431",
@@ -5032,21 +4048,71 @@
       "name": "BGF World Technology A2",
       "tags": "Aktiefond, Branschfond, Ny teknik",
       "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/431",
-      "change_pct": -2.487,
+      "change_pct": -2.363,
       "direction": "down",
       "streak": 1,
       "streak_dir": "down",
-      "momentum_4w": 0.322,
+      "momentum_4w": 0.352,
       "trend": "flat",
-      "hitrate_q50": 50.52,
-      "coverage_pct": 20.83,
+      "hitrate_q50": 47.4,
+      "coverage_pct": 21.35,
       "recommended": false,
       "low_coverage": true,
-      "seasonal": {
-        "verdict": "neutral",
-        "lead": "Ny teknik",
-        "pct": 45.8
-      }
+      "seasonal": null
+    },
+    {
+      "fund_id": "2186",
+      "ppm_code": "404236",
+      "name": "Pictet-Emerging Markets R USD",
+      "tags": "Aktiefond, Tillväxtmarknader",
+      "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/2186",
+      "change_pct": -2.379,
+      "direction": "down",
+      "streak": 1,
+      "streak_dir": "down",
+      "momentum_4w": 0.251,
+      "trend": "flat",
+      "hitrate_q50": 55.73,
+      "coverage_pct": 18.23,
+      "recommended": false,
+      "low_coverage": true,
+      "seasonal": null
+    },
+    {
+      "fund_id": "58850",
+      "ppm_code": "968891",
+      "name": "Pictet-Security R USD",
+      "tags": "Aktiefond, Global, Flexibel storlek bolag",
+      "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/58850",
+      "change_pct": -2.405,
+      "direction": "down",
+      "streak": 1,
+      "streak_dir": "down",
+      "momentum_4w": 1.603,
+      "trend": "up",
+      "hitrate_q50": 58.38,
+      "coverage_pct": 36.76,
+      "recommended": false,
+      "low_coverage": true,
+      "seasonal": null
+    },
+    {
+      "fund_id": "2145",
+      "ppm_code": "231100",
+      "name": "BGF Emerging Markets A2",
+      "tags": "Aktiefond, Tillväxtmarknader",
+      "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/2145",
+      "change_pct": -2.513,
+      "direction": "down",
+      "streak": 1,
+      "streak_dir": "down",
+      "momentum_4w": -0.037,
+      "trend": "flat",
+      "hitrate_q50": 57.81,
+      "coverage_pct": 19.27,
+      "recommended": false,
+      "low_coverage": true,
+      "seasonal": null
     },
     {
       "fund_id": "167",
@@ -5061,124 +4127,28 @@
       "momentum_4w": -0.663,
       "trend": "down",
       "hitrate_q50": 69.79,
-      "coverage_pct": 39.06,
+      "coverage_pct": 39.58,
       "recommended": false,
       "low_coverage": true,
-      "seasonal": {
-        "verdict": "strong",
-        "lead": "Aktiefond",
-        "pct": 68.1
-      }
+      "seasonal": null
     },
     {
-      "fund_id": "334858",
-      "ppm_code": "502922",
-      "name": "Allianz Global Metals and Mining A EUR",
-      "tags": "Aktiefond, Branschfond, Råvaror",
-      "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/334858",
-      "change_pct": -2.855,
+      "fund_id": "133428",
+      "ppm_code": "994095",
+      "name": "Fidelity Asia Pacific Opps A-Acc-EUR",
+      "tags": "Aktiefond, Asien & Australien ex Japan",
+      "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/133428",
+      "change_pct": -2.577,
       "direction": "down",
       "streak": 1,
       "streak_dir": "down",
-      "momentum_4w": -0.373,
-      "trend": "flat",
-      "hitrate_q50": 55.71,
-      "coverage_pct": 13.57,
-      "recommended": false,
-      "low_coverage": true,
-      "seasonal": {
-        "verdict": "strong",
-        "lead": "Råvaror",
-        "pct": 84.7
-      }
-    },
-    {
-      "fund_id": "1376",
-      "ppm_code": "661066",
-      "name": "BGF Latin American A2",
-      "tags": "Aktiefond, Latinamerika",
-      "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/1376",
-      "change_pct": -2.927,
-      "direction": "down",
-      "streak": 2,
-      "streak_dir": "down",
-      "momentum_4w": -0.347,
-      "trend": "flat",
-      "hitrate_q50": 58.33,
-      "coverage_pct": 22.4,
-      "recommended": false,
-      "low_coverage": true,
-      "seasonal": {
-        "verdict": "strong",
-        "lead": "Aktiefond",
-        "pct": 68.1
-      }
-    },
-    {
-      "fund_id": "316507",
-      "ppm_code": "536806",
-      "name": "BGF Natural Resources A2",
-      "tags": "Aktiefond, Branschfond, Råvaror",
-      "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/316507",
-      "change_pct": -3.632,
-      "direction": "down",
-      "streak": 1,
-      "streak_dir": "down",
-      "momentum_4w": -0.67,
+      "momentum_4w": -0.866,
       "trend": "down",
-      "hitrate_q50": 67.63,
-      "coverage_pct": 38.13,
+      "hitrate_q50": 57.89,
+      "coverage_pct": 40.35,
       "recommended": false,
       "low_coverage": true,
-      "seasonal": {
-        "verdict": "strong",
-        "lead": "Råvaror",
-        "pct": 84.7
-      }
-    },
-    {
-      "fund_id": "112622",
-      "ppm_code": "532558",
-      "name": "Franklin Natural Resources A(acc)USD",
-      "tags": "Aktiefond, Branschfond, Energi",
-      "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/112622",
-      "change_pct": -4.554,
-      "direction": "down",
-      "streak": 1,
-      "streak_dir": "down",
-      "momentum_4w": -0.711,
-      "trend": "down",
-      "hitrate_q50": 46.07,
-      "coverage_pct": 47.75,
-      "recommended": false,
-      "low_coverage": true,
-      "seasonal": {
-        "verdict": "strong",
-        "lead": "Aktiefond",
-        "pct": 68.1
-      }
-    },
-    {
-      "fund_id": "540",
-      "ppm_code": "517748",
-      "name": "BGF World Energy A2",
-      "tags": "Aktiefond, Branschfond, Energi",
-      "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/540",
-      "change_pct": -4.586,
-      "direction": "down",
-      "streak": 1,
-      "streak_dir": "down",
-      "momentum_4w": -0.451,
-      "trend": "flat",
-      "hitrate_q50": 55.73,
-      "coverage_pct": 53.65,
-      "recommended": false,
-      "low_coverage": true,
-      "seasonal": {
-        "verdict": "strong",
-        "lead": "Aktiefond",
-        "pct": 68.1
-      }
+      "seasonal": null
     }
   ]
 }
