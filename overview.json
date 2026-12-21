@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-18",
+  "generated": "2026-12-21",
   "week_from": "2026-12-14",
   "min_coverage_pct": 60.0,
   "seasonal_month": 12,
@@ -76,8 +76,8 @@
       "streak_dir": "up",
       "momentum_4w": 0.982,
       "trend": "up",
-      "hitrate_q50": 91.07,
-      "coverage_pct": 87.5,
+      "hitrate_q50": 88.1,
+      "coverage_pct": 80.95,
       "recommended": false,
       "low_coverage": false,
       "seasonal": null
@@ -2021,7 +2021,7 @@
       "momentum_4w": -0.401,
       "trend": "flat",
       "hitrate_q50": 83.63,
-      "coverage_pct": 80.7,
+      "coverage_pct": 83.63,
       "recommended": false,
       "low_coverage": false,
       "seasonal": null

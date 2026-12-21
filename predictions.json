@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-18",
+  "generated": "2026-12-21",
   "target_mode": "quantile",
   "scaler_mode": "robust",
   "active_models": [
@@ -19,15 +19,15 @@
         "name": "DNB SMB S",
         "tags": "Aktiefond, Norge",
         "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/1509085",
-        "score": 135.438,
+        "score": 153.66,
         "hitrate_q50": 76.47,
         "coverage_pct": 88.24,
         "mae_q50": 0.4456,
         "signal": "HOLD",
         "forecast": {
-          "q10": -0.0748,
-          "q50": 1.4617,
-          "q90": 2.2793
+          "q10": -0.0401,
+          "q50": 1.8536,
+          "q90": 2.1758
         },
         "seasonal": null,
         "consensus": {
@@ -61,10 +61,57 @@
         },
         "rationale": "76% hit-rate; 0.446pp MAE; 3/3 models agree (bullish); 50% hit-rate over last 12 weeks; cycle phase PANIC/CRISIS (bias -1.0, favors bonds, money-market, gold).",
         "charts": {
-          "ensemble": "top-2026-12-18/1509085/h1w_ensemble.png",
-          "individual": "top-2026-12-18/1509085/h1w_individual.png"
+          "ensemble": "top-2026-12-21/1509085/h1w_ensemble.png",
+          "individual": "top-2026-12-21/1509085/h1w_individual.png"
         },
-        "sticky": true
+        "sticky": false
+      },
+      {
+        "fund_id": "455",
+        "ppm_code": "389239",
+        "name": "Franklin Biotechnology Discovery Fund",
+        "tags": "",
+        "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/455",
+        "score": 107.998,
+        "hitrate_q50": 90.8,
+        "coverage_pct": 82.76,
+        "mae_q50": 2.1085,
+        "signal": "BUY",
+        "forecast": {
+          "q10": -0.0326,
+          "q50": 1.2824,
+          "q90": 2.8608
+        },
+        "seasonal": null,
+        "consensus": {
+          "n_agree": 3,
+          "n_models": 3,
+          "n_up": 3,
+          "n_down": 0,
+          "models": [
+            "gru",
+            "lstm",
+            "tcn",
+            "xgboost"
+          ]
+        },
+        "warnings": [],
+        "backtest": {
+          "weeks": 12,
+          "hit_rate_pct": 66.7,
+          "mae": 3.0993,
+          "last_pred_q50": 1.4005,
+          "last_actual": 2.2727,
+          "last_error": -0.8721,
+          "last_direction_ok": true,
+          "date_from": "2026-09-21",
+          "date_to": "2026-12-14"
+        },
+        "rationale": "91% hit-rate; 2.109pp MAE; 3/3 models agree (bullish); 67% hit-rate over last 12 weeks; cycle phase PANIC/CRISIS (bias -1.0, favors bonds, money-market, gold).",
+        "charts": {
+          "ensemble": "top-2026-12-21/455/h1w_ensemble.png",
+          "individual": "top-2026-12-21/455/h1w_individual.png"
+        }
       },
       {
         "fund_id": "70371",
@@ -72,15 +119,15 @@
         "name": "Franklin India A(acc)USD",
         "tags": "Aktiefond, Indien",
         "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/70371",
-        "score": 107.425,
+        "score": 106.526,
         "hitrate_q50": 82.81,
         "coverage_pct": 81.77,
         "mae_q50": 0.3624,
         "signal": "BUY",
         "forecast": {
-          "q10": -0.0831,
-          "q50": 0.7554,
-          "q90": 2.1895
+          "q10": -0.0839,
+          "q50": 0.7383,
+          "q90": 2.2349
         },
         "seasonal": null,
         "consensus": {
@@ -114,55 +161,8 @@
         },
         "rationale": "83% hit-rate; 0.362pp MAE; 3/3 models agree (bullish); 67% hit-rate over last 12 weeks; cycle phase PANIC/CRISIS (bias -1.0, favors bonds, money-market, gold).",
         "charts": {
-          "ensemble": "top-2026-12-18/70371/h1w_ensemble.png",
-          "individual": "top-2026-12-18/70371/h1w_individual.png"
-        }
-      },
-      {
-        "fund_id": "455",
-        "ppm_code": "389239",
-        "name": "Franklin Biotechnology Discovery Fund",
-        "tags": "",
-        "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/455",
-        "score": 105.208,
-        "hitrate_q50": 90.8,
-        "coverage_pct": 82.76,
-        "mae_q50": 2.1085,
-        "signal": "BUY",
-        "forecast": {
-          "q10": -0.0349,
-          "q50": 1.1735,
-          "q90": 3.092
-        },
-        "seasonal": null,
-        "consensus": {
-          "n_agree": 3,
-          "n_models": 3,
-          "n_up": 3,
-          "n_down": 0,
-          "models": [
-            "gru",
-            "lstm",
-            "tcn",
-            "xgboost"
-          ]
-        },
-        "warnings": [],
-        "backtest": {
-          "weeks": 12,
-          "hit_rate_pct": 66.7,
-          "mae": 3.0993,
-          "last_pred_q50": 1.4005,
-          "last_actual": 2.2727,
-          "last_error": -0.8721,
-          "last_direction_ok": true,
-          "date_from": "2026-09-21",
-          "date_to": "2026-12-14"
-        },
-        "rationale": "91% hit-rate; 2.109pp MAE; 3/3 models agree (bullish); 67% hit-rate over last 12 weeks; cycle phase PANIC/CRISIS (bias -1.0, favors bonds, money-market, gold).",
-        "charts": {
-          "ensemble": "top-2026-12-18/455/h1w_ensemble.png",
-          "individual": "top-2026-12-18/455/h1w_individual.png"
+          "ensemble": "top-2026-12-21/70371/h1w_ensemble.png",
+          "individual": "top-2026-12-21/70371/h1w_individual.png"
         }
       }
     ]
