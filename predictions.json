@@ -10,7 +10,104 @@
   ],
   "top_n_funds": 3,
   "winner_funds": 3,
-  "seasonal_month": null,
+  "seasonal_month": {
+    "month": 12,
+    "month_name": "december",
+    "strongest": [
+      {
+        "category": "Norge",
+        "avg_return": 0.4022,
+        "win_rate": 63.4,
+        "n_weeks": 399
+      },
+      {
+        "category": "Fastighetsbolag",
+        "avg_return": 0.3951,
+        "win_rate": 62.4,
+        "n_weeks": 255
+      },
+      {
+        "category": "Små-/medelstora bolag",
+        "avg_return": 0.3196,
+        "win_rate": 63.1,
+        "n_weeks": 1140
+      }
+    ],
+    "weakest": [
+      {
+        "category": "USA",
+        "avg_return": -0.0412,
+        "win_rate": 48.1,
+        "n_weeks": 1294
+      },
+      {
+        "category": "Värdebolag",
+        "avg_return": -0.0298,
+        "win_rate": 48.0,
+        "n_weeks": 250
+      },
+      {
+        "category": "Euro",
+        "avg_return": -0.0101,
+        "win_rate": 49.6,
+        "n_weeks": 421
+      }
+    ],
+    "n_categories": 36,
+    "n_negative": 4,
+    "median_return": 0.0688,
+    "breadth": "mixed",
+    "remaining": {
+      "favours": [
+        {
+          "category": "Norge",
+          "avg_return": 0.6986,
+          "win_rate": 69.3,
+          "n_weeks": 218
+        },
+        {
+          "category": "Råvaror",
+          "avg_return": 0.5997,
+          "win_rate": 67.8,
+          "n_weeks": 183
+        },
+        {
+          "category": "Fastighetsbolag",
+          "avg_return": 0.4438,
+          "win_rate": 69.1,
+          "n_weeks": 139
+        }
+      ],
+      "n_categories": 36
+    },
+    "top_funds": [
+      {
+        "fund_id": "2011",
+        "name": "ISIN SE0000837239",
+        "avg_return": 0.8716,
+        "win_rate": 73.6,
+        "n_weeks": 91,
+        "n_years": 21
+      },
+      {
+        "fund_id": "137448",
+        "name": "ISIN FI0008813142",
+        "avg_return": 0.8569,
+        "win_rate": 72.0,
+        "n_weeks": 82,
+        "n_years": 19
+      },
+      {
+        "fund_id": "221608",
+        "name": "ISIN LU0424682077",
+        "avg_return": 0.8493,
+        "win_rate": 71.2,
+        "n_weeks": 73,
+        "n_years": 17
+      }
+    ],
+    "n_excluded": 4
+  },
   "horizons": {
     "1w": [
       {
@@ -19,17 +116,39 @@
         "name": "DNB SMB S",
         "tags": "Aktiefond, Norge",
         "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/1509085",
-        "score": 81.646,
+        "score": 75.105,
         "hitrate_q50": 70.59,
         "coverage_pct": 58.82,
         "mae_q50": 0.6112,
         "signal": "HOLD",
         "forecast": {
-          "q10": -0.0393,
-          "q50": 0.8046,
-          "q90": 1.4547
+          "q10": -0.0562,
+          "q50": 0.7854,
+          "q90": 1.3857
         },
-        "seasonal": null,
+        "seasonal": {
+          "month": 12,
+          "month_name": "december",
+          "verdict": "strong",
+          "lead": "Norge",
+          "categories": [
+            {
+              "category": "Norge",
+              "avg_return": 0.4022,
+              "win_rate": 63.4,
+              "n_weeks": 399,
+              "month_percentile": 98.6
+            },
+            {
+              "category": "Aktiefond",
+              "avg_return": 0.1189,
+              "win_rate": 53.8,
+              "n_weeks": 12827,
+              "month_percentile": 68.1
+            }
+          ],
+          "summary": "Norge historiskt i december: +0.40%/vecka, 63% positiva veckor, percentil 99 (399 veckor)"
+        },
         "consensus": {
           "n_agree": 3,
           "n_models": 3,
@@ -45,21 +164,21 @@
         "warnings": [
           {
             "reason": "backtest",
-            "detail": "backtest 58.3% < 60%"
+            "detail": "backtest 50.0% < 60%"
           }
         ],
         "backtest": {
           "weeks": 12,
-          "hit_rate_pct": 58.3,
-          "mae": 1.727,
-          "last_pred_q50": 0.7356,
+          "hit_rate_pct": 50.0,
+          "mae": 1.7275,
+          "last_pred_q50": 0.7205,
           "last_actual": -0.6686,
-          "last_error": 1.4042,
+          "last_error": 1.3891,
           "last_direction_ok": false,
           "date_from": "2026-09-21",
           "date_to": "2026-12-14"
         },
-        "rationale": "71% hit-rate; 0.611pp MAE; 3/3 models agree (bullish); 58% hit-rate over last 12 weeks; cycle phase PANIC/CRISIS (bias -1.0, favors bonds, money-market, gold).",
+        "rationale": "71% hit-rate; 0.611pp MAE; 3/3 models agree (bullish); 50% hit-rate over last 12 weeks; cycle phase PANIC/CRISIS (bias -1.0, favors bonds, money-market, gold).",
         "charts": {
           "ensemble": "top-2026-12-23/1509085/h1w_ensemble.png",
           "individual": "top-2026-12-23/1509085/h1w_individual.png"
@@ -72,17 +191,39 @@
         "name": "BGF India A2",
         "tags": "Aktiefond, Indien",
         "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/56067",
-        "score": 125.801,
+        "score": 126.205,
         "hitrate_q50": 67.19,
         "coverage_pct": 53.65,
         "mae_q50": 0.8627,
         "signal": "BUY",
         "forecast": {
-          "q10": 0.1105,
-          "q50": 1.7922,
-          "q90": 2.0644
+          "q10": 0.1405,
+          "q50": 1.799,
+          "q90": 2.2906
         },
-        "seasonal": null,
+        "seasonal": {
+          "month": 12,
+          "month_name": "december",
+          "verdict": "neutral",
+          "lead": "Indien",
+          "categories": [
+            {
+              "category": "Indien",
+              "avg_return": 0.0522,
+              "win_rate": 52.1,
+              "n_weeks": 474,
+              "month_percentile": 43.1
+            },
+            {
+              "category": "Aktiefond",
+              "avg_return": 0.1189,
+              "win_rate": 53.8,
+              "n_weeks": 12827,
+              "month_percentile": 68.1
+            }
+          ],
+          "summary": "Indien historiskt i december: +0.05%/vecka, 52% positiva veckor, percentil 43 (474 veckor)"
+        },
         "consensus": {
           "n_agree": 3,
           "n_models": 3,
@@ -104,10 +245,10 @@
         "backtest": {
           "weeks": 12,
           "hit_rate_pct": 75.0,
-          "mae": 2.1324,
-          "last_pred_q50": 2.2297,
+          "mae": 2.1303,
+          "last_pred_q50": 2.2348,
           "last_actual": 0.7404,
-          "last_error": 1.4893,
+          "last_error": 1.4944,
           "last_direction_ok": true,
           "date_from": "2026-09-21",
           "date_to": "2026-12-14"
@@ -124,17 +265,39 @@
         "name": "Franklin India A(acc)USD",
         "tags": "Aktiefond, Indien",
         "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/70371",
-        "score": 117.0,
+        "score": 118.95,
         "hitrate_q50": 66.67,
         "coverage_pct": 50.0,
         "mae_q50": 1.1637,
         "signal": "BUY",
         "forecast": {
-          "q10": 0.4314,
-          "q50": 1.997,
-          "q90": 2.9109
+          "q10": 0.5406,
+          "q50": 2.0418,
+          "q90": 2.9938
         },
-        "seasonal": null,
+        "seasonal": {
+          "month": 12,
+          "month_name": "december",
+          "verdict": "neutral",
+          "lead": "Indien",
+          "categories": [
+            {
+              "category": "Indien",
+              "avg_return": 0.0522,
+              "win_rate": 52.1,
+              "n_weeks": 474,
+              "month_percentile": 43.1
+            },
+            {
+              "category": "Aktiefond",
+              "avg_return": 0.1189,
+              "win_rate": 53.8,
+              "n_weeks": 12827,
+              "month_percentile": 68.1
+            }
+          ],
+          "summary": "Indien historiskt i december: +0.05%/vecka, 52% positiva veckor, percentil 43 (474 veckor)"
+        },
         "consensus": {
           "n_agree": 3,
           "n_models": 3,
@@ -156,10 +319,10 @@
         "backtest": {
           "weeks": 12,
           "hit_rate_pct": 66.7,
-          "mae": 2.0204,
-          "last_pred_q50": 2.4565,
+          "mae": 2.0177,
+          "last_pred_q50": 2.4904,
           "last_actual": 0.2216,
-          "last_error": 2.2349,
+          "last_error": 2.2688,
           "last_direction_ok": true,
           "date_from": "2026-09-21",
           "date_to": "2026-12-14"
@@ -529,6 +692,24 @@
         "signal": "BUY"
       },
       {
+        "fund_id": "56067",
+        "ppm_code": "768499",
+        "name": "BGF India A2",
+        "tags": "Aktiefond, Indien",
+        "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/56067",
+        "hitrate_q50": 67.19,
+        "coverage_pct": 53.65,
+        "mae_q50": 0.8627,
+        "forecast_q10": 0.477,
+        "forecast_q50": 2.2297,
+        "forecast_q90": 2.6943,
+        "last_actual": 0.7404,
+        "momentum_4w": 1.2092,
+        "tritch_score": -1.0,
+        "tritch_phase": 0,
+        "signal": "BUY"
+      },
+      {
         "fund_id": "43947",
         "ppm_code": "469692",
         "name": "Nordea Indienfond",
@@ -542,24 +723,6 @@
         "forecast_q90": 2.5844,
         "last_actual": 0.4425,
         "momentum_4w": 1.6429,
-        "tritch_score": -1.0,
-        "tritch_phase": 0,
-        "signal": "BUY"
-      },
-      {
-        "fund_id": "121",
-        "ppm_code": "874271",
-        "name": "Pictet-Indian Equities R USD",
-        "tags": "Aktiefond, Indien",
-        "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/121",
-        "hitrate_q50": 67.71,
-        "coverage_pct": 54.17,
-        "mae_q50": 0.9239,
-        "forecast_q10": 0.4559,
-        "forecast_q50": 1.992,
-        "forecast_q90": 3.1721,
-        "last_actual": 0.2149,
-        "momentum_4w": 1.4733,
         "tritch_score": -1.0,
         "tritch_phase": 0,
         "signal": "BUY"
