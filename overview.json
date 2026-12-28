@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-25",
+  "generated": "2026-12-28",
   "week_from": "2026-12-21",
   "min_coverage_pct": 60.0,
   "seasonal_month": 12,
@@ -328,8 +328,8 @@
       "streak_dir": "up",
       "momentum_4w": 0.484,
       "trend": "flat",
-      "hitrate_q50": 81.35,
-      "coverage_pct": 88.6,
+      "hitrate_q50": 83.42,
+      "coverage_pct": 88.08,
       "recommended": false,
       "low_coverage": false,
       "seasonal": null
@@ -796,8 +796,8 @@
       "streak_dir": "up",
       "momentum_4w": 0.381,
       "trend": "flat",
-      "hitrate_q50": 86.98,
-      "coverage_pct": 90.62,
+      "hitrate_q50": 88.02,
+      "coverage_pct": 91.67,
       "recommended": false,
       "low_coverage": false,
       "seasonal": null
@@ -1678,8 +1678,8 @@
       "streak_dir": "up",
       "momentum_4w": -0.418,
       "trend": "flat",
-      "hitrate_q50": 91.61,
-      "coverage_pct": 76.77,
+      "hitrate_q50": 90.97,
+      "coverage_pct": 63.87,
       "recommended": false,
       "low_coverage": false,
       "seasonal": null
@@ -4001,7 +4001,7 @@
       "momentum_4w": -0.531,
       "trend": "down",
       "hitrate_q50": 81.82,
-      "coverage_pct": 56.36,
+      "coverage_pct": 54.55,
       "recommended": false,
       "low_coverage": true,
       "seasonal": null

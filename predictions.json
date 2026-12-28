@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-25",
+  "generated": "2026-12-28",
   "target_mode": "quantile",
   "scaler_mode": "robust",
   "active_models": [
@@ -19,15 +19,15 @@
         "name": "DNB SMB S",
         "tags": "Aktiefond, Norge",
         "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/1509085",
-        "score": 170.08,
+        "score": 172.846,
         "hitrate_q50": 83.33,
         "coverage_pct": 88.89,
         "mae_q50": 0.5215,
         "signal": "HOLD",
         "forecast": {
-          "q10": 0.333,
-          "q50": 1.6555,
-          "q90": 3.2081
+          "q10": 0.3414,
+          "q50": 1.7032,
+          "q90": 3.2493
         },
         "seasonal": null,
         "consensus": {
@@ -56,10 +56,10 @@
         },
         "rationale": "83% hit-rate; 0.522pp MAE; 3/3 models agree (bullish); 67% hit-rate over last 12 weeks; cycle phase PANIC/CRISIS (bias -1.0, favors bonds, money-market, gold).",
         "charts": {
-          "ensemble": "top-2026-12-25/1509085/h1w_ensemble.png",
-          "individual": "top-2026-12-25/1509085/h1w_individual.png"
+          "ensemble": "top-2026-12-28/1509085/h1w_ensemble.png",
+          "individual": "top-2026-12-28/1509085/h1w_individual.png"
         },
-        "sticky": true
+        "sticky": false
       },
       {
         "fund_id": "1506920",
@@ -67,15 +67,15 @@
         "name": "DNB Health Care S",
         "tags": "Aktiefond, Branschfond, Läkemedel",
         "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/1506920",
-        "score": 105.199,
+        "score": 106.113,
         "hitrate_q50": 86.89,
         "coverage_pct": 81.97,
         "mae_q50": 0.4059,
         "signal": "BUY",
         "forecast": {
-          "q10": -0.2795,
-          "q50": 0.4128,
-          "q90": 2.0319
+          "q10": -0.2794,
+          "q50": 0.4239,
+          "q90": 1.9989
         },
         "seasonal": null,
         "consensus": {
@@ -109,8 +109,8 @@
         },
         "rationale": "87% hit-rate; 0.406pp MAE; 3/3 models agree (bullish); 75% hit-rate over last 12 weeks; cycle phase PANIC/CRISIS (bias -1.0, favors bonds, money-market, gold).",
         "charts": {
-          "ensemble": "top-2026-12-25/1506920/h1w_ensemble.png",
-          "individual": "top-2026-12-25/1506920/h1w_individual.png"
+          "ensemble": "top-2026-12-28/1506920/h1w_ensemble.png",
+          "individual": "top-2026-12-28/1506920/h1w_individual.png"
         }
       },
       {
@@ -125,9 +125,9 @@
         "mae_q50": 0.4918,
         "signal": "BUY",
         "forecast": {
-          "q10": 0.4461,
-          "q50": 1.9765,
-          "q90": 4.838
+          "q10": 0.4489,
+          "q50": 1.9889,
+          "q90": 4.8475
         },
         "seasonal": null,
         "consensus": {
@@ -145,7 +145,7 @@
         "warnings": [
           {
             "reason": "anomaly",
-            "detail": "fc=+1.98% = 8.0× mean_pred (limit 3.0×)"
+            "detail": "fc=+1.99% = 8.0× mean_pred (limit 3.0×)"
           },
           {
             "reason": "backtest",
@@ -165,8 +165,8 @@
         },
         "rationale": "86% hit-rate; 0.492pp MAE; 3/3 models agree (bullish); 42% hit-rate over last 12 weeks; cycle phase PANIC/CRISIS (bias -1.0, favors bonds, money-market, gold).",
         "charts": {
-          "ensemble": "top-2026-12-25/58850/h1w_ensemble.png",
-          "individual": "top-2026-12-25/58850/h1w_individual.png"
+          "ensemble": "top-2026-12-28/58850/h1w_ensemble.png",
+          "individual": "top-2026-12-28/58850/h1w_individual.png"
         }
       }
     ]
@@ -528,40 +528,40 @@
         "signal": "BUY"
       },
       {
-        "fund_id": "324195",
-        "ppm_code": "320176",
-        "name": "Carnegie Fastighetsfond Norden A",
-        "tags": "Aktiefond, Branschfond, Fastighetsbolag, Övriga",
-        "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/324195",
-        "hitrate_q50": 87.88,
-        "coverage_pct": 78.03,
-        "mae_q50": 0.4706,
-        "forecast_q10": 0.5019,
-        "forecast_q50": 1.3007,
-        "forecast_q90": 3.5521,
-        "last_actual": 2.4597,
-        "momentum_4w": 1.7189,
+        "fund_id": "1506920",
+        "ppm_code": "255001",
+        "name": "DNB Health Care S",
+        "tags": "Aktiefond, Branschfond, Läkemedel",
+        "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/1506920",
+        "hitrate_q50": 86.89,
+        "coverage_pct": 81.97,
+        "mae_q50": 0.4059,
+        "forecast_q10": 0.2544,
+        "forecast_q50": 1.4054,
+        "forecast_q90": 2.7564,
+        "last_actual": 0.1375,
+        "momentum_4w": 0.3407,
         "tritch_score": -1.0,
         "tritch_phase": 0,
         "signal": "BUY"
       },
       {
-        "fund_id": "342255",
-        "ppm_code": "832717",
-        "name": "Simplicity Företagsobligationer A",
-        "tags": "Räntefond, SEK, Obligationer, Flexibel storlek bolag, Högrisk",
-        "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/342255",
-        "hitrate_q50": 97.67,
-        "coverage_pct": 99.22,
-        "mae_q50": 0.0272,
-        "forecast_q10": 0.0224,
-        "forecast_q50": 0.0712,
-        "forecast_q90": 0.5347,
-        "last_actual": 0.0382,
-        "momentum_4w": 0.0494,
+        "fund_id": "58850",
+        "ppm_code": "968891",
+        "name": "Pictet-Security R USD",
+        "tags": "Aktiefond, Global, Flexibel storlek bolag",
+        "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/58850",
+        "hitrate_q50": 86.02,
+        "coverage_pct": 68.28,
+        "mae_q50": 0.4918,
+        "forecast_q10": 0.4583,
+        "forecast_q50": 1.8835,
+        "forecast_q90": 4.4373,
+        "last_actual": -0.2086,
+        "momentum_4w": 3.3311,
         "tritch_score": -1.0,
         "tritch_phase": 0,
-        "signal": "HOLD"
+        "signal": "BUY"
       }
     ]
   }
