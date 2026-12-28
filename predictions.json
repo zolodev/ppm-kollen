@@ -10,7 +10,104 @@
   ],
   "top_n_funds": 3,
   "winner_funds": 3,
-  "seasonal_month": null,
+  "seasonal_month": {
+    "month": 12,
+    "month_name": "december",
+    "strongest": [
+      {
+        "category": "Norge",
+        "avg_return": 0.4549,
+        "win_rate": 65.1,
+        "n_weeks": 404
+      },
+      {
+        "category": "Fastighetsbolag",
+        "avg_return": 0.4096,
+        "win_rate": 62.8,
+        "n_weeks": 258
+      },
+      {
+        "category": "Små-/medelstora bolag",
+        "avg_return": 0.3475,
+        "win_rate": 64.4,
+        "n_weeks": 1153
+      }
+    ],
+    "weakest": [
+      {
+        "category": "Euro",
+        "avg_return": -0.0215,
+        "win_rate": 48.1,
+        "n_weeks": 426
+      },
+      {
+        "category": "Reala",
+        "avg_return": -0.0122,
+        "win_rate": 47.9,
+        "n_weeks": 288
+      },
+      {
+        "category": "Värdebolag",
+        "avg_return": 0.0056,
+        "win_rate": 49.8,
+        "n_weeks": 253
+      }
+    ],
+    "n_categories": 36,
+    "n_negative": 2,
+    "median_return": 0.1043,
+    "breadth": "mixed",
+    "remaining": {
+      "favours": [
+        {
+          "category": "Norge",
+          "avg_return": 0.7124,
+          "win_rate": 70.0,
+          "n_weeks": 223
+        },
+        {
+          "category": "Råvaror",
+          "avg_return": 0.6069,
+          "win_rate": 67.9,
+          "n_weeks": 187
+        },
+        {
+          "category": "Fastighetsbolag",
+          "avg_return": 0.4642,
+          "win_rate": 69.7,
+          "n_weeks": 142
+        }
+      ],
+      "n_categories": 36
+    },
+    "top_funds": [
+      {
+        "fund_id": "221608",
+        "name": "ISIN LU0424682077",
+        "avg_return": 0.8934,
+        "win_rate": 73.0,
+        "n_weeks": 74,
+        "n_years": 17
+      },
+      {
+        "fund_id": "2011",
+        "name": "ISIN SE0000837239",
+        "avg_return": 0.8869,
+        "win_rate": 75.0,
+        "n_weeks": 92,
+        "n_years": 21
+      },
+      {
+        "fund_id": "137448",
+        "name": "ISIN FI0008813142",
+        "avg_return": 0.8623,
+        "win_rate": 73.5,
+        "n_weeks": 83,
+        "n_years": 19
+      }
+    ],
+    "n_excluded": 4
+  },
   "horizons": {
     "1w": [
       {
@@ -19,17 +116,39 @@
         "name": "DNB SMB S",
         "tags": "Aktiefond, Norge",
         "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/1509085",
-        "score": 172.846,
+        "score": 130.528,
         "hitrate_q50": 83.33,
         "coverage_pct": 88.89,
         "mae_q50": 0.5215,
         "signal": "HOLD",
         "forecast": {
-          "q10": 0.3414,
-          "q50": 1.7032,
-          "q90": 3.2493
+          "q10": 0.0588,
+          "q50": 0.9863,
+          "q90": 2.1323
         },
-        "seasonal": null,
+        "seasonal": {
+          "month": 12,
+          "month_name": "december",
+          "verdict": "strong",
+          "lead": "Norge",
+          "categories": [
+            {
+              "category": "Norge",
+              "avg_return": 0.4549,
+              "win_rate": 65.1,
+              "n_weeks": 404,
+              "month_percentile": 98.6
+            },
+            {
+              "category": "Aktiefond",
+              "avg_return": 0.1521,
+              "win_rate": 54.8,
+              "n_weeks": 12984,
+              "month_percentile": 73.6
+            }
+          ],
+          "summary": "Norge historiskt i december: +0.45%/vecka, 65% positiva veckor, percentil 99 (404 veckor)"
+        },
         "consensus": {
           "n_agree": 3,
           "n_models": 3,
@@ -46,10 +165,10 @@
         "backtest": {
           "weeks": 12,
           "hit_rate_pct": 66.7,
-          "mae": 1.7788,
-          "last_pred_q50": 1.8985,
+          "mae": 1.8091,
+          "last_pred_q50": 1.0787,
           "last_actual": 1.0572,
-          "last_error": 0.8413,
+          "last_error": 0.0215,
           "last_direction_ok": true,
           "date_from": "2026-09-28",
           "date_to": "2026-12-21"
@@ -59,7 +178,7 @@
           "ensemble": "top-2026-12-28/1509085/h1w_ensemble.png",
           "individual": "top-2026-12-28/1509085/h1w_individual.png"
         },
-        "sticky": false
+        "sticky": true
       },
       {
         "fund_id": "1506920",
@@ -67,17 +186,46 @@
         "name": "DNB Health Care S",
         "tags": "Aktiefond, Branschfond, Läkemedel",
         "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/1506920",
-        "score": 106.113,
+        "score": 101.605,
         "hitrate_q50": 86.89,
         "coverage_pct": 81.97,
         "mae_q50": 0.4059,
         "signal": "BUY",
         "forecast": {
-          "q10": -0.2794,
-          "q50": 0.4239,
-          "q90": 1.9989
+          "q10": -0.1392,
+          "q50": 0.3861,
+          "q90": 1.1878
         },
-        "seasonal": null,
+        "seasonal": {
+          "month": 12,
+          "month_name": "december",
+          "verdict": "weak",
+          "lead": "Läkemedel",
+          "categories": [
+            {
+              "category": "Läkemedel",
+              "avg_return": 0.0164,
+              "win_rate": 50.2,
+              "n_weeks": 518,
+              "month_percentile": 18.1
+            },
+            {
+              "category": "Aktiefond",
+              "avg_return": 0.1521,
+              "win_rate": 54.8,
+              "n_weeks": 12984,
+              "month_percentile": 73.6
+            },
+            {
+              "category": "Branschfond",
+              "avg_return": 0.1182,
+              "win_rate": 53.9,
+              "n_weeks": 2776,
+              "month_percentile": 59.7
+            }
+          ],
+          "summary": "Läkemedel hör historiskt till de svagaste i december: +0.02%/vecka, 50% positiva veckor (518 veckor)"
+        },
         "consensus": {
           "n_agree": 3,
           "n_models": 3,
@@ -92,6 +240,10 @@
         },
         "warnings": [
           {
+            "reason": "seasonal_weak",
+            "detail": "Läkemedel hör historiskt till de svagaste i december: +0.02%/vecka, 50% positiva veckor (518 veckor)"
+          },
+          {
             "reason": "overheat_reversal",
             "detail": "4w return +1.3% is 9.3pp off its +10.7% peak in the last 8 weeks"
           }
@@ -99,10 +251,10 @@
         "backtest": {
           "weeks": 12,
           "hit_rate_pct": 75.0,
-          "mae": 1.4163,
-          "last_pred_q50": 1.4054,
+          "mae": 1.5,
+          "last_pred_q50": 1.0446,
           "last_actual": 0.1375,
-          "last_error": 1.2678,
+          "last_error": 0.907,
           "last_direction_ok": true,
           "date_from": "2026-09-28",
           "date_to": "2026-12-21"
@@ -119,17 +271,46 @@
         "name": "Pictet-Security R USD",
         "tags": "Aktiefond, Global, Flexibel storlek bolag",
         "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/58850",
-        "score": 85.661,
+        "score": 67.064,
         "hitrate_q50": 86.02,
         "coverage_pct": 68.28,
         "mae_q50": 0.4918,
         "signal": "BUY",
         "forecast": {
-          "q10": 0.4489,
-          "q50": 1.9889,
-          "q90": 4.8475
+          "q10": -0.0294,
+          "q50": 0.5689,
+          "q90": 2.9977
         },
-        "seasonal": null,
+        "seasonal": {
+          "month": 12,
+          "month_name": "december",
+          "verdict": "neutral",
+          "lead": "Flexibel storlek bolag",
+          "categories": [
+            {
+              "category": "Flexibel storlek bolag",
+              "avg_return": 0.1076,
+              "win_rate": 61.7,
+              "n_weeks": 839,
+              "month_percentile": 51.4
+            },
+            {
+              "category": "Global",
+              "avg_return": 0.065,
+              "win_rate": 52.1,
+              "n_weeks": 1702,
+              "month_percentile": 37.5
+            },
+            {
+              "category": "Aktiefond",
+              "avg_return": 0.1521,
+              "win_rate": 54.8,
+              "n_weeks": 12984,
+              "month_percentile": 73.6
+            }
+          ],
+          "summary": "Flexibel storlek bolag historiskt i december: +0.11%/vecka, 62% positiva veckor, percentil 51 (839 veckor)"
+        },
         "consensus": {
           "n_agree": 3,
           "n_models": 3,
@@ -144,26 +325,22 @@
         },
         "warnings": [
           {
-            "reason": "anomaly",
-            "detail": "fc=+1.99% = 8.0× mean_pred (limit 3.0×)"
-          },
-          {
             "reason": "backtest",
-            "detail": "backtest 41.7% < 60%"
+            "detail": "backtest 33.3% < 60%"
           }
         ],
         "backtest": {
           "weeks": 12,
-          "hit_rate_pct": 41.7,
-          "mae": 4.124,
-          "last_pred_q50": 1.8835,
+          "hit_rate_pct": 33.3,
+          "mae": 4.0572,
+          "last_pred_q50": 0.4001,
           "last_actual": -0.2086,
-          "last_error": 2.0921,
+          "last_error": 0.6086,
           "last_direction_ok": false,
           "date_from": "2026-09-28",
           "date_to": "2026-12-21"
         },
-        "rationale": "86% hit-rate; 0.492pp MAE; 3/3 models agree (bullish); 42% hit-rate over last 12 weeks; cycle phase PANIC/CRISIS (bias -1.0, favors bonds, money-market, gold).",
+        "rationale": "86% hit-rate; 0.492pp MAE; 3/3 models agree (bullish); 33% hit-rate over last 12 weeks; cycle phase PANIC/CRISIS (bias -1.0, favors bonds, money-market, gold).",
         "charts": {
           "ensemble": "top-2026-12-28/58850/h1w_ensemble.png",
           "individual": "top-2026-12-28/58850/h1w_individual.png"
