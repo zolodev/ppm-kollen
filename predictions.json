@@ -10,7 +10,104 @@
   ],
   "top_n_funds": 3,
   "winner_funds": 3,
-  "seasonal_month": null,
+  "seasonal_month": {
+    "month": 12,
+    "month_name": "december",
+    "strongest": [
+      {
+        "category": "Norge",
+        "avg_return": 0.4711,
+        "win_rate": 65.3,
+        "n_weeks": 406
+      },
+      {
+        "category": "Fastighetsbolag",
+        "avg_return": 0.4197,
+        "win_rate": 62.9,
+        "n_weeks": 259
+      },
+      {
+        "category": "Små-/medelstora bolag",
+        "avg_return": 0.3539,
+        "win_rate": 64.7,
+        "n_weeks": 1162
+      }
+    ],
+    "weakest": [
+      {
+        "category": "Euro",
+        "avg_return": -0.022,
+        "win_rate": 48.1,
+        "n_weeks": 428
+      },
+      {
+        "category": "Reala",
+        "avg_return": -0.0141,
+        "win_rate": 47.6,
+        "n_weeks": 290
+      },
+      {
+        "category": "Högrisk",
+        "avg_return": 0.0077,
+        "win_rate": 61.0,
+        "n_weeks": 662
+      }
+    ],
+    "n_categories": 36,
+    "n_negative": 2,
+    "median_return": 0.1085,
+    "breadth": "mixed",
+    "remaining": {
+      "favours": [
+        {
+          "category": "Norge",
+          "avg_return": 0.7394,
+          "win_rate": 70.2,
+          "n_weeks": 225
+        },
+        {
+          "category": "Råvaror",
+          "avg_return": 0.6087,
+          "win_rate": 68.6,
+          "n_weeks": 191
+        },
+        {
+          "category": "Fastighetsbolag",
+          "avg_return": 0.482,
+          "win_rate": 69.9,
+          "n_weeks": 143
+        }
+      ],
+      "n_categories": 36
+    },
+    "top_funds": [
+      {
+        "fund_id": "2011",
+        "name": "ISIN SE0000837239",
+        "avg_return": 0.8989,
+        "win_rate": 75.0,
+        "n_weeks": 92,
+        "n_years": 21
+      },
+      {
+        "fund_id": "221608",
+        "name": "ISIN LU0424682077",
+        "avg_return": 0.8934,
+        "win_rate": 73.3,
+        "n_weeks": 75,
+        "n_years": 17
+      },
+      {
+        "fund_id": "137448",
+        "name": "ISIN FI0008813142",
+        "avg_return": 0.8781,
+        "win_rate": 73.5,
+        "n_weeks": 83,
+        "n_years": 19
+      }
+    ],
+    "n_excluded": 4
+  },
   "horizons": {
     "1w": [
       {
@@ -19,17 +116,39 @@
         "name": "DNB SMB S",
         "tags": "Aktiefond, Norge",
         "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/1509085",
-        "score": 116.986,
+        "score": 105.19,
         "hitrate_q50": 83.33,
         "coverage_pct": 55.56,
         "mae_q50": 0.6127,
         "signal": "HOLD",
         "forecast": {
-          "q10": -0.0186,
-          "q50": 1.3282,
-          "q90": 1.3282
+          "q10": 0.3076,
+          "q50": 1.1263,
+          "q90": 2.6449
         },
-        "seasonal": null,
+        "seasonal": {
+          "month": 12,
+          "month_name": "december",
+          "verdict": "strong",
+          "lead": "Norge",
+          "categories": [
+            {
+              "category": "Norge",
+              "avg_return": 0.4711,
+              "win_rate": 65.3,
+              "n_weeks": 406,
+              "month_percentile": 98.6
+            },
+            {
+              "category": "Aktiefond",
+              "avg_return": 0.1588,
+              "win_rate": 55.1,
+              "n_weeks": 13082,
+              "month_percentile": 73.6
+            }
+          ],
+          "summary": "Norge historiskt i december: +0.47%/vecka, 65% positiva veckor, percentil 99 (406 veckor)"
+        },
         "consensus": {
           "n_agree": 3,
           "n_models": 3,
@@ -46,10 +165,10 @@
         "backtest": {
           "weeks": 12,
           "hit_rate_pct": 66.7,
-          "mae": 1.8938,
-          "last_pred_q50": 1.3981,
+          "mae": 1.9385,
+          "last_pred_q50": 1.139,
           "last_actual": 2.6918,
-          "last_error": -1.2937,
+          "last_error": -1.5528,
           "last_direction_ok": true,
           "date_from": "2026-09-28",
           "date_to": "2026-12-21"
@@ -67,17 +186,53 @@
         "name": "Länsförsäkringar Fastighetsfond A",
         "tags": "Aktiefond, Branschfond, Fastighetsbolag, Övriga",
         "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/350",
-        "score": 72.32,
+        "score": 80.054,
         "hitrate_q50": 45.08,
         "coverage_pct": 40.93,
         "mae_q50": 1.2881,
         "signal": "BUY",
         "forecast": {
-          "q10": 0.5886,
-          "q50": 1.7044,
-          "q90": 2.5975
+          "q10": 0.5835,
+          "q50": 1.6964,
+          "q90": 2.5286
         },
-        "seasonal": null,
+        "seasonal": {
+          "month": 12,
+          "month_name": "december",
+          "verdict": "strong",
+          "lead": "Fastighetsbolag",
+          "categories": [
+            {
+              "category": "Fastighetsbolag",
+              "avg_return": 0.4197,
+              "win_rate": 62.9,
+              "n_weeks": 259,
+              "month_percentile": 95.8
+            },
+            {
+              "category": "Övriga",
+              "avg_return": 0.1393,
+              "win_rate": 60.0,
+              "n_weeks": 707,
+              "month_percentile": 65.3
+            },
+            {
+              "category": "Aktiefond",
+              "avg_return": 0.1588,
+              "win_rate": 55.1,
+              "n_weeks": 13082,
+              "month_percentile": 73.6
+            },
+            {
+              "category": "Branschfond",
+              "avg_return": 0.1282,
+              "win_rate": 54.1,
+              "n_weeks": 2798,
+              "month_percentile": 59.7
+            }
+          ],
+          "summary": "Fastighetsbolag historiskt i december: +0.42%/vecka, 63% positiva veckor, percentil 96 (259 veckor)"
+        },
         "consensus": {
           "n_agree": 3,
           "n_models": 3,
@@ -94,24 +249,20 @@
           {
             "reason": "overheat_reversal",
             "detail": "4w return +6.8% is 6.6pp off its +13.4% peak in the last 8 weeks"
-          },
-          {
-            "reason": "backtest",
-            "detail": "backtest 58.3% < 60%"
           }
         ],
         "backtest": {
           "weeks": 12,
-          "hit_rate_pct": 58.3,
-          "mae": 2.4012,
-          "last_pred_q50": 2.0012,
+          "hit_rate_pct": 66.7,
+          "mae": 2.3855,
+          "last_pred_q50": 1.989,
           "last_actual": 2.3281,
-          "last_error": -0.3269,
+          "last_error": -0.3391,
           "last_direction_ok": true,
           "date_from": "2026-09-28",
           "date_to": "2026-12-21"
         },
-        "rationale": "45% hit-rate; 1.288pp MAE; 3/3 models agree (bullish); 58% hit-rate over last 12 weeks; cycle phase PANIC/CRISIS (bias -1.0, favors bonds, money-market, gold).",
+        "rationale": "45% hit-rate; 1.288pp MAE; 3/3 models agree (bullish); 67% hit-rate over last 12 weeks; cycle phase PANIC/CRISIS (bias -1.0, favors bonds, money-market, gold).",
         "charts": {
           "ensemble": "top-2026-12-31/350/h1w_ensemble.png",
           "individual": "top-2026-12-31/350/h1w_individual.png"
@@ -123,17 +274,39 @@
         "name": "Pictet-Biotech R USD",
         "tags": "Aktiefond, Branschfond, Bioteknik",
         "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/459",
-        "score": 63.645,
+        "score": 62.603,
         "hitrate_q50": 56.48,
         "coverage_pct": 46.11,
         "mae_q50": 1.2142,
         "signal": "BUY",
         "forecast": {
-          "q10": 0.251,
-          "q50": 1.3325,
-          "q90": 1.3325
+          "q10": 0.2538,
+          "q50": 1.3307,
+          "q90": 1.3307
         },
-        "seasonal": null,
+        "seasonal": {
+          "month": 12,
+          "month_name": "december",
+          "verdict": "strong",
+          "lead": "Aktiefond",
+          "categories": [
+            {
+              "category": "Aktiefond",
+              "avg_return": 0.1588,
+              "win_rate": 55.1,
+              "n_weeks": 13082,
+              "month_percentile": 73.6
+            },
+            {
+              "category": "Branschfond",
+              "avg_return": 0.1282,
+              "win_rate": 54.1,
+              "n_weeks": 2798,
+              "month_percentile": 59.7
+            }
+          ],
+          "summary": "Aktiefond historiskt i december: +0.16%/vecka, 55% positiva veckor, percentil 74 (13082 veckor)"
+        },
         "consensus": {
           "n_agree": 3,
           "n_models": 3,
@@ -159,10 +332,10 @@
         "backtest": {
           "weeks": 12,
           "hit_rate_pct": 58.3,
-          "mae": 2.9178,
-          "last_pred_q50": 1.7356,
+          "mae": 3.0299,
+          "last_pred_q50": 1.9661,
           "last_actual": -0.3025,
-          "last_error": 2.0381,
+          "last_error": 2.2686,
           "last_direction_ok": false,
           "date_from": "2026-10-05",
           "date_to": "2026-12-28"
