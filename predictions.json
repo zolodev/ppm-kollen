@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-30",
+  "generated": "2026-12-31",
   "target_mode": "quantile",
   "scaler_mode": "robust",
   "active_models": [
@@ -10,104 +10,7 @@
   ],
   "top_n_funds": 3,
   "winner_funds": 3,
-  "seasonal_month": {
-    "month": 12,
-    "month_name": "december",
-    "strongest": [
-      {
-        "category": "Norge",
-        "avg_return": 0.4553,
-        "win_rate": 65.1,
-        "n_weeks": 404
-      },
-      {
-        "category": "Fastighetsbolag",
-        "avg_return": 0.4096,
-        "win_rate": 62.8,
-        "n_weeks": 258
-      },
-      {
-        "category": "Små-/medelstora bolag",
-        "avg_return": 0.3475,
-        "win_rate": 64.4,
-        "n_weeks": 1153
-      }
-    ],
-    "weakest": [
-      {
-        "category": "Euro",
-        "avg_return": -0.0215,
-        "win_rate": 48.1,
-        "n_weeks": 426
-      },
-      {
-        "category": "Reala",
-        "avg_return": -0.0122,
-        "win_rate": 47.9,
-        "n_weeks": 288
-      },
-      {
-        "category": "Högrisk",
-        "avg_return": 0.0066,
-        "win_rate": 60.9,
-        "n_weeks": 655
-      }
-    ],
-    "n_categories": 36,
-    "n_negative": 2,
-    "median_return": 0.1043,
-    "breadth": "mixed",
-    "remaining": {
-      "favours": [
-        {
-          "category": "Norge",
-          "avg_return": 0.7131,
-          "win_rate": 70.0,
-          "n_weeks": 223
-        },
-        {
-          "category": "Råvaror",
-          "avg_return": 0.6069,
-          "win_rate": 67.9,
-          "n_weeks": 187
-        },
-        {
-          "category": "Fastighetsbolag",
-          "avg_return": 0.4642,
-          "win_rate": 69.7,
-          "n_weeks": 142
-        }
-      ],
-      "n_categories": 36
-    },
-    "top_funds": [
-      {
-        "fund_id": "221608",
-        "name": "ISIN LU0424682077",
-        "avg_return": 0.8934,
-        "win_rate": 73.0,
-        "n_weeks": 74,
-        "n_years": 17
-      },
-      {
-        "fund_id": "2011",
-        "name": "ISIN SE0000837239",
-        "avg_return": 0.8869,
-        "win_rate": 75.0,
-        "n_weeks": 92,
-        "n_years": 21
-      },
-      {
-        "fund_id": "137448",
-        "name": "ISIN FI0008813142",
-        "avg_return": 0.8623,
-        "win_rate": 73.5,
-        "n_weeks": 83,
-        "n_years": 19
-      }
-    ],
-    "n_excluded": 4
-  },
+  "seasonal_month": null,
   "horizons": {
     "1w": [
       {
@@ -116,39 +19,17 @@
         "name": "DNB SMB S",
         "tags": "Aktiefond, Norge",
         "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/1509085",
-        "score": 124.842,
+        "score": 116.986,
         "hitrate_q50": 83.33,
-        "coverage_pct": 83.33,
-        "mae_q50": 0.6092,
+        "coverage_pct": 55.56,
+        "mae_q50": 0.6127,
         "signal": "HOLD",
         "forecast": {
-          "q10": 0.136,
-          "q50": 1.006,
-          "q90": 2.3503
+          "q10": -0.0186,
+          "q50": 1.3282,
+          "q90": 1.3282
         },
-        "seasonal": {
-          "month": 12,
-          "month_name": "december",
-          "verdict": "strong",
-          "lead": "Norge",
-          "categories": [
-            {
-              "category": "Norge",
-              "avg_return": 0.4553,
-              "win_rate": 65.1,
-              "n_weeks": 404,
-              "month_percentile": 98.6
-            },
-            {
-              "category": "Aktiefond",
-              "avg_return": 0.1522,
-              "win_rate": 54.8,
-              "n_weeks": 12984,
-              "month_percentile": 73.6
-            }
-          ],
-          "summary": "Norge historiskt i december: +0.46%/vecka, 65% positiva veckor, percentil 99 (404 veckor)"
-        },
+        "seasonal": null,
         "consensus": {
           "n_agree": 3,
           "n_models": 3,
@@ -165,398 +46,20 @@
         "backtest": {
           "weeks": 12,
           "hit_rate_pct": 66.7,
-          "mae": 1.8133,
-          "last_pred_q50": 1.1315,
-          "last_actual": 1.0572,
-          "last_error": 0.0744,
+          "mae": 1.8938,
+          "last_pred_q50": 1.3981,
+          "last_actual": 2.6918,
+          "last_error": -1.2937,
           "last_direction_ok": true,
           "date_from": "2026-09-28",
           "date_to": "2026-12-21"
         },
-        "rationale": "83% hit-rate; 0.609pp MAE; 3/3 models agree (bullish); 67% hit-rate over last 12 weeks; cycle phase PANIC/CRISIS (bias -1.0, favors bonds, money-market, gold).",
+        "rationale": "83% hit-rate; 0.613pp MAE; 3/3 models agree (bullish); 67% hit-rate over last 12 weeks; cycle phase PANIC/CRISIS (bias -1.0, favors bonds, money-market, gold).",
         "charts": {
-          "ensemble": "top-2026-12-30/1509085/h1w_ensemble.png",
-          "individual": "top-2026-12-30/1509085/h1w_individual.png"
+          "ensemble": "top-2026-12-31/1509085/h1w_ensemble.png",
+          "individual": "top-2026-12-31/1509085/h1w_individual.png"
         },
         "sticky": true
-      },
-      {
-        "fund_id": "324195",
-        "ppm_code": "320176",
-        "name": "Carnegie Fastighetsfond Norden A",
-        "tags": "Aktiefond, Branschfond, Fastighetsbolag, Övriga",
-        "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/324195",
-        "score": 70.162,
-        "hitrate_q50": 39.39,
-        "coverage_pct": 42.42,
-        "mae_q50": 1.4939,
-        "signal": "BUY",
-        "forecast": {
-          "q10": 0.7345,
-          "q50": 1.8903,
-          "q90": 2.6549
-        },
-        "seasonal": {
-          "month": 12,
-          "month_name": "december",
-          "verdict": "strong",
-          "lead": "Fastighetsbolag",
-          "categories": [
-            {
-              "category": "Fastighetsbolag",
-              "avg_return": 0.4096,
-              "win_rate": 62.8,
-              "n_weeks": 258,
-              "month_percentile": 95.8
-            },
-            {
-              "category": "Övriga",
-              "avg_return": 0.1389,
-              "win_rate": 60.2,
-              "n_weeks": 703,
-              "month_percentile": 65.3
-            },
-            {
-              "category": "Aktiefond",
-              "avg_return": 0.1522,
-              "win_rate": 54.8,
-              "n_weeks": 12984,
-              "month_percentile": 73.6
-            },
-            {
-              "category": "Branschfond",
-              "avg_return": 0.1181,
-              "win_rate": 53.9,
-              "n_weeks": 2776,
-              "month_percentile": 59.7
-            }
-          ],
-          "summary": "Fastighetsbolag historiskt i december: +0.41%/vecka, 63% positiva veckor, percentil 96 (258 veckor)"
-        },
-        "consensus": {
-          "n_agree": 3,
-          "n_models": 3,
-          "n_up": 3,
-          "n_down": 0,
-          "models": [
-            "gru",
-            "lstm",
-            "tcn",
-            "xgboost"
-          ]
-        },
-        "warnings": [
-          {
-            "reason": "overheat_reversal",
-            "detail": "4w return +7.0% is 6.4pp off its +13.3% peak in the last 8 weeks"
-          },
-          {
-            "reason": "backtest",
-            "detail": "backtest 58.3% < 60%"
-          }
-        ],
-        "backtest": {
-          "weeks": 12,
-          "hit_rate_pct": 58.3,
-          "mae": 2.6298,
-          "last_pred_q50": 2.2188,
-          "last_actual": 2.4597,
-          "last_error": -0.2409,
-          "last_direction_ok": true,
-          "date_from": "2026-09-28",
-          "date_to": "2026-12-21"
-        },
-        "rationale": "39% hit-rate; 1.494pp MAE; 3/3 models agree (bullish); 58% hit-rate over last 12 weeks; cycle phase PANIC/CRISIS (bias -1.0, favors bonds, money-market, gold).",
-        "charts": {
-          "ensemble": "top-2026-12-30/324195/h1w_ensemble.png",
-          "individual": "top-2026-12-30/324195/h1w_individual.png"
-        }
-      },
-      {
-        "fund_id": "459",
-        "ppm_code": "260919",
-        "name": "Pictet-Biotech R USD",
-        "tags": "Aktiefond, Branschfond, Bioteknik",
-        "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/459",
-        "score": 68.501,
-        "hitrate_q50": 55.96,
-        "coverage_pct": 45.6,
-        "mae_q50": 1.1549,
-        "signal": "BUY",
-        "forecast": {
-          "q10": 0.269,
-          "q50": 1.551,
-          "q90": 1.551
-        },
-        "seasonal": {
-          "month": 12,
-          "month_name": "december",
-          "verdict": "strong",
-          "lead": "Aktiefond",
-          "categories": [
-            {
-              "category": "Aktiefond",
-              "avg_return": 0.1522,
-              "win_rate": 54.8,
-              "n_weeks": 12984,
-              "month_percentile": 73.6
-            },
-            {
-              "category": "Branschfond",
-              "avg_return": 0.1181,
-              "win_rate": 53.9,
-              "n_weeks": 2776,
-              "month_percentile": 59.7
-            }
-          ],
-          "summary": "Aktiefond historiskt i december: +0.15%/vecka, 55% positiva veckor, percentil 74 (12984 veckor)"
-        },
-        "consensus": {
-          "n_agree": 3,
-          "n_models": 3,
-          "n_up": 3,
-          "n_down": 0,
-          "models": [
-            "gru",
-            "lstm",
-            "tcn",
-            "xgboost"
-          ]
-        },
-        "warnings": [
-          {
-            "reason": "overheat_reversal",
-            "detail": "4w return +0.3% is 15.3pp off its +15.6% peak in the last 8 weeks"
-          },
-          {
-            "reason": "backtest",
-            "detail": "backtest 58.3% < 60%"
-          }
-        ],
-        "backtest": {
-          "weeks": 12,
-          "hit_rate_pct": 58.3,
-          "mae": 3.0521,
-          "last_pred_q50": 2.3717,
-          "last_actual": -1.0402,
-          "last_error": 3.4119,
-          "last_direction_ok": false,
-          "date_from": "2026-09-28",
-          "date_to": "2026-12-21"
-        },
-        "rationale": "56% hit-rate; 1.155pp MAE; 3/3 models agree (bullish); 58% hit-rate over last 12 weeks; cycle phase PANIC/CRISIS (bias -1.0, favors bonds, money-market, gold).",
-        "charts": {
-          "ensemble": "top-2026-12-30/459/h1w_ensemble.png",
-          "individual": "top-2026-12-30/459/h1w_individual.png"
-        }
-      }
-    ]
-  },
-  "rankings": {
-    "top_yield": [
-      {
-        "fund_id": "324195",
-        "ppm_code": "320176",
-        "name": "Carnegie Fastighetsfond Norden A",
-        "tags": "Aktiefond, Branschfond, Fastighetsbolag, Övriga",
-        "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/324195",
-        "hitrate_q50": 39.39,
-        "coverage_pct": 42.42,
-        "mae_q50": 1.4939,
-        "forecast_q10": 0.9946,
-        "forecast_q50": 2.2441,
-        "forecast_q90": 3.2879,
-        "last_actual": 2.4597,
-        "momentum_4w": 1.7189,
-        "tritch_score": -1.0,
-        "tritch_phase": 0,
-        "signal": "BUY"
-      },
-      {
-        "fund_id": "459",
-        "ppm_code": "260919",
-        "name": "Pictet-Biotech R USD",
-        "tags": "Aktiefond, Branschfond, Bioteknik",
-        "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/459",
-        "hitrate_q50": 55.96,
-        "coverage_pct": 45.6,
-        "mae_q50": 1.1549,
-        "forecast_q10": 1.1551,
-        "forecast_q50": 2.2406,
-        "forecast_q90": 3.1446,
-        "last_actual": -1.0402,
-        "momentum_4w": 0.0869,
-        "tritch_score": -1.0,
-        "tritch_phase": 0,
-        "signal": "BUY"
-      },
-      {
-        "fund_id": "455",
-        "ppm_code": "389239",
-        "name": "Franklin Biotechnology Discovery Fund",
-        "tags": "",
-        "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/455",
-        "hitrate_q50": 80.46,
-        "coverage_pct": 19.54,
-        "mae_q50": 4.844,
-        "forecast_q10": 0.5095,
-        "forecast_q50": 2.1418,
-        "forecast_q90": 2.8119,
-        "last_actual": 0.4135,
-        "momentum_4w": 0.5901,
-        "tritch_score": -1.0,
-        "tritch_phase": 0,
-        "signal": "BUY"
-      }
-    ],
-    "top_reliable": [
-      {
-        "fund_id": "686931",
-        "ppm_code": "513722",
-        "name": "Lannebo Obligationsfond A",
-        "tags": "Räntefond, SEK, Obligationer, Mix bolag",
-        "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/686931",
-        "hitrate_q50": 83.13,
-        "coverage_pct": 89.16,
-        "mae_q50": 0.0594,
-        "forecast_q10": 0.0127,
-        "forecast_q50": 0.1518,
-        "forecast_q90": 0.2556,
-        "last_actual": -0.0579,
-        "momentum_4w": 0.0607,
-        "tritch_score": -1.0,
-        "tritch_phase": 0,
-        "signal": "HOLD"
-      },
-      {
-        "fund_id": "862036",
-        "ppm_code": "126268",
-        "name": "Storebrand Glob Corp Bond IG4-6Y A SEK H",
-        "tags": "Räntefond, Övriga, Obligationer",
-        "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/862036",
-        "hitrate_q50": 81.25,
-        "coverage_pct": 90.62,
-        "mae_q50": 0.0755,
-        "forecast_q10": -0.0256,
-        "forecast_q50": 0.0559,
-        "forecast_q90": 0.3065,
-        "last_actual": -0.0681,
-        "momentum_4w": -0.0038,
-        "tritch_score": -1.0,
-        "tritch_phase": 0,
-        "signal": "HOLD"
-      },
-      {
-        "fund_id": "476836",
-        "ppm_code": "144501",
-        "name": "Ålandsbanken Euro Bond SEK",
-        "tags": "Räntefond, Övriga, Obligationer",
-        "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/476836",
-        "hitrate_q50": 85.05,
-        "coverage_pct": 84.11,
-        "mae_q50": 0.0432,
-        "forecast_q10": 0.0584,
-        "forecast_q50": 0.1008,
-        "forecast_q90": 0.3142,
-        "last_actual": -0.0175,
-        "momentum_4w": 0.0519,
-        "tritch_score": -1.0,
-        "tritch_phase": 0,
-        "signal": "HOLD"
-      }
-    ],
-    "top_balanced": [
-      {
-        "fund_id": "459",
-        "ppm_code": "260919",
-        "name": "Pictet-Biotech R USD",
-        "tags": "Aktiefond, Branschfond, Bioteknik",
-        "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/459",
-        "hitrate_q50": 55.96,
-        "coverage_pct": 45.6,
-        "mae_q50": 1.1549,
-        "forecast_q10": 1.1551,
-        "forecast_q50": 2.2406,
-        "forecast_q90": 3.1446,
-        "last_actual": -1.0402,
-        "momentum_4w": 0.0869,
-        "tritch_score": -1.0,
-        "tritch_phase": 0,
-        "signal": "BUY"
-      },
-      {
-        "fund_id": "324195",
-        "ppm_code": "320176",
-        "name": "Carnegie Fastighetsfond Norden A",
-        "tags": "Aktiefond, Branschfond, Fastighetsbolag, Övriga",
-        "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/324195",
-        "hitrate_q50": 39.39,
-        "coverage_pct": 42.42,
-        "mae_q50": 1.4939,
-        "forecast_q10": 0.9946,
-        "forecast_q50": 2.2441,
-        "forecast_q90": 3.2879,
-        "last_actual": 2.4597,
-        "momentum_4w": 1.7189,
-        "tritch_score": -1.0,
-        "tritch_phase": 0,
-        "signal": "BUY"
-      },
-      {
-        "fund_id": "455",
-        "ppm_code": "389239",
-        "name": "Franklin Biotechnology Discovery Fund",
-        "tags": "",
-        "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/455",
-        "hitrate_q50": 80.46,
-        "coverage_pct": 19.54,
-        "mae_q50": 4.844,
-        "forecast_q10": 0.5095,
-        "forecast_q50": 2.1418,
-        "forecast_q90": 2.8119,
-        "last_actual": 0.4135,
-        "momentum_4w": 0.5901,
-        "tritch_score": -1.0,
-        "tritch_phase": 0,
-        "signal": "BUY"
-      }
-    ],
-    "top_trending": [
-      {
-        "fund_id": "324195",
-        "ppm_code": "320176",
-        "name": "Carnegie Fastighetsfond Norden A",
-        "tags": "Aktiefond, Branschfond, Fastighetsbolag, Övriga",
-        "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/324195",
-        "hitrate_q50": 39.39,
-        "coverage_pct": 42.42,
-        "mae_q50": 1.4939,
-        "forecast_q10": 0.9946,
-        "forecast_q50": 2.2441,
-        "forecast_q90": 3.2879,
-        "last_actual": 2.4597,
-        "momentum_4w": 1.7189,
-        "tritch_score": -1.0,
-        "tritch_phase": 0,
-        "signal": "BUY"
-      },
-      {
-        "fund_id": "455",
-        "ppm_code": "389239",
-        "name": "Franklin Biotechnology Discovery Fund",
-        "tags": "",
-        "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/455",
-        "hitrate_q50": 80.46,
-        "coverage_pct": 19.54,
-        "mae_q50": 4.844,
-        "forecast_q10": 0.5095,
-        "forecast_q50": 2.1418,
-        "forecast_q90": 2.8119,
-        "last_actual": 0.4135,
-        "momentum_4w": 0.5901,
-        "tritch_score": -1.0,
-        "tritch_phase": 0,
-        "signal": "BUY"
       },
       {
         "fund_id": "350",
@@ -564,52 +67,260 @@
         "name": "Länsförsäkringar Fastighetsfond A",
         "tags": "Aktiefond, Branschfond, Fastighetsbolag, Övriga",
         "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/350",
-        "hitrate_q50": 44.04,
+        "score": 72.32,
+        "hitrate_q50": 45.08,
         "coverage_pct": 40.93,
-        "mae_q50": 1.2989,
-        "forecast_q10": 0.9697,
-        "forecast_q50": 1.9872,
-        "forecast_q90": 3.2644,
-        "last_actual": 1.0838,
-        "momentum_4w": 1.3607,
-        "tritch_score": -1.0,
-        "tritch_phase": 0,
-        "signal": "BUY"
-      }
-    ],
-    "top_winners": [
+        "mae_q50": 1.2881,
+        "signal": "BUY",
+        "forecast": {
+          "q10": 0.5886,
+          "q50": 1.7044,
+          "q90": 2.5975
+        },
+        "seasonal": null,
+        "consensus": {
+          "n_agree": 3,
+          "n_models": 3,
+          "n_up": 3,
+          "n_down": 0,
+          "models": [
+            "gru",
+            "lstm",
+            "tcn",
+            "xgboost"
+          ]
+        },
+        "warnings": [
+          {
+            "reason": "overheat_reversal",
+            "detail": "4w return +6.8% is 6.6pp off its +13.4% peak in the last 8 weeks"
+          },
+          {
+            "reason": "backtest",
+            "detail": "backtest 58.3% < 60%"
+          }
+        ],
+        "backtest": {
+          "weeks": 12,
+          "hit_rate_pct": 58.3,
+          "mae": 2.4012,
+          "last_pred_q50": 2.0012,
+          "last_actual": 2.3281,
+          "last_error": -0.3269,
+          "last_direction_ok": true,
+          "date_from": "2026-09-28",
+          "date_to": "2026-12-21"
+        },
+        "rationale": "45% hit-rate; 1.288pp MAE; 3/3 models agree (bullish); 58% hit-rate over last 12 weeks; cycle phase PANIC/CRISIS (bias -1.0, favors bonds, money-market, gold).",
+        "charts": {
+          "ensemble": "top-2026-12-31/350/h1w_ensemble.png",
+          "individual": "top-2026-12-31/350/h1w_individual.png"
+        }
+      },
       {
         "fund_id": "459",
         "ppm_code": "260919",
         "name": "Pictet-Biotech R USD",
         "tags": "Aktiefond, Branschfond, Bioteknik",
         "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/459",
-        "hitrate_q50": 55.96,
-        "coverage_pct": 45.6,
-        "mae_q50": 1.1549,
-        "forecast_q10": 1.1551,
-        "forecast_q50": 2.2406,
-        "forecast_q90": 3.1446,
-        "last_actual": -1.0402,
-        "momentum_4w": 0.0869,
+        "score": 63.645,
+        "hitrate_q50": 56.48,
+        "coverage_pct": 46.11,
+        "mae_q50": 1.2142,
+        "signal": "BUY",
+        "forecast": {
+          "q10": 0.251,
+          "q50": 1.3325,
+          "q90": 1.3325
+        },
+        "seasonal": null,
+        "consensus": {
+          "n_agree": 3,
+          "n_models": 3,
+          "n_up": 3,
+          "n_down": 0,
+          "models": [
+            "gru",
+            "lstm",
+            "tcn",
+            "xgboost"
+          ]
+        },
+        "warnings": [
+          {
+            "reason": "overheat_reversal",
+            "detail": "4w return -2.5% is 18.2pp off its +15.6% peak in the last 8 weeks"
+          },
+          {
+            "reason": "backtest",
+            "detail": "backtest 58.3% < 60%"
+          }
+        ],
+        "backtest": {
+          "weeks": 12,
+          "hit_rate_pct": 58.3,
+          "mae": 2.9178,
+          "last_pred_q50": 1.7356,
+          "last_actual": -0.3025,
+          "last_error": 2.0381,
+          "last_direction_ok": false,
+          "date_from": "2026-10-05",
+          "date_to": "2026-12-28"
+        },
+        "rationale": "56% hit-rate; 1.214pp MAE; 3/3 models agree (bullish); 58% hit-rate over last 12 weeks; cycle phase PANIC/CRISIS (bias -1.0, favors bonds, money-market, gold).",
+        "charts": {
+          "ensemble": "top-2026-12-31/459/h1w_ensemble.png",
+          "individual": "top-2026-12-31/459/h1w_individual.png"
+        }
+      }
+    ]
+  },
+  "rankings": {
+    "top_yield": [
+      {
+        "fund_id": "350",
+        "ppm_code": "313742",
+        "name": "Länsförsäkringar Fastighetsfond A",
+        "tags": "Aktiefond, Branschfond, Fastighetsbolag, Övriga",
+        "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/350",
+        "hitrate_q50": 45.08,
+        "coverage_pct": 40.93,
+        "mae_q50": 1.2881,
+        "forecast_q10": 0.9644,
+        "forecast_q50": 2.0012,
+        "forecast_q90": 3.2655,
+        "last_actual": 2.3281,
+        "momentum_4w": 1.6718,
         "tritch_score": -1.0,
         "tritch_phase": 0,
         "signal": "BUY"
       },
       {
-        "fund_id": "324195",
-        "ppm_code": "320176",
-        "name": "Carnegie Fastighetsfond Norden A",
+        "fund_id": "459",
+        "ppm_code": "260919",
+        "name": "Pictet-Biotech R USD",
+        "tags": "Aktiefond, Branschfond, Bioteknik",
+        "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/459",
+        "hitrate_q50": 56.48,
+        "coverage_pct": 46.11,
+        "mae_q50": 1.2142,
+        "forecast_q10": 0.8502,
+        "forecast_q50": 1.7356,
+        "forecast_q90": 2.4178,
+        "last_actual": -0.3025,
+        "momentum_4w": -0.6394,
+        "tritch_score": -1.0,
+        "tritch_phase": 0,
+        "signal": "BUY"
+      },
+      {
+        "fund_id": "455",
+        "ppm_code": "389239",
+        "name": "Franklin Biotechnology Discovery Fund",
+        "tags": "",
+        "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/455",
+        "hitrate_q50": 80.46,
+        "coverage_pct": 16.67,
+        "mae_q50": 4.8392,
+        "forecast_q10": 0.6349,
+        "forecast_q50": 1.7202,
+        "forecast_q90": 2.5521,
+        "last_actual": -0.296,
+        "momentum_4w": -0.4358,
+        "tritch_score": -1.0,
+        "tritch_phase": 0,
+        "signal": "BUY"
+      }
+    ],
+    "top_reliable": [
+      {
+        "fund_id": "862036",
+        "ppm_code": "126268",
+        "name": "Storebrand Glob Corp Bond IG4-6Y A SEK H",
+        "tags": "Räntefond, Övriga, Obligationer",
+        "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/862036",
+        "hitrate_q50": 81.25,
+        "coverage_pct": 87.5,
+        "mae_q50": 0.0754,
+        "forecast_q10": -0.0232,
+        "forecast_q50": 0.0538,
+        "forecast_q90": 0.2593,
+        "last_actual": -0.0301,
+        "momentum_4w": 0.0057,
+        "tritch_score": -1.0,
+        "tritch_phase": 0,
+        "signal": "HOLD"
+      },
+      {
+        "fund_id": "686931",
+        "ppm_code": "513722",
+        "name": "Lannebo Obligationsfond A",
+        "tags": "Räntefond, SEK, Obligationer, Mix bolag",
+        "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/686931",
+        "hitrate_q50": 83.13,
+        "coverage_pct": 83.13,
+        "mae_q50": 0.0604,
+        "forecast_q10": 0.0189,
+        "forecast_q50": 0.1649,
+        "forecast_q90": 0.2585,
+        "last_actual": -0.1545,
+        "momentum_4w": 0.0366,
+        "tritch_score": -1.0,
+        "tritch_phase": 0,
+        "signal": "HOLD"
+      },
+      {
+        "fund_id": "523895",
+        "ppm_code": "422709",
+        "name": "BMC Global Select R SEK",
+        "tags": "Aktiefond, Global, Tillväxtbolag",
+        "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/523895",
+        "hitrate_q50": 84.31,
+        "coverage_pct": 81.37,
+        "mae_q50": 0.5224,
+        "forecast_q10": -0.6336,
+        "forecast_q50": 0.1363,
+        "forecast_q90": 0.7035,
+        "last_actual": 0.5637,
+        "momentum_4w": 0.464,
+        "tritch_score": -1.0,
+        "tritch_phase": 0,
+        "signal": "HOLD"
+      }
+    ],
+    "top_balanced": [
+      {
+        "fund_id": "350",
+        "ppm_code": "313742",
+        "name": "Länsförsäkringar Fastighetsfond A",
         "tags": "Aktiefond, Branschfond, Fastighetsbolag, Övriga",
-        "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/324195",
-        "hitrate_q50": 39.39,
-        "coverage_pct": 42.42,
-        "mae_q50": 1.4939,
-        "forecast_q10": 0.9946,
-        "forecast_q50": 2.2441,
-        "forecast_q90": 3.2879,
-        "last_actual": 2.4597,
-        "momentum_4w": 1.7189,
+        "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/350",
+        "hitrate_q50": 45.08,
+        "coverage_pct": 40.93,
+        "mae_q50": 1.2881,
+        "forecast_q10": 0.9644,
+        "forecast_q50": 2.0012,
+        "forecast_q90": 3.2655,
+        "last_actual": 2.3281,
+        "momentum_4w": 1.6718,
+        "tritch_score": -1.0,
+        "tritch_phase": 0,
+        "signal": "BUY"
+      },
+      {
+        "fund_id": "459",
+        "ppm_code": "260919",
+        "name": "Pictet-Biotech R USD",
+        "tags": "Aktiefond, Branschfond, Bioteknik",
+        "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/459",
+        "hitrate_q50": 56.48,
+        "coverage_pct": 46.11,
+        "mae_q50": 1.2142,
+        "forecast_q10": 0.8502,
+        "forecast_q50": 1.7356,
+        "forecast_q90": 2.4178,
+        "last_actual": -0.3025,
+        "momentum_4w": -0.6394,
         "tritch_score": -1.0,
         "tritch_phase": 0,
         "signal": "BUY"
@@ -621,13 +332,125 @@
         "tags": "Aktiefond, Norge",
         "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/1509085",
         "hitrate_q50": 83.33,
-        "coverage_pct": 83.33,
-        "mae_q50": 0.6092,
-        "forecast_q10": 0.1974,
-        "forecast_q50": 1.1318,
-        "forecast_q90": 2.544,
-        "last_actual": 1.0572,
-        "momentum_4w": 2.6099,
+        "coverage_pct": 55.56,
+        "mae_q50": 0.6127,
+        "forecast_q10": -0.0169,
+        "forecast_q50": 1.3474,
+        "forecast_q90": 1.3474,
+        "last_actual": 2.6918,
+        "momentum_4w": 3.0186,
+        "tritch_score": -1.0,
+        "tritch_phase": 0,
+        "signal": "BUY"
+      }
+    ],
+    "top_trending": [
+      {
+        "fund_id": "350",
+        "ppm_code": "313742",
+        "name": "Länsförsäkringar Fastighetsfond A",
+        "tags": "Aktiefond, Branschfond, Fastighetsbolag, Övriga",
+        "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/350",
+        "hitrate_q50": 45.08,
+        "coverage_pct": 40.93,
+        "mae_q50": 1.2881,
+        "forecast_q10": 0.9644,
+        "forecast_q50": 2.0012,
+        "forecast_q90": 3.2655,
+        "last_actual": 2.3281,
+        "momentum_4w": 1.6718,
+        "tritch_score": -1.0,
+        "tritch_phase": 0,
+        "signal": "BUY"
+      },
+      {
+        "fund_id": "1509085",
+        "ppm_code": "290833",
+        "name": "DNB SMB S",
+        "tags": "Aktiefond, Norge",
+        "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/1509085",
+        "hitrate_q50": 83.33,
+        "coverage_pct": 55.56,
+        "mae_q50": 0.6127,
+        "forecast_q10": -0.0169,
+        "forecast_q50": 1.3474,
+        "forecast_q90": 1.3474,
+        "last_actual": 2.6918,
+        "momentum_4w": 3.0186,
+        "tritch_score": -1.0,
+        "tritch_phase": 0,
+        "signal": "BUY"
+      },
+      {
+        "fund_id": "347",
+        "ppm_code": "968420",
+        "name": "Swedbank Robur Fastighet A",
+        "tags": "Aktiefond, Branschfond, Fastighetsbolag",
+        "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/347",
+        "hitrate_q50": 56.99,
+        "coverage_pct": 45.08,
+        "mae_q50": 0.8098,
+        "forecast_q10": 0.5214,
+        "forecast_q50": 1.4646,
+        "forecast_q90": 1.956,
+        "last_actual": 2.5277,
+        "momentum_4w": 1.7136,
+        "tritch_score": -1.0,
+        "tritch_phase": 0,
+        "signal": "BUY"
+      }
+    ],
+    "top_winners": [
+      {
+        "fund_id": "350",
+        "ppm_code": "313742",
+        "name": "Länsförsäkringar Fastighetsfond A",
+        "tags": "Aktiefond, Branschfond, Fastighetsbolag, Övriga",
+        "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/350",
+        "hitrate_q50": 45.08,
+        "coverage_pct": 40.93,
+        "mae_q50": 1.2881,
+        "forecast_q10": 0.9644,
+        "forecast_q50": 2.0012,
+        "forecast_q90": 3.2655,
+        "last_actual": 2.3281,
+        "momentum_4w": 1.6718,
+        "tritch_score": -1.0,
+        "tritch_phase": 0,
+        "signal": "BUY"
+      },
+      {
+        "fund_id": "459",
+        "ppm_code": "260919",
+        "name": "Pictet-Biotech R USD",
+        "tags": "Aktiefond, Branschfond, Bioteknik",
+        "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/459",
+        "hitrate_q50": 56.48,
+        "coverage_pct": 46.11,
+        "mae_q50": 1.2142,
+        "forecast_q10": 0.8502,
+        "forecast_q50": 1.7356,
+        "forecast_q90": 2.4178,
+        "last_actual": -0.3025,
+        "momentum_4w": -0.6394,
+        "tritch_score": -1.0,
+        "tritch_phase": 0,
+        "signal": "BUY"
+      },
+      {
+        "fund_id": "1509085",
+        "ppm_code": "290833",
+        "name": "DNB SMB S",
+        "tags": "Aktiefond, Norge",
+        "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/1509085",
+        "hitrate_q50": 83.33,
+        "coverage_pct": 55.56,
+        "mae_q50": 0.6127,
+        "forecast_q10": -0.0169,
+        "forecast_q50": 1.3474,
+        "forecast_q90": 1.3474,
+        "last_actual": 2.6918,
+        "momentum_4w": 3.0186,
         "tritch_score": -1.0,
         "tritch_phase": 0,
         "signal": "BUY"
@@ -635,19 +458,19 @@
     ],
     "top_overall": [
       {
-        "fund_id": "324195",
-        "ppm_code": "320176",
-        "name": "Carnegie Fastighetsfond Norden A",
+        "fund_id": "350",
+        "ppm_code": "313742",
+        "name": "Länsförsäkringar Fastighetsfond A",
         "tags": "Aktiefond, Branschfond, Fastighetsbolag, Övriga",
-        "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/324195",
-        "hitrate_q50": 39.39,
-        "coverage_pct": 42.42,
-        "mae_q50": 1.4939,
-        "forecast_q10": 0.9946,
-        "forecast_q50": 2.2441,
-        "forecast_q90": 3.2879,
-        "last_actual": 2.4597,
-        "momentum_4w": 1.7189,
+        "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/350",
+        "hitrate_q50": 45.08,
+        "coverage_pct": 40.93,
+        "mae_q50": 1.2881,
+        "forecast_q10": 0.9644,
+        "forecast_q50": 2.0012,
+        "forecast_q90": 3.2655,
+        "last_actual": 2.3281,
+        "momentum_4w": 1.6718,
         "tritch_score": -1.0,
         "tritch_phase": 0,
         "signal": "BUY"
@@ -658,32 +481,32 @@
         "name": "Pictet-Biotech R USD",
         "tags": "Aktiefond, Branschfond, Bioteknik",
         "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/459",
-        "hitrate_q50": 55.96,
-        "coverage_pct": 45.6,
-        "mae_q50": 1.1549,
-        "forecast_q10": 1.1551,
-        "forecast_q50": 2.2406,
-        "forecast_q90": 3.1446,
-        "last_actual": -1.0402,
-        "momentum_4w": 0.0869,
+        "hitrate_q50": 56.48,
+        "coverage_pct": 46.11,
+        "mae_q50": 1.2142,
+        "forecast_q10": 0.8502,
+        "forecast_q50": 1.7356,
+        "forecast_q90": 2.4178,
+        "last_actual": -0.3025,
+        "momentum_4w": -0.6394,
         "tritch_score": -1.0,
         "tritch_phase": 0,
         "signal": "BUY"
       },
       {
-        "fund_id": "455",
-        "ppm_code": "389239",
-        "name": "Franklin Biotechnology Discovery Fund",
-        "tags": "",
-        "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/455",
-        "hitrate_q50": 80.46,
-        "coverage_pct": 19.54,
-        "mae_q50": 4.844,
-        "forecast_q10": 0.5095,
-        "forecast_q50": 2.1418,
-        "forecast_q90": 2.8119,
-        "last_actual": 0.4135,
-        "momentum_4w": 0.5901,
+        "fund_id": "1509085",
+        "ppm_code": "290833",
+        "name": "DNB SMB S",
+        "tags": "Aktiefond, Norge",
+        "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/1509085",
+        "hitrate_q50": 83.33,
+        "coverage_pct": 55.56,
+        "mae_q50": 0.6127,
+        "forecast_q10": -0.0169,
+        "forecast_q50": 1.3474,
+        "forecast_q90": 1.3474,
+        "last_actual": 2.6918,
+        "momentum_4w": 3.0186,
         "tritch_score": -1.0,
         "tritch_phase": 0,
         "signal": "BUY"
@@ -691,55 +514,55 @@
     ],
     "top_streak": [
       {
+        "fund_id": "350",
+        "ppm_code": "313742",
+        "name": "Länsförsäkringar Fastighetsfond A",
+        "tags": "Aktiefond, Branschfond, Fastighetsbolag, Övriga",
+        "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/350",
+        "hitrate_q50": 45.08,
+        "coverage_pct": 40.93,
+        "mae_q50": 1.2881,
+        "forecast_q10": 0.9644,
+        "forecast_q50": 2.0012,
+        "forecast_q90": 3.2655,
+        "last_actual": 2.3281,
+        "momentum_4w": 1.6718,
+        "tritch_score": -1.0,
+        "tritch_phase": 0,
+        "signal": "BUY"
+      },
+      {
         "fund_id": "459",
         "ppm_code": "260919",
         "name": "Pictet-Biotech R USD",
         "tags": "Aktiefond, Branschfond, Bioteknik",
         "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/459",
-        "hitrate_q50": 55.96,
-        "coverage_pct": 45.6,
-        "mae_q50": 1.1549,
-        "forecast_q10": 1.1551,
-        "forecast_q50": 2.2406,
-        "forecast_q90": 3.1446,
-        "last_actual": -1.0402,
-        "momentum_4w": 0.0869,
+        "hitrate_q50": 56.48,
+        "coverage_pct": 46.11,
+        "mae_q50": 1.2142,
+        "forecast_q10": 0.8502,
+        "forecast_q50": 1.7356,
+        "forecast_q90": 2.4178,
+        "last_actual": -0.3025,
+        "momentum_4w": -0.6394,
         "tritch_score": -1.0,
         "tritch_phase": 0,
         "signal": "BUY"
       },
       {
-        "fund_id": "324195",
-        "ppm_code": "320176",
-        "name": "Carnegie Fastighetsfond Norden A",
-        "tags": "Aktiefond, Branschfond, Fastighetsbolag, Övriga",
-        "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/324195",
-        "hitrate_q50": 39.39,
-        "coverage_pct": 42.42,
-        "mae_q50": 1.4939,
-        "forecast_q10": 0.9946,
-        "forecast_q50": 2.2441,
-        "forecast_q90": 3.2879,
-        "last_actual": 2.4597,
-        "momentum_4w": 1.7189,
-        "tritch_score": -1.0,
-        "tritch_phase": 0,
-        "signal": "BUY"
-      },
-      {
-        "fund_id": "455",
-        "ppm_code": "389239",
-        "name": "Franklin Biotechnology Discovery Fund",
-        "tags": "",
-        "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/455",
-        "hitrate_q50": 80.46,
-        "coverage_pct": 19.54,
-        "mae_q50": 4.844,
-        "forecast_q10": 0.5095,
-        "forecast_q50": 2.1418,
-        "forecast_q90": 2.8119,
-        "last_actual": 0.4135,
-        "momentum_4w": 0.5901,
+        "fund_id": "1509085",
+        "ppm_code": "290833",
+        "name": "DNB SMB S",
+        "tags": "Aktiefond, Norge",
+        "avanza_url": "https://www.avanza.se/fonder/om-fonden.html/1509085",
+        "hitrate_q50": 83.33,
+        "coverage_pct": 55.56,
+        "mae_q50": 0.6127,
+        "forecast_q10": -0.0169,
+        "forecast_q50": 1.3474,
+        "forecast_q90": 1.3474,
+        "last_actual": 2.6918,
+        "momentum_4w": 3.0186,
         "tritch_score": -1.0,
         "tritch_phase": 0,
         "signal": "BUY"
